@@ -1,0 +1,1406 @@
+{
+  "city": "Rzeszow",
+  "osm_name": "Rzeszów",
+  "stops": [
+    {
+      "id": 2312428217,
+      "name": null,
+      "type": "bus",
+      "lat": 50.0302179,
+      "lon": 21.9714462
+    },
+    {
+      "id": 11358596822,
+      "name": null,
+      "type": "bus",
+      "lat": 50.0428924,
+      "lon": 21.9923265
+    },
+    {
+      "id": 14313382019,
+      "name": null,
+      "type": "bus",
+      "lat": 50.0621815,
+      "lon": 22.0269582
+    },
+    {
+      "id": 14221994551,
+      "name": "Architektów / Przemysłowa 01",
+      "type": "bus",
+      "lat": 50.0216228,
+      "lon": 21.9703561
+    },
+    {
+      "id": 14221994552,
+      "name": "Architektów / Przemysłowa 02",
+      "type": "bus",
+      "lat": 50.0214848,
+      "lon": 21.9703078
+    },
+    {
+      "id": 4816615666,
+      "name": "Bardowskiego 04",
+      "type": "bus",
+      "lat": 50.0416632,
+      "lon": 22.0088129
+    },
+    {
+      "id": 13514430680,
+      "name": "Bardowskiego 04",
+      "type": "bus",
+      "lat": 50.0417118,
+      "lon": 22.0088474
+    },
+    {
+      "id": 10215467715,
+      "name": "Biznesowa / Innowacyjna 03",
+      "type": "bus",
+      "lat": 50.0750808,
+      "lon": 21.9674149
+    },
+    {
+      "id": 10215467716,
+      "name": "Biznesowa / Innowacyjna 04",
+      "type": "bus",
+      "lat": 50.0747036,
+      "lon": 21.9686564
+    },
+    {
+      "id": 13028537526,
+      "name": "Biznesowa / Kapitałowa 01",
+      "type": "bus",
+      "lat": 50.0744858,
+      "lon": 21.9647556
+    },
+    {
+      "id": 10215467714,
+      "name": "Biznesowa / Kapitałowa 02",
+      "type": "bus",
+      "lat": 50.0742403,
+      "lon": 21.9650542
+    },
+    {
+      "id": 10215488617,
+      "name": "Biznesowa PKP 06",
+      "type": "bus",
+      "lat": 50.0771794,
+      "lon": 21.9694862
+    },
+    {
+      "id": 13705707978,
+      "name": "Biznesowa granica 05",
+      "type": "bus",
+      "lat": 50.0780969,
+      "lon": 21.9649662
+    },
+    {
+      "id": 4994852801,
+      "name": "Boya Żeleńskiego 01",
+      "type": "bus",
+      "lat": 50.0296346,
+      "lon": 21.9819428
+    },
+    {
+      "id": 12945256601,
+      "name": "Budziwojska / Tarnopolska 03",
+      "type": "bus",
+      "lat": 49.9661707,
+      "lon": 22.0068549
+    },
+    {
+      "id": 12945458789,
+      "name": "Błękitne Wzgórze / Leśne Wzgórze 04",
+      "type": "bus",
+      "lat": 50.0288891,
+      "lon": 21.9172809
+    },
+    {
+      "id": 10115076123,
+      "name": "Błękitne Wzgórze / Słoneczny Stok 02",
+      "type": "bus",
+      "lat": 50.0284071,
+      "lon": 21.9223195
+    },
+    {
+      "id": 14221994553,
+      "name": "Chmaja / Hanasiewicza 04",
+      "type": "bus",
+      "lat": 50.0277882,
+      "lon": 21.9857268
+    },
+    {
+      "id": 5201654173,
+      "name": "Cienista / Lwowska 02",
+      "type": "bus",
+      "lat": 50.038974,
+      "lon": 22.0457416
+    },
+    {
+      "id": 14155802817,
+      "name": "Ciepłownicza / Dworaka 01",
+      "type": "bus",
+      "lat": 50.0489758,
+      "lon": 22.0149286
+    },
+    {
+      "id": 14155802818,
+      "name": "Ciepłownicza / Rzecha 05",
+      "type": "bus",
+      "lat": 50.0575821,
+      "lon": 22.0229234
+    },
+    {
+      "id": 8363173579,
+      "name": "Ciepłownicza / Rzecha 06",
+      "type": "bus",
+      "lat": 50.058941,
+      "lon": 22.0238721
+    },
+    {
+      "id": 8365855999,
+      "name": "Ciepłownicza MPGK 07",
+      "type": "bus",
+      "lat": 50.0612365,
+      "lon": 22.0251672
+    },
+    {
+      "id": 8363173577,
+      "name": "Ciepłownicza MPGK 08",
+      "type": "bus",
+      "lat": 50.0611634,
+      "lon": 22.0252622
+    },
+    {
+      "id": 14155802819,
+      "name": "Ciepłownicza działki I 02",
+      "type": "bus",
+      "lat": 50.0502319,
+      "lon": 22.0183314
+    },
+    {
+      "id": 14155802820,
+      "name": "Ciepłownicza działki II 03",
+      "type": "bus",
+      "lat": 50.053779,
+      "lon": 22.0212255
+    },
+    {
+      "id": 14155802821,
+      "name": "Ciepłownicza działki II 04",
+      "type": "bus",
+      "lat": 50.0538592,
+      "lon": 22.021416
+    },
+    {
+      "id": 8363173581,
+      "name": "Ciepłownicza elektrociepłownia 10",
+      "type": "bus",
+      "lat": 50.0635163,
+      "lon": 22.0271056
+    },
+    {
+      "id": 14155802822,
+      "name": "Dworaka / Chłędowskiego 01",
+      "type": "bus",
+      "lat": 50.0458606,
+      "lon": 22.021432
+    },
+    {
+      "id": 14155802823,
+      "name": "Dworaka / Chłędowskiego 04",
+      "type": "bus",
+      "lat": 50.0449144,
+      "lon": 22.0217932
+    },
+    {
+      "id": 14155802824,
+      "name": "Dworaka / Ciepłownicza 02",
+      "type": "bus",
+      "lat": 50.0479459,
+      "lon": 22.0168365
+    },
+    {
+      "id": 14155802825,
+      "name": "Dworaka targ 06",
+      "type": "bus",
+      "lat": 50.0420771,
+      "lon": 22.0196214
+    },
+    {
+      "id": 1838136729,
+      "name": "Dworzec Główny PKP 01",
+      "type": "bus",
+      "lat": 50.0422976,
+      "lon": 22.0065896
+    },
+    {
+      "id": 11685874079,
+      "name": "Dworzec Główny PKP 03",
+      "type": "bus",
+      "lat": 50.0424507,
+      "lon": 22.0066447
+    },
+    {
+      "id": 12945458795,
+      "name": "Dębicka / Ciche Wzgórze 15",
+      "type": "bus",
+      "lat": 50.0447801,
+      "lon": 21.9207222
+    },
+    {
+      "id": 4950867983,
+      "name": "Dębicka / Krakowska 02",
+      "type": "bus",
+      "lat": 50.0541128,
+      "lon": 21.9657605
+    },
+    {
+      "id": 4950867989,
+      "name": "Dębicka kościół 04",
+      "type": "bus",
+      "lat": 50.0549834,
+      "lon": 21.958019
+    },
+    {
+      "id": 14155802826,
+      "name": "Elgasa / Armii Krajowej 02",
+      "type": "bus",
+      "lat": 50.0229726,
+      "lon": 22.0305344
+    },
+    {
+      "id": 14155802829,
+      "name": "Elgasa / Powst. Listopad. 03",
+      "type": "bus",
+      "lat": 50.0173336,
+      "lon": 22.0357459
+    },
+    {
+      "id": 14155802830,
+      "name": "Elgasa / Powst. Listopad. 06",
+      "type": "bus",
+      "lat": 50.0164603,
+      "lon": 22.0374375
+    },
+    {
+      "id": 14155802831,
+      "name": "Elgasa / Wieniawskiego 05",
+      "type": "bus",
+      "lat": 50.0153964,
+      "lon": 22.0411658
+    },
+    {
+      "id": 14155802827,
+      "name": "Elgasa domki 01",
+      "type": "bus",
+      "lat": 50.0203622,
+      "lon": 22.0316797
+    },
+    {
+      "id": 14155802828,
+      "name": "Elgasa domki 04",
+      "type": "bus",
+      "lat": 50.0190421,
+      "lon": 22.0319765
+    },
+    {
+      "id": 4992602570,
+      "name": "Jarowa / Brzegowa 05",
+      "type": "bus",
+      "lat": 50.0008908,
+      "lon": 21.9746215
+    },
+    {
+      "id": 4992602569,
+      "name": "Jarowa / Brzegowa 06",
+      "type": "bus",
+      "lat": 50.000827,
+      "lon": 21.9743198
+    },
+    {
+      "id": 4992602567,
+      "name": "Jarowa / Starowiejska 03",
+      "type": "bus",
+      "lat": 50.0027808,
+      "lon": 21.9680177
+    },
+    {
+      "id": 4992602568,
+      "name": "Jarowa / Starowiejska 04",
+      "type": "bus",
+      "lat": 50.0026859,
+      "lon": 21.9685126
+    },
+    {
+      "id": 4992602566,
+      "name": "Jarowa kościół 02",
+      "type": "bus",
+      "lat": 50.0051456,
+      "lon": 21.9612745
+    },
+    {
+      "id": 14155802832,
+      "name": "Kapitałowa 01",
+      "type": "bus",
+      "lat": 50.0733391,
+      "lon": 21.9613288
+    },
+    {
+      "id": 14155802833,
+      "name": "Kapitałowa 02",
+      "type": "bus",
+      "lat": 50.0735698,
+      "lon": 21.9615398
+    },
+    {
+      "id": 5245793328,
+      "name": "Kiepury / Herberta 02",
+      "type": "bus",
+      "lat": 50.0038158,
+      "lon": 22.0381379
+    },
+    {
+      "id": 8363136217,
+      "name": "Konf. Barskich / Traugutta 01",
+      "type": "bus",
+      "lat": 50.0425305,
+      "lon": 22.0311002
+    },
+    {
+      "id": 8363075396,
+      "name": "Konf. Barskich / Traugutta 02",
+      "type": "bus",
+      "lat": 50.0433212,
+      "lon": 22.0313265
+    },
+    {
+      "id": 8280500192,
+      "name": "Krakowska granica 15",
+      "type": "bus",
+      "lat": 50.0636569,
+      "lon": 21.9353278
+    },
+    {
+      "id": 8363085410,
+      "name": "Krakowska granica 16",
+      "type": "bus",
+      "lat": 50.0642816,
+      "lon": 21.9337343
+    },
+    {
+      "id": 2223481498,
+      "name": "Langiewicza / Hoffmanowej 01",
+      "type": "bus",
+      "lat": 50.0330902,
+      "lon": 21.9945062
+    },
+    {
+      "id": 12945252997,
+      "name": "Lubelska Ogrody Hiszpańskie 12",
+      "type": "bus",
+      "lat": 50.0682542,
+      "lon": 22.0148012
+    },
+    {
+      "id": 14155802836,
+      "name": "Maczka / Partyzantów 02",
+      "type": "bus",
+      "lat": 50.0502084,
+      "lon": 22.0066461
+    },
+    {
+      "id": 14155802837,
+      "name": "Maczka / Siemieńskiego 01",
+      "type": "bus",
+      "lat": 50.0501032,
+      "lon": 22.0077029
+    },
+    {
+      "id": 14155802838,
+      "name": "Maczka / Siemieńskiego 04",
+      "type": "bus",
+      "lat": 50.0488631,
+      "lon": 22.0114857
+    },
+    {
+      "id": 4992340133,
+      "name": "Matuszczaka / Rymanowska 02",
+      "type": "bus",
+      "lat": 50.015722,
+      "lon": 21.9759922
+    },
+    {
+      "id": 12945256621,
+      "name": "Matysowska / Św. Walentego 05",
+      "type": "bus",
+      "lat": 49.9929798,
+      "lon": 22.0687671
+    },
+    {
+      "id": 13029121551,
+      "name": "Mikołajczyka pętla 03",
+      "type": "bus",
+      "lat": 50.0503282,
+      "lon": 21.9754233
+    },
+    {
+      "id": 13198417536,
+      "name": "Miłocińska / Laurowa 02",
+      "type": "bus",
+      "lat": 50.0633091,
+      "lon": 21.9746446
+    },
+    {
+      "id": 4917641909,
+      "name": "Mochnackiego 02",
+      "type": "bus",
+      "lat": 50.035253,
+      "lon": 21.9943798
+    },
+    {
+      "id": 10201748946,
+      "name": "Nowe Wzgórze / Matysowska 02",
+      "type": "bus",
+      "lat": 49.9985844,
+      "lon": 22.0552587
+    },
+    {
+      "id": 14155834197,
+      "name": "Nowe Wzgórze / Wierchowa 01",
+      "type": "bus",
+      "lat": 49.9977491,
+      "lon": 22.052823
+    },
+    {
+      "id": 13029121558,
+      "name": "Obr. Poczty Gdańskiej pętla 08",
+      "type": "bus",
+      "lat": 50.0625949,
+      "lon": 21.980051
+    },
+    {
+      "id": 11967130708,
+      "name": "Ofiar Katynia / Wyzwolenia 02",
+      "type": "bus",
+      "lat": 50.05512,
+      "lon": 21.9783348
+    },
+    {
+      "id": 11967130709,
+      "name": "Ofiar Katynia kładka 01",
+      "type": "bus",
+      "lat": 50.0527314,
+      "lon": 21.9785188
+    },
+    {
+      "id": 11967130710,
+      "name": "Ofiar Katynia kładka 04",
+      "type": "bus",
+      "lat": 50.0528576,
+      "lon": 21.9782072
+    },
+    {
+      "id": 5201654198,
+      "name": "Olbrachta / Kr. Marysieńki 03",
+      "type": "bus",
+      "lat": 50.0360905,
+      "lon": 22.0522517
+    },
+    {
+      "id": 5201654197,
+      "name": "Olbrachta / Zygmunta I Starego 04",
+      "type": "bus",
+      "lat": 50.0351622,
+      "lon": 22.0536645
+    },
+    {
+      "id": 5201654194,
+      "name": "Olbrachta / Św. Kingi 08",
+      "type": "bus",
+      "lat": 50.031996,
+      "lon": 22.0625897
+    },
+    {
+      "id": 5201654196,
+      "name": "Olbrachta domki 05",
+      "type": "bus",
+      "lat": 50.0345066,
+      "lon": 22.0554518
+    },
+    {
+      "id": 5201654195,
+      "name": "Olbrachta domki 06",
+      "type": "bus",
+      "lat": 50.0334326,
+      "lon": 22.0579113
+    },
+    {
+      "id": 5244111856,
+      "name": "Paderewskiego / Armii Krajowej 06",
+      "type": "bus",
+      "lat": 50.0270779,
+      "lon": 22.0328898
+    },
+    {
+      "id": 14221994554,
+      "name": "Paderewskiego / Geodetów 02",
+      "type": "bus",
+      "lat": 50.0234353,
+      "lon": 22.0185808
+    },
+    {
+      "id": 2923720147,
+      "name": "Pańska Kopalnia 01",
+      "type": "bus",
+      "lat": 50.0456275,
+      "lon": 21.9439331
+    },
+    {
+      "id": 9052823961,
+      "name": "Pańska Kopalnia 02",
+      "type": "bus",
+      "lat": 50.0455127,
+      "lon": 21.9438697
+    },
+    {
+      "id": 12945256619,
+      "name": "Pienińska / Matysowska 01",
+      "type": "bus",
+      "lat": 49.9918993,
+      "lon": 22.0697338
+    },
+    {
+      "id": 13029627536,
+      "name": "Piłsudskiego / Towarnickiego 12",
+      "type": "bus",
+      "lat": 50.0421981,
+      "lon": 21.9969525
+    },
+    {
+      "id": 1837067532,
+      "name": "Piłsudskiego ZDZ 01 nż",
+      "type": "bus",
+      "lat": 50.0389739,
+      "lon": 22.0142099
+    },
+    {
+      "id": 8339077497,
+      "name": "Podleśna / Jarzębinowa 07",
+      "type": "bus",
+      "lat": 49.9381312,
+      "lon": 21.9797875
+    },
+    {
+      "id": 5253660958,
+      "name": "Podleśna / Jarzębinowa 08",
+      "type": "bus",
+      "lat": 49.9380479,
+      "lon": 21.9797007
+    },
+    {
+      "id": 5253660954,
+      "name": "Podleśna / Liliowa 04",
+      "type": "bus",
+      "lat": 49.9512747,
+      "lon": 21.982078
+    },
+    {
+      "id": 5253660956,
+      "name": "Podleśna / Nadziei 05",
+      "type": "bus",
+      "lat": 49.9474847,
+      "lon": 21.9813659
+    },
+    {
+      "id": 5253660957,
+      "name": "Podleśna / Nadziei 06",
+      "type": "bus",
+      "lat": 49.947034,
+      "lon": 21.9811508
+    },
+    {
+      "id": 5253660952,
+      "name": "Podleśna / Podlesie 01",
+      "type": "bus",
+      "lat": 49.9572132,
+      "lon": 21.9829884
+    },
+    {
+      "id": 5253660953,
+      "name": "Podleśna / Podlesie 02",
+      "type": "bus",
+      "lat": 49.9562885,
+      "lon": 21.9823292
+    },
+    {
+      "id": 14155834198,
+      "name": "Pogwizdowska / Karmelowa 01",
+      "type": "bus",
+      "lat": 50.0814135,
+      "lon": 21.9776653
+    },
+    {
+      "id": 14155834199,
+      "name": "Pogwizdowska / Karmelowa 02",
+      "type": "bus",
+      "lat": 50.0815065,
+      "lon": 21.9777636
+    },
+    {
+      "id": 5188593613,
+      "name": "Potockiego / Ametystowa 03",
+      "type": "bus",
+      "lat": 50.0588254,
+      "lon": 22.0609574
+    },
+    {
+      "id": 5188593612,
+      "name": "Potockiego / Ametystowa 06",
+      "type": "bus",
+      "lat": 50.0588559,
+      "lon": 22.0616439
+    },
+    {
+      "id": 5188593609,
+      "name": "Potockiego / Nefrytowa 04",
+      "type": "bus",
+      "lat": 50.0589149,
+      "lon": 22.0522083
+    },
+    {
+      "id": 5188593608,
+      "name": "Potockiego / Stączka 02",
+      "type": "bus",
+      "lat": 50.0592564,
+      "lon": 22.0488037
+    },
+    {
+      "id": 12945458779,
+      "name": "Przemysłowa / Żołnierzy 9 DP 07",
+      "type": "bus",
+      "lat": 50.0148506,
+      "lon": 21.9602468
+    },
+    {
+      "id": 12945458777,
+      "name": "Przemysłowa / Żołnierzy 9 DP 08",
+      "type": "bus",
+      "lat": 50.015514,
+      "lon": 21.9608939
+    },
+    {
+      "id": 11948498426,
+      "name": "Rzeszów Europa",
+      "type": "bus",
+      "lat": 50.0411452,
+      "lon": 22.0033555
+    },
+    {
+      "id": 11400882345,
+      "name": "Rzeszów ul. Sokoła",
+      "type": "bus",
+      "lat": 50.0398134,
+      "lon": 22.0005086
+    },
+    {
+      "id": 8363075392,
+      "name": "Sieciecha / Załęska 01",
+      "type": "bus",
+      "lat": 50.0500247,
+      "lon": 22.0318257
+    },
+    {
+      "id": 8363075384,
+      "name": "Sieciecha / Załęska 02",
+      "type": "bus",
+      "lat": 50.050114,
+      "lon": 22.0316871
+    },
+    {
+      "id": 8699519281,
+      "name": "Sikorskiego granica 15",
+      "type": "bus",
+      "lat": 49.9740373,
+      "lon": 22.0253656
+    },
+    {
+      "id": 8699519279,
+      "name": "Sikorskiego granica 18",
+      "type": "bus",
+      "lat": 49.9748373,
+      "lon": 22.0244906
+    },
+    {
+      "id": 10201748998,
+      "name": "Smosarskiej 01",
+      "type": "bus",
+      "lat": 50.0033209,
+      "lon": 22.0405052
+    },
+    {
+      "id": 8363075386,
+      "name": "Spichlerzowa / Załęska 02",
+      "type": "bus",
+      "lat": 50.0676876,
+      "lon": 22.0494249
+    },
+    {
+      "id": 8363075385,
+      "name": "Spichlerzowa pętla 04",
+      "type": "bus",
+      "lat": 50.067853,
+      "lon": 22.0610007
+    },
+    {
+      "id": 5009290411,
+      "name": "Staromiejska / Lubelska 01",
+      "type": "bus",
+      "lat": 50.05441,
+      "lon": 22.0034731
+    },
+    {
+      "id": 4753747812,
+      "name": "Strażacka / Urocza 03",
+      "type": "bus",
+      "lat": 50.006186,
+      "lon": 22.0061529
+    },
+    {
+      "id": 5188593603,
+      "name": "Stączka / Jaspisowa 04",
+      "type": "bus",
+      "lat": 50.0575174,
+      "lon": 22.0452641
+    },
+    {
+      "id": 2923720123,
+      "name": "Słoneczny Stok / Pańska 01",
+      "type": "bus",
+      "lat": 50.0359933,
+      "lon": 21.9373297
+    },
+    {
+      "id": 9052823960,
+      "name": "Słoneczny Stok / Pańska 02",
+      "type": "bus",
+      "lat": 50.0359989,
+      "lon": 21.9376803
+    },
+    {
+      "id": 9052823959,
+      "name": "Słoneczny Stok 03",
+      "type": "bus",
+      "lat": 50.0331084,
+      "lon": 21.9317281
+    },
+    {
+      "id": 9052823958,
+      "name": "Słoneczny Stok 04",
+      "type": "bus",
+      "lat": 50.0335044,
+      "lon": 21.9327028
+    },
+    {
+      "id": 13030060760,
+      "name": "Technologiczna / Kapitałowa 02",
+      "type": "bus",
+      "lat": 50.0707983,
+      "lon": 21.962822
+    },
+    {
+      "id": 14155859702,
+      "name": "Ustrzycka / Strzyżowska 01",
+      "type": "bus",
+      "lat": 50.0475194,
+      "lon": 21.9703582
+    },
+    {
+      "id": 14155859703,
+      "name": "Ustrzycka / Strzyżowska 02",
+      "type": "bus",
+      "lat": 50.0475676,
+      "lon": 21.9699094
+    },
+    {
+      "id": 5214324855,
+      "name": "Ustrzycka / Wadowicka 05",
+      "type": "bus",
+      "lat": 50.0503779,
+      "lon": 21.9593878
+    },
+    {
+      "id": 5214324854,
+      "name": "Ustrzycka / Wadowicka 06",
+      "type": "bus",
+      "lat": 50.0506697,
+      "lon": 21.9587574
+    },
+    {
+      "id": 4943688304,
+      "name": "Ustrzycka 07",
+      "type": "bus",
+      "lat": 50.0532479,
+      "lon": 21.9555755
+    },
+    {
+      "id": 13030060761,
+      "name": "Warszawska / Bażantowa 10",
+      "type": "bus",
+      "lat": 50.0727304,
+      "lon": 21.9889117
+    },
+    {
+      "id": 7528920422,
+      "name": "Wieniawskiego / Dunikowskiego 09",
+      "type": "bus",
+      "lat": 50.0103858,
+      "lon": 22.0369318
+    },
+    {
+      "id": 7528920421,
+      "name": "Wieniawskiego / Dunikowskiego 10",
+      "type": "bus",
+      "lat": 50.0092223,
+      "lon": 22.0358308
+    },
+    {
+      "id": 7528920418,
+      "name": "Wieniawskiego / Karpa 05",
+      "type": "bus",
+      "lat": 50.0168829,
+      "lon": 22.0432109
+    },
+    {
+      "id": 7528920417,
+      "name": "Wieniawskiego / Karpa 06",
+      "type": "bus",
+      "lat": 50.017394,
+      "lon": 22.0435247
+    },
+    {
+      "id": 7528920416,
+      "name": "Wieniawskiego / Niemaszków 03",
+      "type": "bus",
+      "lat": 50.0204142,
+      "lon": 22.0455766
+    },
+    {
+      "id": 7528920415,
+      "name": "Wieniawskiego / Niemaszków 04",
+      "type": "bus",
+      "lat": 50.0206503,
+      "lon": 22.045472
+    },
+    {
+      "id": 7528920414,
+      "name": "Wieniawskiego / Sulikowskiego 01",
+      "type": "bus",
+      "lat": 50.0236159,
+      "lon": 22.0456944
+    },
+    {
+      "id": 7528920413,
+      "name": "Wieniawskiego / Sulikowskiego 02",
+      "type": "bus",
+      "lat": 50.0224834,
+      "lon": 22.0455412
+    },
+    {
+      "id": 7528920424,
+      "name": "Wieniawskiego / Słonecznikowa 11",
+      "type": "bus",
+      "lat": 50.0067322,
+      "lon": 22.0332357
+    },
+    {
+      "id": 7528920423,
+      "name": "Wieniawskiego / Słonecznikowa 12",
+      "type": "bus",
+      "lat": 50.0061953,
+      "lon": 22.0325424
+    },
+    {
+      "id": 7528920420,
+      "name": "Wieniawskiego działki 07",
+      "type": "bus",
+      "lat": 50.0141951,
+      "lon": 22.0409673
+    },
+    {
+      "id": 7528920419,
+      "name": "Wieniawskiego działki 08",
+      "type": "bus",
+      "lat": 50.0132764,
+      "lon": 22.039838
+    },
+    {
+      "id": 10201748992,
+      "name": "Wierchowa / Nowe Wzgórze 02",
+      "type": "bus",
+      "lat": 49.9978328,
+      "lon": 22.0517763
+    },
+    {
+      "id": 14155859704,
+      "name": "Wierchowa / Nycza 01",
+      "type": "bus",
+      "lat": 49.9991849,
+      "lon": 22.0494034
+    },
+    {
+      "id": 10201748993,
+      "name": "Wierchowa / Nycza 04",
+      "type": "bus",
+      "lat": 49.999382,
+      "lon": 22.0489912
+    },
+    {
+      "id": 14155859705,
+      "name": "Wierchowa / Smosarskiej 03",
+      "type": "bus",
+      "lat": 50.002771,
+      "lon": 22.044098
+    },
+    {
+      "id": 10201748996,
+      "name": "Wierchowa / Smosarskiej 06",
+      "type": "bus",
+      "lat": 50.0026705,
+      "lon": 22.0444026
+    },
+    {
+      "id": 4994852802,
+      "name": "Wincentego Pola politechnika 01",
+      "type": "bus",
+      "lat": 50.0266036,
+      "lon": 21.9870508
+    },
+    {
+      "id": 4917641915,
+      "name": "Wincentego Pola politechnika 02",
+      "type": "bus",
+      "lat": 50.0272136,
+      "lon": 21.9851806
+    },
+    {
+      "id": 14243849714,
+      "name": "Wita Stwosza / Langiewicza",
+      "type": "bus",
+      "lat": 50.0309972,
+      "lon": 21.9805225
+    },
+    {
+      "id": 4989654787,
+      "name": "Wita Stwosza pętla 01",
+      "type": "bus",
+      "lat": 50.0313211,
+      "lon": 21.9800375
+    },
+    {
+      "id": 13030224947,
+      "name": "Wyzwolenia / Obr. Poczty Gdańskiej 12",
+      "type": "bus",
+      "lat": 50.0557394,
+      "lon": 21.9774489
+    },
+    {
+      "id": 13030224946,
+      "name": "Wyzwolenia / Okulickiego 05",
+      "type": "bus",
+      "lat": 50.0554615,
+      "lon": 21.9893865
+    },
+    {
+      "id": 13030224945,
+      "name": "Wyzwolenia / Przy Torze 06",
+      "type": "bus",
+      "lat": 50.0548243,
+      "lon": 21.9935332
+    },
+    {
+      "id": 13030224948,
+      "name": "Wyzwolenia / Ujejskiego 03",
+      "type": "bus",
+      "lat": 50.0546381,
+      "lon": 21.9934161
+    },
+    {
+      "id": 8363136219,
+      "name": "Załęska / Konf. Barskich 01",
+      "type": "bus",
+      "lat": 50.0460473,
+      "lon": 22.0280942
+    },
+    {
+      "id": 8363075394,
+      "name": "Załęska / Konf. Barskich 02",
+      "type": "bus",
+      "lat": 50.0469035,
+      "lon": 22.028986
+    },
+    {
+      "id": 8363075390,
+      "name": "Załęska / Rzecha 04",
+      "type": "bus",
+      "lat": 50.0584849,
+      "lon": 22.0356004
+    },
+    {
+      "id": 8363136221,
+      "name": "Załęska / Rzecha 05",
+      "type": "bus",
+      "lat": 50.0582982,
+      "lon": 22.0351825
+    },
+    {
+      "id": 12945252992,
+      "name": "Załęska / Spichlerzowa 09",
+      "type": "bus",
+      "lat": 50.0653448,
+      "lon": 22.0445772
+    },
+    {
+      "id": 12945252996,
+      "name": "Załęska / Spichlerzowa 10",
+      "type": "bus",
+      "lat": 50.0656618,
+      "lon": 22.0455152
+    },
+    {
+      "id": 12945252989,
+      "name": "Załęska zakład karny 06",
+      "type": "bus",
+      "lat": 50.061378,
+      "lon": 22.0375347
+    },
+    {
+      "id": 12945252991,
+      "name": "Załęska zakład karny 07",
+      "type": "bus",
+      "lat": 50.061669,
+      "lon": 22.0378434
+    },
+    {
+      "id": 4992602595,
+      "name": "Zwięczycka / Podkarpacka 02",
+      "type": "bus",
+      "lat": 49.9945275,
+      "lon": 21.9588174
+    },
+    {
+      "id": 4992602597,
+      "name": "Zwięczycka staw 03",
+      "type": "bus",
+      "lat": 49.9941733,
+      "lon": 21.9618535
+    },
+    {
+      "id": 4992602596,
+      "name": "Zwięczycka staw 04",
+      "type": "bus",
+      "lat": 49.9944353,
+      "lon": 21.9624179
+    },
+    {
+      "id": 14155859707,
+      "name": "Zygmunta I Starego / Warneńczyka 02",
+      "type": "bus",
+      "lat": 50.0337727,
+      "lon": 22.048385
+    },
+    {
+      "id": 14155859706,
+      "name": "Zygmunta I Starego / Władysława IV 01",
+      "type": "bus",
+      "lat": 50.0339278,
+      "lon": 22.0485817
+    },
+    {
+      "id": 13030199580,
+      "name": "stanowisko 0 (MKS)",
+      "type": "bus",
+      "lat": 50.0420622,
+      "lon": 22.0042604
+    },
+    {
+      "id": 6993804498,
+      "name": "stanowisko 1",
+      "type": "bus",
+      "lat": 50.0429807,
+      "lon": 21.994131
+    },
+    {
+      "id": 13030199581,
+      "name": "stanowisko 1 (M)",
+      "type": "bus",
+      "lat": 50.0424079,
+      "lon": 22.004247
+    },
+    {
+      "id": 13030199588,
+      "name": "stanowisko 10",
+      "type": "bus",
+      "lat": 50.0421064,
+      "lon": 22.0031106
+    },
+    {
+      "id": 6993804499,
+      "name": "stanowisko 2",
+      "type": "bus",
+      "lat": 50.043031,
+      "lon": 21.9944479
+    },
+    {
+      "id": 13030199582,
+      "name": "stanowisko 2",
+      "type": "bus",
+      "lat": 50.0423993,
+      "lon": 22.003993
+    },
+    {
+      "id": 6993804500,
+      "name": "stanowisko 3",
+      "type": "bus",
+      "lat": 50.0428387,
+      "lon": 21.9947057
+    },
+    {
+      "id": 13030199583,
+      "name": "stanowisko 3",
+      "type": "bus",
+      "lat": 50.0423901,
+      "lon": 22.0037239
+    },
+    {
+      "id": 6993804501,
+      "name": "stanowisko 4",
+      "type": "bus",
+      "lat": 50.0426197,
+      "lon": 21.994666
+    },
+    {
+      "id": 13030199584,
+      "name": "stanowisko 4",
+      "type": "bus",
+      "lat": 50.0423838,
+      "lon": 22.0034691
+    },
+    {
+      "id": 13030199585,
+      "name": "stanowisko 5",
+      "type": "bus",
+      "lat": 50.0423723,
+      "lon": 22.0032116
+    },
+    {
+      "id": 6993804503,
+      "name": "stanowisko 6",
+      "type": "bus",
+      "lat": 50.0424737,
+      "lon": 21.9941344
+    },
+    {
+      "id": 13030199586,
+      "name": "stanowisko 6",
+      "type": "bus",
+      "lat": 50.0423631,
+      "lon": 22.0029524
+    },
+    {
+      "id": 6993804504,
+      "name": "stanowisko 7",
+      "type": "bus",
+      "lat": 50.0425475,
+      "lon": 21.9939118
+    },
+    {
+      "id": 13030199587,
+      "name": "stanowisko 7",
+      "type": "bus",
+      "lat": 50.0423516,
+      "lon": 22.0026761
+    },
+    {
+      "id": 6993804505,
+      "name": "stanowisko 8",
+      "type": "bus",
+      "lat": 50.0428007,
+      "lon": 21.9938273
+    },
+    {
+      "id": 13030199589,
+      "name": "stanowisko 8",
+      "type": "bus",
+      "lat": 50.0420817,
+      "lon": 22.0037329
+    },
+    {
+      "id": 13030199590,
+      "name": "stanowisko 9",
+      "type": "bus",
+      "lat": 50.0420972,
+      "lon": 22.0034307
+    },
+    {
+      "id": 6993804502,
+      "name": "stanowsko 5",
+      "type": "bus",
+      "lat": 50.0424149,
+      "lon": 21.9943247
+    },
+    {
+      "id": 13030060758,
+      "name": "Św. Rocha granica 16",
+      "type": "bus",
+      "lat": 50.0043846,
+      "lon": 22.0844749
+    },
+    {
+      "id": 12945256615,
+      "name": "Św. Rocha górka 10",
+      "type": "bus",
+      "lat": 50.0081821,
+      "lon": 22.0659891
+    },
+    {
+      "id": 10797378998,
+      "name": "Św. Rocha kościół 14",
+      "type": "bus",
+      "lat": 50.0039706,
+      "lon": 22.0772973
+    },
+    {
+      "id": 13030060759,
+      "name": "Św. Rocha lasek 13",
+      "type": "bus",
+      "lat": 50.0046943,
+      "lon": 22.0744873
+    },
+    {
+      "id": 14155834200,
+      "name": "Św. Walentego 01",
+      "type": "bus",
+      "lat": 50.0008744,
+      "lon": 22.0692983
+    },
+    {
+      "id": 14155859701,
+      "name": "Św. Walentego 02",
+      "type": "bus",
+      "lat": 50.0009997,
+      "lon": 22.0692607
+    },
+    {
+      "id": 12945458781,
+      "name": "Żołnierzy 9 DP / Świętokrzyska 04",
+      "type": "bus",
+      "lat": 50.0146813,
+      "lon": 21.9576691
+    },
+    {
+      "id": 12945458784,
+      "name": "Żołnierzy 9 DP bloki 06",
+      "type": "bus",
+      "lat": 50.0157064,
+      "lon": 21.9503403
+    },
+    {
+      "id": 12945458782,
+      "name": "Żołnierzy 9 DP cmentarz 01",
+      "type": "bus",
+      "lat": 50.0151081,
+      "lon": 21.9563536
+    },
+    {
+      "id": 11165075135,
+      "name": "Rzeszów Baranówka",
+      "type": "train",
+      "lat": 50.0643701,
+      "lon": 21.9890804
+    },
+    {
+      "id": 10973886009,
+      "name": "Rzeszów Centrum",
+      "type": "train",
+      "lat": 50.0431042,
+      "lon": 21.9980994
+    },
+    {
+      "id": 11165075134,
+      "name": "Rzeszów Dworzysko",
+      "type": "train",
+      "lat": 50.07792,
+      "lon": 21.9683984
+    },
+    {
+      "id": 3438299348,
+      "name": "Rzeszów Główny",
+      "type": "train",
+      "lat": 50.0429924,
+      "lon": 22.006059
+    },
+    {
+      "id": 2211639687,
+      "name": "Rzeszów Miłocin",
+      "type": "train",
+      "lat": 50.0756228,
+      "lon": 21.9872147
+    },
+    {
+      "id": 2158315914,
+      "name": "Rzeszów Osiedle",
+      "type": "train",
+      "lat": 50.0225878,
+      "lon": 21.9777599
+    },
+    {
+      "id": 10973572709,
+      "name": "Rzeszów Pobitno",
+      "type": "train",
+      "lat": 50.0524311,
+      "lon": 22.0306142
+    },
+    {
+      "id": 11137404918,
+      "name": "Rzeszów Politechnika",
+      "type": "train",
+      "lat": 50.0271625,
+      "lon": 21.9836467
+    },
+    {
+      "id": 11007698997,
+      "name": "Rzeszów Staromieście",
+      "type": "train",
+      "lat": 50.0628258,
+      "lon": 21.9923951
+    },
+    {
+      "id": 3393263052,
+      "name": "Rzeszów Staroniwa",
+      "type": "train",
+      "lat": 50.038491,
+      "lon": 21.9897333
+    },
+    {
+      "id": 6653112852,
+      "name": "Rzeszów Zachodni",
+      "type": "train",
+      "lat": 50.0529708,
+      "lon": 21.994126
+    },
+    {
+      "id": 2020068988,
+      "name": "Rzeszów Załęże",
+      "type": "train",
+      "lat": 50.0585326,
+      "lon": 22.0693278
+    },
+    {
+      "id": 2158357620,
+      "name": "Rzeszów Zwięczyca",
+      "type": "train",
+      "lat": 50.0059268,
+      "lon": 21.957168
+    }
+  ]
+}

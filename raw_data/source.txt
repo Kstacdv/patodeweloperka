@@ -1,0 +1,11 @@
+GIOŚ Bank Danych Pomiarowych (2023, 2024):
+https://powietrze.gios.gov.pl/pjp/archives
+
+Kaggle Dataset - Apartment Prices in Poland (08-2023 do 06-2024):
+https://www.kaggle.com/datasets/krzysztofjamroz/apartment-prices-in-poland
+
+OpenStreetMap:
+https://www.openstreetmap.org/
+
+Overpass API (wyciąganie danych z OpenStreetMap):
+https://overpass-api.de/

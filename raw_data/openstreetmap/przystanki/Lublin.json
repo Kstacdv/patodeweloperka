@@ -1,0 +1,6138 @@
+{
+  "city": "Lublin",
+  "osm_name": "Lublin",
+  "stops": [
+    {
+      "id": 2269841212,
+      "name": null,
+      "type": "bus",
+      "lat": 51.1811118,
+      "lon": 22.5892897
+    },
+    {
+      "id": 2269841214,
+      "name": null,
+      "type": "bus",
+      "lat": 51.181117,
+      "lon": 22.588558
+    },
+    {
+      "id": 4341766645,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2306894,
+      "lon": 22.6160194
+    },
+    {
+      "id": 5688086051,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2528416,
+      "lon": 22.5047632
+    },
+    {
+      "id": 5688086052,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2532365,
+      "lon": 22.5051644
+    },
+    {
+      "id": 6764062237,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2466439,
+      "lon": 22.5670039
+    },
+    {
+      "id": 11504054187,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2317081,
+      "lon": 22.5657734
+    },
+    {
+      "id": 11504054189,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2313123,
+      "lon": 22.5648973
+    },
+    {
+      "id": 11504054191,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2316068,
+      "lon": 22.5655766
+    },
+    {
+      "id": 11504054193,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2315261,
+      "lon": 22.5653841
+    },
+    {
+      "id": 11504054195,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2314817,
+      "lon": 22.5652846
+    },
+    {
+      "id": 11504054197,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2314364,
+      "lon": 22.5651879
+    },
+    {
+      "id": 11504054199,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2315666,
+      "lon": 22.5654784
+    },
+    {
+      "id": 11504054201,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2316551,
+      "lon": 22.5656771
+    },
+    {
+      "id": 11504054203,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2313985,
+      "lon": 22.56509
+    },
+    {
+      "id": 11504054205,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2313592,
+      "lon": 22.5649952
+    },
+    {
+      "id": 11504054208,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2312721,
+      "lon": 22.564798
+    },
+    {
+      "id": 11504054209,
+      "name": null,
+      "type": "bus",
+      "lat": 51.231532,
+      "lon": 22.565845
+    },
+    {
+      "id": 11504054210,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2314856,
+      "lon": 22.5657628
+    },
+    {
+      "id": 11504054211,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2314391,
+      "lon": 22.5656611
+    },
+    {
+      "id": 11504054212,
+      "name": null,
+      "type": "bus",
+      "lat": 51.231397,
+      "lon": 22.5655607
+    },
+    {
+      "id": 11504054213,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2313498,
+      "lon": 22.5654625
+    },
+    {
+      "id": 11504054214,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2313037,
+      "lon": 22.5653655
+    },
+    {
+      "id": 11504054215,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2312592,
+      "lon": 22.5652705
+    },
+    {
+      "id": 11504054216,
+      "name": null,
+      "type": "bus",
+      "lat": 51.231213,
+      "lon": 22.5651745
+    },
+    {
+      "id": 11504054217,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2311692,
+      "lon": 22.5650764
+    },
+    {
+      "id": 11504054218,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2311214,
+      "lon": 22.5649701
+    },
+    {
+      "id": 11504054219,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2310789,
+      "lon": 22.5648829
+    },
+    {
+      "id": 11504054220,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2309898,
+      "lon": 22.5651019
+    },
+    {
+      "id": 11504054221,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2310314,
+      "lon": 22.5651949
+    },
+    {
+      "id": 11504054222,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2310624,
+      "lon": 22.5652894
+    },
+    {
+      "id": 11504054223,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2311151,
+      "lon": 22.5653928
+    },
+    {
+      "id": 11504054224,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2311595,
+      "lon": 22.5654873
+    },
+    {
+      "id": 11504054225,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2312122,
+      "lon": 22.5655885
+    },
+    {
+      "id": 11504054226,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2312524,
+      "lon": 22.5656859
+    },
+    {
+      "id": 11504054227,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2312897,
+      "lon": 22.5657773
+    },
+    {
+      "id": 11504054228,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2314355,
+      "lon": 22.5660764
+    },
+    {
+      "id": 11504054229,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2313782,
+      "lon": 22.5659768
+    },
+    {
+      "id": 11504054230,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2313361,
+      "lon": 22.5658794
+    },
+    {
+      "id": 11504054232,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2308449,
+      "lon": 22.5653144
+    },
+    {
+      "id": 11504054233,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2308926,
+      "lon": 22.5654118
+    },
+    {
+      "id": 11504054234,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2309379,
+      "lon": 22.5655093
+    },
+    {
+      "id": 11504054235,
+      "name": null,
+      "type": "bus",
+      "lat": 51.230985,
+      "lon": 22.565606
+    },
+    {
+      "id": 11504054236,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2310271,
+      "lon": 22.5657072
+    },
+    {
+      "id": 11504054237,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2310684,
+      "lon": 22.5658014
+    },
+    {
+      "id": 11504054238,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2311159,
+      "lon": 22.5659099
+    },
+    {
+      "id": 11504054239,
+      "name": null,
+      "type": "bus",
+      "lat": 51.231164,
+      "lon": 22.5660011
+    },
+    {
+      "id": 11504054240,
+      "name": null,
+      "type": "bus",
+      "lat": 51.231207,
+      "lon": 22.5661
+    },
+    {
+      "id": 11504054241,
+      "name": null,
+      "type": "bus",
+      "lat": 51.231255,
+      "lon": 22.5661997
+    },
+    {
+      "id": 11682735276,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2340953,
+      "lon": 22.6376556
+    },
+    {
+      "id": 11711791277,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2318611,
+      "lon": 22.5666191
+    },
+    {
+      "id": 13524598725,
+      "name": null,
+      "type": "bus",
+      "lat": 51.268139,
+      "lon": 22.5932236
+    },
+    {
+      "id": 13524598726,
+      "name": null,
+      "type": "bus",
+      "lat": 51.2681309,
+      "lon": 22.599583
+    },
+    {
+      "id": 3348267112,
+      "name": "Abramowice 01",
+      "type": "bus",
+      "lat": 51.1967897,
+      "lon": 22.5861956
+    },
+    {
+      "id": 3348267113,
+      "name": "Abramowice 02",
+      "type": "bus",
+      "lat": 51.1974261,
+      "lon": 22.5860441
+    },
+    {
+      "id": 839912599,
+      "name": "Abramowicka - posesja 102 NŻ 01",
+      "type": "bus",
+      "lat": 51.1887268,
+      "lon": 22.585413
+    },
+    {
+      "id": 839912822,
+      "name": "Abramowicka - posesja 102 NŻ 02",
+      "type": "bus",
+      "lat": 51.1895609,
+      "lon": 22.5857198
+    },
+    {
+      "id": 839912776,
+      "name": "Abramowicka Dominów 01",
+      "type": "bus",
+      "lat": 51.1753968,
+      "lon": 22.5855644
+    },
+    {
+      "id": 839912324,
+      "name": "Abramowicka Dominów 02",
+      "type": "bus",
+      "lat": 51.1760422,
+      "lon": 22.5860254
+    },
+    {
+      "id": 1090070316,
+      "name": "Akademia W. Pola 01",
+      "type": "bus",
+      "lat": 51.2700207,
+      "lon": 22.5586075
+    },
+    {
+      "id": 1090070330,
+      "name": "Akademia W. Pola 02",
+      "type": "bus",
+      "lat": 51.2693462,
+      "lon": 22.5595523
+    },
+    {
+      "id": 1088829400,
+      "name": "Andersa - cmentarz NŻ 01",
+      "type": "bus",
+      "lat": 51.2592242,
+      "lon": 22.5798401
+    },
+    {
+      "id": 1088829394,
+      "name": "Andersa - cmentarz NŻ 02",
+      "type": "bus",
+      "lat": 51.2598004,
+      "lon": 22.5785324
+    },
+    {
+      "id": 3790936849,
+      "name": "Arena Lublin NŻ 01",
+      "type": "bus",
+      "lat": 51.2318804,
+      "lon": 22.5604116
+    },
+    {
+      "id": 3790936846,
+      "name": "Arena Lublin NŻ 02",
+      "type": "bus",
+      "lat": 51.232428,
+      "lon": 22.562985
+    },
+    {
+      "id": 4878596223,
+      "name": "Arena Lublin NŻ 03",
+      "type": "bus",
+      "lat": 51.2316763,
+      "lon": 22.5621902
+    },
+    {
+      "id": 4878596222,
+      "name": "Arena Lublin NŻ 04",
+      "type": "bus",
+      "lat": 51.2327688,
+      "lon": 22.5609969
+    },
+    {
+      "id": 839912460,
+      "name": "Betonowa 01",
+      "type": "bus",
+      "lat": 51.2244468,
+      "lon": 22.5481659
+    },
+    {
+      "id": 839912350,
+      "name": "Betonowa 02",
+      "type": "bus",
+      "lat": 51.2242662,
+      "lon": 22.5481019
+    },
+    {
+      "id": 838772952,
+      "name": "Biskupa Fulmana 01",
+      "type": "bus",
+      "lat": 51.1998929,
+      "lon": 22.5418709
+    },
+    {
+      "id": 838772887,
+      "name": "Biskupa Fulmana 02",
+      "type": "bus",
+      "lat": 51.2008758,
+      "lon": 22.5425743
+    },
+    {
+      "id": 14290809671,
+      "name": "Biskupie - obwodnica 02",
+      "type": "bus",
+      "lat": 51.2481619,
+      "lon": 22.6555896
+    },
+    {
+      "id": 14290809672,
+      "name": "Biskupie - skrzyżowanie 02",
+      "type": "bus",
+      "lat": 51.2469092,
+      "lon": 22.6645361
+    },
+    {
+      "id": 2280842961,
+      "name": "Bluszczowa 01",
+      "type": "bus",
+      "lat": 51.2784279,
+      "lon": 22.5875479
+    },
+    {
+      "id": 2280842962,
+      "name": "Bluszczowa 02",
+      "type": "bus",
+      "lat": 51.2786677,
+      "lon": 22.5889579
+    },
+    {
+      "id": 4263567216,
+      "name": "Bociania 01",
+      "type": "bus",
+      "lat": 51.2278036,
+      "lon": 22.5119561
+    },
+    {
+      "id": 838773419,
+      "name": "Bociania 02",
+      "type": "bus",
+      "lat": 51.2272579,
+      "lon": 22.5113466
+    },
+    {
+      "id": 1092164748,
+      "name": "Bogdanówka 01",
+      "type": "bus",
+      "lat": 51.2674445,
+      "lon": 22.5139304
+    },
+    {
+      "id": 1092164742,
+      "name": "Bogdanówka 02",
+      "type": "bus",
+      "lat": 51.2676475,
+      "lon": 22.5130907
+    },
+    {
+      "id": 644884072,
+      "name": "Bohaterów M. Cassino 01",
+      "type": "bus",
+      "lat": 51.2472486,
+      "lon": 22.5059387
+    },
+    {
+      "id": 1093136169,
+      "name": "Bohaterów M. Cassino 02",
+      "type": "bus",
+      "lat": 51.2466236,
+      "lon": 22.5066292
+    },
+    {
+      "id": 5693220271,
+      "name": "Bohaterów M. Cassino 03",
+      "type": "bus",
+      "lat": 51.2477986,
+      "lon": 22.5069627
+    },
+    {
+      "id": 1092147226,
+      "name": "Botaniczna 01",
+      "type": "bus",
+      "lat": 51.2565715,
+      "lon": 22.516628
+    },
+    {
+      "id": 3104933235,
+      "name": "Braci Krausse NŻ 01",
+      "type": "bus",
+      "lat": 51.2292327,
+      "lon": 22.6490998
+    },
+    {
+      "id": 1090061484,
+      "name": "Braci Wieniawskich 01",
+      "type": "bus",
+      "lat": 51.2626759,
+      "lon": 22.5417022
+    },
+    {
+      "id": 1090061482,
+      "name": "Braci Wieniawskich 02",
+      "type": "bus",
+      "lat": 51.2609679,
+      "lon": 22.5405969
+    },
+    {
+      "id": 1088867642,
+      "name": "Brama Krakowska 01",
+      "type": "bus",
+      "lat": 51.2485258,
+      "lon": 22.566144
+    },
+    {
+      "id": 836158737,
+      "name": "Brama Krakowska 02",
+      "type": "bus",
+      "lat": 51.2466471,
+      "lon": 22.5665831
+    },
+    {
+      "id": 1092806838,
+      "name": "Brama Krakowska 04",
+      "type": "bus",
+      "lat": 51.2465099,
+      "lon": 22.5669902
+    },
+    {
+      "id": 4349048315,
+      "name": "Brzegowa NŻ 01",
+      "type": "bus",
+      "lat": 51.2276316,
+      "lon": 22.6540439
+    },
+    {
+      "id": 838772920,
+      "name": "Brzeskiej 01",
+      "type": "bus",
+      "lat": 51.2360453,
+      "lon": 22.5358278
+    },
+    {
+      "id": 838773331,
+      "name": "Brzeskiej 02",
+      "type": "bus",
+      "lat": 51.2355319,
+      "lon": 22.5367341
+    },
+    {
+      "id": 5156856339,
+      "name": "Brzeskiej II 01",
+      "type": "bus",
+      "lat": 51.2350259,
+      "lon": 22.5397896
+    },
+    {
+      "id": 5156856338,
+      "name": "Brzeskiej II 02",
+      "type": "bus",
+      "lat": 51.2347121,
+      "lon": 22.5407842
+    },
+    {
+      "id": 839913079,
+      "name": "Budowlana 01",
+      "type": "bus",
+      "lat": 51.2054117,
+      "lon": 22.5641646
+    },
+    {
+      "id": 839912705,
+      "name": "Budowlana 02",
+      "type": "bus",
+      "lat": 51.2050037,
+      "lon": 22.5638077
+    },
+    {
+      "id": 839912435,
+      "name": "Budowlana 03",
+      "type": "bus",
+      "lat": 51.2068495,
+      "lon": 22.5640446
+    },
+    {
+      "id": 839912976,
+      "name": "Budowlana 04",
+      "type": "bus",
+      "lat": 51.2064015,
+      "lon": 22.5642225
+    },
+    {
+      "id": 7183787326,
+      "name": "Bukowa 01",
+      "type": "bus",
+      "lat": 51.2282435,
+      "lon": 22.5813449
+    },
+    {
+      "id": 11812158172,
+      "name": "Bukowa 02",
+      "type": "bus",
+      "lat": 51.2279245,
+      "lon": 22.5819802
+    },
+    {
+      "id": 1090076974,
+      "name": "Bursaki 01",
+      "type": "bus",
+      "lat": 51.2719163,
+      "lon": 22.5701896
+    },
+    {
+      "id": 2270734601,
+      "name": "Bursaki 02",
+      "type": "bus",
+      "lat": 51.2727101,
+      "lon": 22.5700878
+    },
+    {
+      "id": 5385402127,
+      "name": "Bursaki II NŻ 01",
+      "type": "bus",
+      "lat": 51.2757913,
+      "lon": 22.5697168
+    },
+    {
+      "id": 5385393288,
+      "name": "Bursaki II NŻ 02",
+      "type": "bus",
+      "lat": 51.2755158,
+      "lon": 22.5708561
+    },
+    {
+      "id": 1090074227,
+      "name": "Ceramiczna NŻ 01",
+      "type": "bus",
+      "lat": 51.2701066,
+      "lon": 22.5624938
+    },
+    {
+      "id": 1090074222,
+      "name": "Ceramiczna NŻ 02",
+      "type": "bus",
+      "lat": 51.2699281,
+      "lon": 22.5645963
+    },
+    {
+      "id": 1088928092,
+      "name": "Chodźki - szpital 01",
+      "type": "bus",
+      "lat": 51.2610528,
+      "lon": 22.5647712
+    },
+    {
+      "id": 2265928674,
+      "name": "Chodźki - szpital 03",
+      "type": "bus",
+      "lat": 51.260913,
+      "lon": 22.564076
+    },
+    {
+      "id": 1088928087,
+      "name": "Chodźki Szpital 02",
+      "type": "bus",
+      "lat": 51.2602411,
+      "lon": 22.5656254
+    },
+    {
+      "id": 11861985873,
+      "name": "Chodźki Szpital 05",
+      "type": "bus",
+      "lat": 51.2607971,
+      "lon": 22.5642787
+    },
+    {
+      "id": 3579140059,
+      "name": "Choiny 01",
+      "type": "bus",
+      "lat": 51.2838599,
+      "lon": 22.5512248
+    },
+    {
+      "id": 3579140060,
+      "name": "Choiny 02",
+      "type": "bus",
+      "lat": 51.2840177,
+      "lon": 22.5507614
+    },
+    {
+      "id": 838773361,
+      "name": "Cienista 01",
+      "type": "bus",
+      "lat": 51.1681135,
+      "lon": 22.4992668
+    },
+    {
+      "id": 838773301,
+      "name": "Cienista 02",
+      "type": "bus",
+      "lat": 51.1688758,
+      "lon": 22.4999634
+    },
+    {
+      "id": 838773244,
+      "name": "Cienista 03",
+      "type": "bus",
+      "lat": 51.1679692,
+      "lon": 22.4980133
+    },
+    {
+      "id": 839912721,
+      "name": "Ciepłownicza NŻ 01",
+      "type": "bus",
+      "lat": 51.2111879,
+      "lon": 22.5595548
+    },
+    {
+      "id": 839913020,
+      "name": "Ciepłownicza NŻ 02",
+      "type": "bus",
+      "lat": 51.2115264,
+      "lon": 22.5590521
+    },
+    {
+      "id": 1091985649,
+      "name": "Cisowa 01",
+      "type": "bus",
+      "lat": 51.2507969,
+      "lon": 22.5101109
+    },
+    {
+      "id": 836158763,
+      "name": "Cisowa 02",
+      "type": "bus",
+      "lat": 51.250412,
+      "lon": 22.5110511
+    },
+    {
+      "id": 6766458152,
+      "name": "Cukrownicza 03",
+      "type": "bus",
+      "lat": 51.2294914,
+      "lon": 22.5562955
+    },
+    {
+      "id": 4140668129,
+      "name": "Cukrownicza NŻ 02",
+      "type": "bus",
+      "lat": 51.2301334,
+      "lon": 22.5567475
+    },
+    {
+      "id": 2162558910,
+      "name": "Czechowska 01",
+      "type": "bus",
+      "lat": 51.250907,
+      "lon": 22.5479187
+    },
+    {
+      "id": 2162558907,
+      "name": "Czechowska 02",
+      "type": "bus",
+      "lat": 51.2519573,
+      "lon": 22.5505345
+    },
+    {
+      "id": 12634576492,
+      "name": "Czeremchowa 02",
+      "type": "bus",
+      "lat": 51.2534046,
+      "lon": 22.5217206
+    },
+    {
+      "id": 1088845037,
+      "name": "Czwartek 01",
+      "type": "bus",
+      "lat": 51.2552832,
+      "lon": 22.5703019
+    },
+    {
+      "id": 1088845043,
+      "name": "Czwartek 02",
+      "type": "bus",
+      "lat": 51.2545992,
+      "lon": 22.5696932
+    },
+    {
+      "id": 4341362339,
+      "name": "Daszyńskiego 01",
+      "type": "bus",
+      "lat": 51.262141,
+      "lon": 22.5987314
+    },
+    {
+      "id": 11940338938,
+      "name": "Daszyńskiego 02",
+      "type": "bus",
+      "lat": 51.2623298,
+      "lon": 22.5985638
+    },
+    {
+      "id": 3051820362,
+      "name": "Dobrzańskiego NŻ 01",
+      "type": "bus",
+      "lat": 51.2208891,
+      "lon": 22.6196487
+    },
+    {
+      "id": 3051820361,
+      "name": "Dobrzańskiego NŻ 02",
+      "type": "bus",
+      "lat": 51.2216037,
+      "lon": 22.6183817
+    },
+    {
+      "id": 2268103926,
+      "name": "Dolna 3 Maja 01",
+      "type": "bus",
+      "lat": 51.2524125,
+      "lon": 22.5604769
+    },
+    {
+      "id": 11217790234,
+      "name": "Dom Kolejarza 01",
+      "type": "bus",
+      "lat": 51.2282436,
+      "lon": 22.5714346
+    },
+    {
+      "id": 839913049,
+      "name": "Domeyki 01",
+      "type": "bus",
+      "lat": 51.2059956,
+      "lon": 22.552309
+    },
+    {
+      "id": 839912257,
+      "name": "Domeyki 02",
+      "type": "bus",
+      "lat": 51.2062251,
+      "lon": 22.5502497
+    },
+    {
+      "id": 4347900571,
+      "name": "Dominowska NŻ 01",
+      "type": "bus",
+      "lat": 51.186941,
+      "lon": 22.5966769
+    },
+    {
+      "id": 4347900572,
+      "name": "Dominowska NŻ 02",
+      "type": "bus",
+      "lat": 51.1876211,
+      "lon": 22.5967441
+    },
+    {
+      "id": 1093167398,
+      "name": "Doświadczalna 01",
+      "type": "bus",
+      "lat": 51.2240635,
+      "lon": 22.6327127
+    },
+    {
+      "id": 1821295171,
+      "name": "Doświadczalna 02",
+      "type": "bus",
+      "lat": 51.224026,
+      "lon": 22.6312628
+    },
+    {
+      "id": 886009234,
+      "name": "Doświadczalna 03",
+      "type": "bus",
+      "lat": 51.2233611,
+      "lon": 22.631466
+    },
+    {
+      "id": 3117380112,
+      "name": "Doświadczalna 05",
+      "type": "bus",
+      "lat": 51.2231373,
+      "lon": 22.6327519
+    },
+    {
+      "id": 2268254735,
+      "name": "Dożynkowa 01",
+      "type": "bus",
+      "lat": 51.2758068,
+      "lon": 22.5740186
+    },
+    {
+      "id": 2268254736,
+      "name": "Dożynkowa 02",
+      "type": "bus",
+      "lat": 51.2751262,
+      "lon": 22.5734929
+    },
+    {
+      "id": 2280842963,
+      "name": "Dożynkowa 03",
+      "type": "bus",
+      "lat": 51.2757194,
+      "lon": 22.575391
+    },
+    {
+      "id": 5385393287,
+      "name": "Dożynkowa 05",
+      "type": "bus",
+      "lat": 51.2756546,
+      "lon": 22.5728625
+    },
+    {
+      "id": 1093172186,
+      "name": "Dulęby 01",
+      "type": "bus",
+      "lat": 51.2299794,
+      "lon": 22.5945767
+    },
+    {
+      "id": 1093172184,
+      "name": "Dulęby 02",
+      "type": "bus",
+      "lat": 51.2306018,
+      "lon": 22.5934235
+    },
+    {
+      "id": 13962197786,
+      "name": "Dunikowskiego - osiedle 01",
+      "type": "bus",
+      "lat": 51.2214624,
+      "lon": 22.5715232
+    },
+    {
+      "id": 13962197788,
+      "name": "Dunikowskiego - osiedle 02",
+      "type": "bus",
+      "lat": 51.2197676,
+      "lon": 22.5716312
+    },
+    {
+      "id": 13962197785,
+      "name": "Dunikowskiego - szpital 01",
+      "type": "bus",
+      "lat": 51.2160349,
+      "lon": 22.5712519
+    },
+    {
+      "id": 13962197787,
+      "name": "Dunikowskiego - szpital 02",
+      "type": "bus",
+      "lat": 51.2155831,
+      "lon": 22.5714463
+    },
+    {
+      "id": 3729609556,
+      "name": "Dworzec Lublin - Kunickiego 01",
+      "type": "bus",
+      "lat": 51.2313412,
+      "lon": 22.5715397
+    },
+    {
+      "id": 839912578,
+      "name": "Dworzec Lublin - Kunickiego 02",
+      "type": "bus",
+      "lat": 51.2295094,
+      "lon": 22.5723267
+    },
+    {
+      "id": 11495497605,
+      "name": "Dworzec Lublin 51",
+      "type": "bus",
+      "lat": 51.2319247,
+      "lon": 22.5667817
+    },
+    {
+      "id": 11495497604,
+      "name": "Dworzec Lublin 52",
+      "type": "bus",
+      "lat": 51.2319746,
+      "lon": 22.5668985
+    },
+    {
+      "id": 11508448066,
+      "name": "Dworzec Lublin 53",
+      "type": "bus",
+      "lat": 51.2313315,
+      "lon": 22.567034
+    },
+    {
+      "id": 1090113362,
+      "name": "Dworzec Północny 01",
+      "type": "bus",
+      "lat": 51.2427431,
+      "lon": 22.5973043
+    },
+    {
+      "id": 1090113360,
+      "name": "Dworzec Północny 02",
+      "type": "bus",
+      "lat": 51.2428431,
+      "lon": 22.5969977
+    },
+    {
+      "id": 2268399475,
+      "name": "Dworzec Towarowy PKP II 02",
+      "type": "bus",
+      "lat": 51.2355501,
+      "lon": 22.6301481
+    },
+    {
+      "id": 3104933233,
+      "name": "Dworzec Towarowy PKP II NŻ 01",
+      "type": "bus",
+      "lat": 51.2353889,
+      "lon": 22.6301434
+    },
+    {
+      "id": 2864545484,
+      "name": "Dworzec Towarowy PKP NŻ 01",
+      "type": "bus",
+      "lat": 51.2358489,
+      "lon": 22.624897
+    },
+    {
+      "id": 2268399473,
+      "name": "Dworzec Towarowy PKP NŻ 02",
+      "type": "bus",
+      "lat": 51.2360418,
+      "lon": 22.6239933
+    },
+    {
+      "id": 1092161298,
+      "name": "Dzbenin 01",
+      "type": "bus",
+      "lat": 51.2793401,
+      "lon": 22.5047101
+    },
+    {
+      "id": 1092161301,
+      "name": "Dzbenin 02",
+      "type": "bus",
+      "lat": 51.2783104,
+      "lon": 22.5053856
+    },
+    {
+      "id": 838773235,
+      "name": "Dziewanny 01",
+      "type": "bus",
+      "lat": 51.2352542,
+      "lon": 22.5109988
+    },
+    {
+      "id": 838772936,
+      "name": "Dziewanny 02",
+      "type": "bus",
+      "lat": 51.2345187,
+      "lon": 22.5116492
+    },
+    {
+      "id": 9103357518,
+      "name": "Dziubińskiej NŻ 01",
+      "type": "bus",
+      "lat": 51.2514535,
+      "lon": 22.6354222
+    },
+    {
+      "id": 9103348600,
+      "name": "Dziubińskiej NŻ 02",
+      "type": "bus",
+      "lat": 51.2523394,
+      "lon": 22.6351037
+    },
+    {
+      "id": 838772901,
+      "name": "Dąbrowa 02",
+      "type": "bus",
+      "lat": 51.1816987,
+      "lon": 22.542292
+    },
+    {
+      "id": 839912673,
+      "name": "Dąbrowska 01",
+      "type": "bus",
+      "lat": 51.2265585,
+      "lon": 22.5728047
+    },
+    {
+      "id": 839913062,
+      "name": "Dąbrowska 02",
+      "type": "bus",
+      "lat": 51.2256669,
+      "lon": 22.5736043
+    },
+    {
+      "id": 839912697,
+      "name": "Elektrociepłownia NŻ 01",
+      "type": "bus",
+      "lat": 51.2174153,
+      "lon": 22.5560947
+    },
+    {
+      "id": 839913015,
+      "name": "Elektrociepłownia NŻ 02",
+      "type": "bus",
+      "lat": 51.2175714,
+      "lon": 22.5568656
+    },
+    {
+      "id": 839912225,
+      "name": "Elektromontaż 01",
+      "type": "bus",
+      "lat": 51.2026214,
+      "lon": 22.5594284
+    },
+    {
+      "id": 839912754,
+      "name": "Elektromontaż 02",
+      "type": "bus",
+      "lat": 51.2031747,
+      "lon": 22.5609271
+    },
+    {
+      "id": 839912373,
+      "name": "Elektromontaż 03",
+      "type": "bus",
+      "lat": 51.2033799,
+      "lon": 22.5596409
+    },
+    {
+      "id": 839912582,
+      "name": "Energetyków 02",
+      "type": "bus",
+      "lat": 51.2050772,
+      "lon": 22.5560478
+    },
+    {
+      "id": 838773349,
+      "name": "Fantastyczna 01",
+      "type": "bus",
+      "lat": 51.2281997,
+      "lon": 22.5247839
+    },
+    {
+      "id": 838773457,
+      "name": "Fantastyczna 02",
+      "type": "bus",
+      "lat": 51.2279857,
+      "lon": 22.5253107
+    },
+    {
+      "id": 2268399477,
+      "name": "Felin 01",
+      "type": "bus",
+      "lat": 51.2204767,
+      "lon": 22.6284739
+    },
+    {
+      "id": 1087804650,
+      "name": "Felin 02",
+      "type": "bus",
+      "lat": 51.2208772,
+      "lon": 22.6294364
+    },
+    {
+      "id": 5478427914,
+      "name": "Felin 03",
+      "type": "bus",
+      "lat": 51.2205731,
+      "lon": 22.6282656
+    },
+    {
+      "id": 2287909352,
+      "name": "Felin Europark 02",
+      "type": "bus",
+      "lat": 51.2200985,
+      "lon": 22.641266
+    },
+    {
+      "id": 8894989130,
+      "name": "Felin Kalinówka 01",
+      "type": "bus",
+      "lat": 51.2143655,
+      "lon": 22.6378557
+    },
+    {
+      "id": 8894989129,
+      "name": "Felin Kalinówka 02",
+      "type": "bus",
+      "lat": 51.2148776,
+      "lon": 22.6369081
+    },
+    {
+      "id": 5382737270,
+      "name": "Felin Spiessa 02",
+      "type": "bus",
+      "lat": 51.2260936,
+      "lon": 22.6531654
+    },
+    {
+      "id": 3104933237,
+      "name": "Felin Spiessa NŻ 03",
+      "type": "bus",
+      "lat": 51.2238262,
+      "lon": 22.6536379
+    },
+    {
+      "id": 4543626157,
+      "name": "Felin Uniwersytet 01",
+      "type": "bus",
+      "lat": 51.2247691,
+      "lon": 22.6346945
+    },
+    {
+      "id": 1070873461,
+      "name": "Felin Uniwersytet 02",
+      "type": "bus",
+      "lat": 51.2256748,
+      "lon": 22.6339649
+    },
+    {
+      "id": 1090117402,
+      "name": "Firlejowska 01",
+      "type": "bus",
+      "lat": 51.2404374,
+      "lon": 22.5854655
+    },
+    {
+      "id": 839912390,
+      "name": "Firlejowska 02",
+      "type": "bus",
+      "lat": 51.2405558,
+      "lon": 22.5852774
+    },
+    {
+      "id": 1092153014,
+      "name": "Gajowa 01",
+      "type": "bus",
+      "lat": 51.2674276,
+      "lon": 22.5054374
+    },
+    {
+      "id": 1092153019,
+      "name": "Gajowa 02",
+      "type": "bus",
+      "lat": 51.2663814,
+      "lon": 22.5049247
+    },
+    {
+      "id": 1087778366,
+      "name": "Galeria Labirynt 01",
+      "type": "bus",
+      "lat": 51.2522817,
+      "lon": 22.5416824
+    },
+    {
+      "id": 1087778370,
+      "name": "Galeria Labirynt 02",
+      "type": "bus",
+      "lat": 51.2513605,
+      "lon": 22.5411886
+    },
+    {
+      "id": 11380552416,
+      "name": "Galeria Labirynt 04",
+      "type": "bus",
+      "lat": 51.2514413,
+      "lon": 22.5400872
+    },
+    {
+      "id": 1092146545,
+      "name": "Gen. Zajączka 01",
+      "type": "bus",
+      "lat": 51.2551665,
+      "lon": 22.5189708
+    },
+    {
+      "id": 937205930,
+      "name": "Gen. Zajączka 02",
+      "type": "bus",
+      "lat": 51.2553447,
+      "lon": 22.5183497
+    },
+    {
+      "id": 2268191620,
+      "name": "Gnieźnieńska 01",
+      "type": "bus",
+      "lat": 51.2555425,
+      "lon": 22.4909031
+    },
+    {
+      "id": 2268191621,
+      "name": "Gnieźnieńska 02",
+      "type": "bus",
+      "lat": 51.2551168,
+      "lon": 22.4931437
+    },
+    {
+      "id": 2280842957,
+      "name": "Goździkowa 01",
+      "type": "bus",
+      "lat": 51.2777473,
+      "lon": 22.5819951
+    },
+    {
+      "id": 4341356005,
+      "name": "Goździkowa 02",
+      "type": "bus",
+      "lat": 51.2772571,
+      "lon": 22.5808492
+    },
+    {
+      "id": 1703390774,
+      "name": "Grabskiego 01",
+      "type": "bus",
+      "lat": 51.2373673,
+      "lon": 22.6044275
+    },
+    {
+      "id": 1703390778,
+      "name": "Grabskiego 02",
+      "type": "bus",
+      "lat": 51.2375715,
+      "lon": 22.603208
+    },
+    {
+      "id": 10933776030,
+      "name": "Granata 01",
+      "type": "bus",
+      "lat": 51.1983139,
+      "lon": 22.5522547
+    },
+    {
+      "id": 10933776029,
+      "name": "Granata 02",
+      "type": "bus",
+      "lat": 51.1988837,
+      "lon": 22.5536478
+    },
+    {
+      "id": 1088694999,
+      "name": "Granitowa 01",
+      "type": "bus",
+      "lat": 51.2239692,
+      "lon": 22.5018341
+    },
+    {
+      "id": 2268399463,
+      "name": "Grenadierów 01",
+      "type": "bus",
+      "lat": 51.2359978,
+      "lon": 22.620628
+    },
+    {
+      "id": 2268399468,
+      "name": "Grenadierów 02",
+      "type": "bus",
+      "lat": 51.2362932,
+      "lon": 22.6187413
+    },
+    {
+      "id": 839912375,
+      "name": "Grunwaldzka 01",
+      "type": "bus",
+      "lat": 51.2110921,
+      "lon": 22.5948135
+    },
+    {
+      "id": 839913080,
+      "name": "Grunwaldzka 02",
+      "type": "bus",
+      "lat": 51.2118144,
+      "lon": 22.5941883
+    },
+    {
+      "id": 2266169061,
+      "name": "Grygowej - osiedle 01",
+      "type": "bus",
+      "lat": 51.2421287,
+      "lon": 22.6353514
+    },
+    {
+      "id": 2282095804,
+      "name": "Grygowej - osiedle 02",
+      "type": "bus",
+      "lat": 51.2408576,
+      "lon": 22.6344461
+    },
+    {
+      "id": 886009232,
+      "name": "Grygowej 01",
+      "type": "bus",
+      "lat": 51.227391,
+      "lon": 22.619772
+    },
+    {
+      "id": 1821295183,
+      "name": "Grygowej 02",
+      "type": "bus",
+      "lat": 51.2288411,
+      "lon": 22.618833
+    },
+    {
+      "id": 1821295188,
+      "name": "Grygowej 03",
+      "type": "bus",
+      "lat": 51.228782,
+      "lon": 22.6203797
+    },
+    {
+      "id": 2120540977,
+      "name": "Grygowej 04",
+      "type": "bus",
+      "lat": 51.2274495,
+      "lon": 22.6182076
+    },
+    {
+      "id": 3845578057,
+      "name": "Górki Czechowskie NŻ 01",
+      "type": "bus",
+      "lat": 51.2772694,
+      "lon": 22.5277203
+    },
+    {
+      "id": 3845578058,
+      "name": "Górki Czechowskie NŻ 02",
+      "type": "bus",
+      "lat": 51.2775377,
+      "lon": 22.5287989
+    },
+    {
+      "id": 929034801,
+      "name": "Gęsia 01",
+      "type": "bus",
+      "lat": 51.2269259,
+      "lon": 22.4788903
+    },
+    {
+      "id": 3278284364,
+      "name": "Gęsia 02",
+      "type": "bus",
+      "lat": 51.2267025,
+      "lon": 22.4812629
+    },
+    {
+      "id": 11308486360,
+      "name": "Gęsia II 01",
+      "type": "bus",
+      "lat": 51.2269896,
+      "lon": 22.4844826
+    },
+    {
+      "id": 1087777467,
+      "name": "Głowackiego 01",
+      "type": "bus",
+      "lat": 51.2533856,
+      "lon": 22.5358238
+    },
+    {
+      "id": 1087777468,
+      "name": "Głowackiego 02",
+      "type": "bus",
+      "lat": 51.2530748,
+      "lon": 22.5365555
+    },
+    {
+      "id": 3104372110,
+      "name": "Głusk - cmentarz NŻ 01",
+      "type": "bus",
+      "lat": 51.1941685,
+      "lon": 22.5965436
+    },
+    {
+      "id": 3104372111,
+      "name": "Głusk - cmentarz NŻ 02",
+      "type": "bus",
+      "lat": 51.1950581,
+      "lon": 22.5961284
+    },
+    {
+      "id": 839912954,
+      "name": "Głusk 02",
+      "type": "bus",
+      "lat": 51.1815422,
+      "lon": 22.5987017
+    },
+    {
+      "id": 2270791390,
+      "name": "Główna 01",
+      "type": "bus",
+      "lat": 51.2711737,
+      "lon": 22.4916374
+    },
+    {
+      "id": 2270791398,
+      "name": "Główna 02",
+      "type": "bus",
+      "lat": 51.2704679,
+      "lon": 22.4924317
+    },
+    {
+      "id": 1090100633,
+      "name": "Harnasie 01",
+      "type": "bus",
+      "lat": 51.2724356,
+      "lon": 22.5429957
+    },
+    {
+      "id": 1090100629,
+      "name": "Harnasie 02",
+      "type": "bus",
+      "lat": 51.2716526,
+      "lon": 22.5433152
+    },
+    {
+      "id": 1093151714,
+      "name": "Heloizy 01",
+      "type": "bus",
+      "lat": 51.2400597,
+      "lon": 22.4889989
+    },
+    {
+      "id": 5385329058,
+      "name": "Heloizy 02",
+      "type": "bus",
+      "lat": 51.2400247,
+      "lon": 22.4892064
+    },
+    {
+      "id": 839912553,
+      "name": "Herberta - szpital 01",
+      "type": "bus",
+      "lat": 51.2149128,
+      "lon": 22.5707337
+    },
+    {
+      "id": 839912580,
+      "name": "Herberta 01",
+      "type": "bus",
+      "lat": 51.215159,
+      "lon": 22.5662244
+    },
+    {
+      "id": 11906515470,
+      "name": "Herberta 02",
+      "type": "bus",
+      "lat": 51.2150493,
+      "lon": 22.5659133
+    },
+    {
+      "id": 12084028529,
+      "name": "Herberta 03",
+      "type": "bus",
+      "lat": 51.2148028,
+      "lon": 22.564407
+    },
+    {
+      "id": 839912996,
+      "name": "Herberta 04",
+      "type": "bus",
+      "lat": 51.2148375,
+      "lon": 22.5650774
+    },
+    {
+      "id": 3579140064,
+      "name": "Hospicjum Małego Księcia NŻ 01",
+      "type": "bus",
+      "lat": 51.2571073,
+      "lon": 22.4906152
+    },
+    {
+      "id": 3579140065,
+      "name": "Hospicjum Małego Księcia NŻ 02",
+      "type": "bus",
+      "lat": 51.2567583,
+      "lon": 22.489647
+    },
+    {
+      "id": 838772932,
+      "name": "Hotel Pod Kasztanami NŻ 01",
+      "type": "bus",
+      "lat": 51.1773127,
+      "lon": 22.5158316
+    },
+    {
+      "id": 838773217,
+      "name": "Hotel Pod Kasztanami NŻ 02",
+      "type": "bus",
+      "lat": 51.1794753,
+      "lon": 22.5185752
+    },
+    {
+      "id": 1093186750,
+      "name": "Hubalczyków 01",
+      "type": "bus",
+      "lat": 51.2193171,
+      "lon": 22.5888781
+    },
+    {
+      "id": 1093186755,
+      "name": "Hubalczyków 02",
+      "type": "bus",
+      "lat": 51.2210268,
+      "lon": 22.5886724
+    },
+    {
+      "id": 1093186752,
+      "name": "Hubalczyków 03",
+      "type": "bus",
+      "lat": 51.220045,
+      "lon": 22.5868945
+    },
+    {
+      "id": 2266169068,
+      "name": "Hutnicza 01",
+      "type": "bus",
+      "lat": 51.2425672,
+      "lon": 22.5936858
+    },
+    {
+      "id": 5385211205,
+      "name": "IKEA 01",
+      "type": "bus",
+      "lat": 51.2809912,
+      "lon": 22.5751639
+    },
+    {
+      "id": 5385206428,
+      "name": "IKEA 02",
+      "type": "bus",
+      "lat": 51.2802664,
+      "lon": 22.5744991
+    },
+    {
+      "id": 5385215898,
+      "name": "IKEA 03",
+      "type": "bus",
+      "lat": 51.2806464,
+      "lon": 22.573858
+    },
+    {
+      "id": 5385248906,
+      "name": "IKEA Wiadukt NŻ 02",
+      "type": "bus",
+      "lat": 51.283206,
+      "lon": 22.5755004
+    },
+    {
+      "id": 2477765629,
+      "name": "Instytut Agrofizyki 01",
+      "type": "bus",
+      "lat": 51.2192968,
+      "lon": 22.6266991
+    },
+    {
+      "id": 2477765631,
+      "name": "Instytut Agrofizyki 02",
+      "type": "bus",
+      "lat": 51.2191597,
+      "lon": 22.6251552
+    },
+    {
+      "id": 839912497,
+      "name": "Inżynierska 02",
+      "type": "bus",
+      "lat": 51.2188029,
+      "lon": 22.5522398
+    },
+    {
+      "id": 6498583486,
+      "name": "Inżynierska 03",
+      "type": "bus",
+      "lat": 51.2192707,
+      "lon": 22.5521824
+    },
+    {
+      "id": 1087694620,
+      "name": "Irydiona 01",
+      "type": "bus",
+      "lat": 51.24153,
+      "lon": 22.5087387
+    },
+    {
+      "id": 1088919959,
+      "name": "Jaczewskiego 01",
+      "type": "bus",
+      "lat": 51.259352,
+      "lon": 22.5676437
+    },
+    {
+      "id": 1088919953,
+      "name": "Jaczewskiego 02",
+      "type": "bus",
+      "lat": 51.2587631,
+      "lon": 22.5686905
+    },
+    {
+      "id": 833160671,
+      "name": "Jana Sawy 01",
+      "type": "bus",
+      "lat": 51.238877,
+      "lon": 22.5256678
+    },
+    {
+      "id": 1087818338,
+      "name": "Jana Sawy 02",
+      "type": "bus",
+      "lat": 51.2396804,
+      "lon": 22.5244261
+    },
+    {
+      "id": 838773257,
+      "name": "Janowska - stacja pomp NŻ 01",
+      "type": "bus",
+      "lat": 51.2163822,
+      "lon": 22.5351843
+    },
+    {
+      "id": 838773121,
+      "name": "Janowska - stacja pomp NŻ 02",
+      "type": "bus",
+      "lat": 51.2164059,
+      "lon": 22.5353974
+    },
+    {
+      "id": 1092157642,
+      "name": "Jemiołowa 01",
+      "type": "bus",
+      "lat": 51.2715481,
+      "lon": 22.5053898
+    },
+    {
+      "id": 1092157646,
+      "name": "Jemiołowa 02",
+      "type": "bus",
+      "lat": 51.2722281,
+      "lon": 22.5050259
+    },
+    {
+      "id": 1093198391,
+      "name": "Jesienna 01",
+      "type": "bus",
+      "lat": 51.2326216,
+      "lon": 22.5993543
+    },
+    {
+      "id": 838773296,
+      "name": "Jutrzenki 01",
+      "type": "bus",
+      "lat": 51.2300639,
+      "lon": 22.5129163
+    },
+    {
+      "id": 838773339,
+      "name": "Jutrzenki 02",
+      "type": "bus",
+      "lat": 51.2301123,
+      "lon": 22.513382
+    },
+    {
+      "id": 836158754,
+      "name": "KUL 01",
+      "type": "bus",
+      "lat": 51.2499175,
+      "lon": 22.5425469
+    },
+    {
+      "id": 778656844,
+      "name": "KUL 02",
+      "type": "bus",
+      "lat": 51.2486049,
+      "lon": 22.5427478
+    },
+    {
+      "id": 836158698,
+      "name": "KUL 03",
+      "type": "bus",
+      "lat": 51.2491729,
+      "lon": 22.5408495
+    },
+    {
+      "id": 1088804097,
+      "name": "Kalinowszczyzna 01",
+      "type": "bus",
+      "lat": 51.251975,
+      "lon": 22.591536
+    },
+    {
+      "id": 784012856,
+      "name": "Kalinowszczyzna 02",
+      "type": "bus",
+      "lat": 51.2535186,
+      "lon": 22.5941346
+    },
+    {
+      "id": 1088792822,
+      "name": "Kalinowszczyzna 03",
+      "type": "bus",
+      "lat": 51.2535052,
+      "lon": 22.5937003
+    },
+    {
+      "id": 1088804093,
+      "name": "Kalinowszczyzna 04",
+      "type": "bus",
+      "lat": 51.2522148,
+      "lon": 22.5923425
+    },
+    {
+      "id": 13188842999,
+      "name": "Kampus Zachodni UMCS 01",
+      "type": "bus",
+      "lat": 51.2465127,
+      "lon": 22.5243357
+    },
+    {
+      "id": 1090063656,
+      "name": "Kaprysowa 01",
+      "type": "bus",
+      "lat": 51.2655302,
+      "lon": 22.5422035
+    },
+    {
+      "id": 1090063668,
+      "name": "Kaprysowa 02",
+      "type": "bus",
+      "lat": 51.2639142,
+      "lon": 22.5414008
+    },
+    {
+      "id": 1092184101,
+      "name": "Karkonoska 01",
+      "type": "bus",
+      "lat": 51.2809195,
+      "lon": 22.5449764
+    },
+    {
+      "id": 1092184111,
+      "name": "Karkonoska 02",
+      "type": "bus",
+      "lat": 51.2800262,
+      "lon": 22.5444246
+    },
+    {
+      "id": 2268103933,
+      "name": "Kasprowicza - Wólka 01",
+      "type": "bus",
+      "lat": 51.2628877,
+      "lon": 22.6294908
+    },
+    {
+      "id": 2268103934,
+      "name": "Kasprowicza - Wólka 02",
+      "type": "bus",
+      "lat": 51.2636424,
+      "lon": 22.6306153
+    },
+    {
+      "id": 9103357527,
+      "name": "Kasprowicza - Zadębie NŻ 01",
+      "type": "bus",
+      "lat": 51.2569331,
+      "lon": 22.6340827
+    },
+    {
+      "id": 9103376786,
+      "name": "Kasprowicza - Zadębie NŻ 02",
+      "type": "bus",
+      "lat": 51.2557926,
+      "lon": 22.6342468
+    },
+    {
+      "id": 9103383187,
+      "name": "Kasprowicza - szkoła 01",
+      "type": "bus",
+      "lat": 51.2626665,
+      "lon": 22.632169
+    },
+    {
+      "id": 9103383186,
+      "name": "Kasprowicza - szkoła 02",
+      "type": "bus",
+      "lat": 51.2620354,
+      "lon": 22.6325093
+    },
+    {
+      "id": 2269512971,
+      "name": "Kasprowicza 01",
+      "type": "bus",
+      "lat": 51.2457845,
+      "lon": 22.637104
+    },
+    {
+      "id": 2269512972,
+      "name": "Kasprowicza 02",
+      "type": "bus",
+      "lat": 51.2450824,
+      "lon": 22.6363617
+    },
+    {
+      "id": 4341361250,
+      "name": "Kasztanowa 01",
+      "type": "bus",
+      "lat": 51.2612539,
+      "lon": 22.5946873
+    },
+    {
+      "id": 4341361249,
+      "name": "Kasztanowa 02",
+      "type": "bus",
+      "lat": 51.2613296,
+      "lon": 22.5938541
+    },
+    {
+      "id": 839913047,
+      "name": "Kawia NŻ 01",
+      "type": "bus",
+      "lat": 51.2299198,
+      "lon": 22.5617727
+    },
+    {
+      "id": 12634576491,
+      "name": "Kawia NŻ 02",
+      "type": "bus",
+      "lat": 51.2289808,
+      "lon": 22.5598999
+    },
+    {
+      "id": 1088950235,
+      "name": "Kiepury 01",
+      "type": "bus",
+      "lat": 51.2586495,
+      "lon": 22.5459902
+    },
+    {
+      "id": 1088950231,
+      "name": "Kiepury 02",
+      "type": "bus",
+      "lat": 51.2587637,
+      "lon": 22.5455777
+    },
+    {
+      "id": 2268103930,
+      "name": "Kijańska NŻ 01",
+      "type": "bus",
+      "lat": 51.2605186,
+      "lon": 22.6215457
+    },
+    {
+      "id": 2268103931,
+      "name": "Kijańska NŻ 02",
+      "type": "bus",
+      "lat": 51.2609286,
+      "lon": 22.6222333
+    },
+    {
+      "id": 1088800421,
+      "name": "Kleeberga 01",
+      "type": "bus",
+      "lat": 51.2575484,
+      "lon": 22.5889535
+    },
+    {
+      "id": 1088800417,
+      "name": "Kleeberga 02",
+      "type": "bus",
+      "lat": 51.2571722,
+      "lon": 22.5907127
+    },
+    {
+      "id": 11847817043,
+      "name": "Koncertowa 01",
+      "type": "bus",
+      "lat": 51.2825686,
+      "lon": 22.545434
+    },
+    {
+      "id": 1090102179,
+      "name": "Koncertowa 02",
+      "type": "bus",
+      "lat": 51.2824201,
+      "lon": 22.5450974
+    },
+    {
+      "id": 1795584894,
+      "name": "Konopnica - kościół 02",
+      "type": "bus",
+      "lat": 51.2198441,
+      "lon": 22.4604993
+    },
+    {
+      "id": 1087597562,
+      "name": "Konopnicka 01",
+      "type": "bus",
+      "lat": 51.243476,
+      "lon": 22.5567842
+    },
+    {
+      "id": 3789807678,
+      "name": "Koryznowej 01",
+      "type": "bus",
+      "lat": 51.2601174,
+      "lon": 22.5860804
+    },
+    {
+      "id": 1088807741,
+      "name": "Koryznowej 02",
+      "type": "bus",
+      "lat": 51.2601998,
+      "lon": 22.5857489
+    },
+    {
+      "id": 2269841211,
+      "name": "Kosmonautów 01",
+      "type": "bus",
+      "lat": 51.2307132,
+      "lon": 22.5901347
+    },
+    {
+      "id": 1093175563,
+      "name": "Kosmonautów 02",
+      "type": "bus",
+      "lat": 51.2303011,
+      "lon": 22.5901808
+    },
+    {
+      "id": 1090060410,
+      "name": "Kosmowskiej 01",
+      "type": "bus",
+      "lat": 51.2593343,
+      "lon": 22.5384054
+    },
+    {
+      "id": 1090060402,
+      "name": "Kosmowskiej 02",
+      "type": "bus",
+      "lat": 51.2582649,
+      "lon": 22.5378886
+    },
+    {
+      "id": 2280842956,
+      "name": "Kosynierów 02",
+      "type": "bus",
+      "lat": 51.276288,
+      "lon": 22.5767898
+    },
+    {
+      "id": 838773241,
+      "name": "Koło NŻ 01",
+      "type": "bus",
+      "lat": 51.2184122,
+      "lon": 22.5366978
+    },
+    {
+      "id": 838772888,
+      "name": "Koło NŻ 02",
+      "type": "bus",
+      "lat": 51.2185836,
+      "lon": 22.5370956
+    },
+    {
+      "id": 812390101,
+      "name": "Krakowskie Przedmieście 02",
+      "type": "bus",
+      "lat": 51.2475713,
+      "lon": 22.5527985
+    },
+    {
+      "id": 812390103,
+      "name": "Krakowskie Przedmieście 04",
+      "type": "bus",
+      "lat": 51.2476122,
+      "lon": 22.5538224
+    },
+    {
+      "id": 1087696549,
+      "name": "Krasińskiego 01",
+      "type": "bus",
+      "lat": 51.2424179,
+      "lon": 22.5165535
+    },
+    {
+      "id": 839912640,
+      "name": "Kraszewskiego 02",
+      "type": "bus",
+      "lat": 51.2216711,
+      "lon": 22.5768343
+    },
+    {
+      "id": 1090112650,
+      "name": "Kresowa 01",
+      "type": "bus",
+      "lat": 51.2454063,
+      "lon": 22.600654
+    },
+    {
+      "id": 1090112648,
+      "name": "Kresowa 02",
+      "type": "bus",
+      "lat": 51.2459176,
+      "lon": 22.6008646
+    },
+    {
+      "id": 3201219316,
+      "name": "Kryształowa 01",
+      "type": "bus",
+      "lat": 51.2252113,
+      "lon": 22.4966837
+    },
+    {
+      "id": 838773333,
+      "name": "Kryształowa 02",
+      "type": "bus",
+      "lat": 51.2247776,
+      "lon": 22.4978072
+    },
+    {
+      "id": 1088789532,
+      "name": "Krzemieniecka 01",
+      "type": "bus",
+      "lat": 51.2555926,
+      "lon": 22.5808518
+    },
+    {
+      "id": 1088789525,
+      "name": "Krzemieniecka 02",
+      "type": "bus",
+      "lat": 51.2555595,
+      "lon": 22.5798866
+    },
+    {
+      "id": 838773418,
+      "name": "Krężnicka - kemping NŻ 01",
+      "type": "bus",
+      "lat": 51.1943733,
+      "lon": 22.5272524
+    },
+    {
+      "id": 838772889,
+      "name": "Krężnicka - kemping NŻ 02",
+      "type": "bus",
+      "lat": 51.193018,
+      "lon": 22.52705
+    },
+    {
+      "id": 838772928,
+      "name": "Krężnicka - przejazd NŻ 01",
+      "type": "bus",
+      "lat": 51.165965,
+      "lon": 22.4941878
+    },
+    {
+      "id": 838772905,
+      "name": "Krężnicka - przejazd NŻ 02",
+      "type": "bus",
+      "lat": 51.1663772,
+      "lon": 22.4952283
+    },
+    {
+      "id": 838773372,
+      "name": "Krężnicka - przychodnia 01",
+      "type": "bus",
+      "lat": 51.1740955,
+      "lon": 22.5099668
+    },
+    {
+      "id": 838773036,
+      "name": "Krężnicka - przychodnia 02",
+      "type": "bus",
+      "lat": 51.1742113,
+      "lon": 22.5105926
+    },
+    {
+      "id": 838773074,
+      "name": "Krężnicka - szkoła 01",
+      "type": "bus",
+      "lat": 51.1711472,
+      "lon": 22.5041601
+    },
+    {
+      "id": 838773432,
+      "name": "Krężnicka - szkoła 02",
+      "type": "bus",
+      "lat": 51.1718385,
+      "lon": 22.5056928
+    },
+    {
+      "id": 838773101,
+      "name": "Ku Słońcu NŻ 02",
+      "type": "bus",
+      "lat": 51.1702417,
+      "lon": 22.4857377
+    },
+    {
+      "id": 3104372109,
+      "name": "Kuncewiczowej NŻ 02",
+      "type": "bus",
+      "lat": 51.2073684,
+      "lon": 22.5908958
+    },
+    {
+      "id": 5385236382,
+      "name": "Kupiecka IKEA 02",
+      "type": "bus",
+      "lat": 51.2852296,
+      "lon": 22.5687943
+    },
+    {
+      "id": 5385241021,
+      "name": "Kupiecka IKEA 04",
+      "type": "bus",
+      "lat": 51.2852302,
+      "lon": 22.5688992
+    },
+    {
+      "id": 2280842958,
+      "name": "Laurowa 02",
+      "type": "bus",
+      "lat": 51.2780517,
+      "lon": 22.5837252
+    },
+    {
+      "id": 838773118,
+      "name": "Letniskowa NŻ 01",
+      "type": "bus",
+      "lat": 51.1827146,
+      "lon": 22.5206198
+    },
+    {
+      "id": 838773085,
+      "name": "Letniskowa NŻ 02",
+      "type": "bus",
+      "lat": 51.1836533,
+      "lon": 22.5214335
+    },
+    {
+      "id": 839912394,
+      "name": "Leśna 02",
+      "type": "bus",
+      "lat": 51.2268121,
+      "lon": 22.5688299
+    },
+    {
+      "id": 5239870924,
+      "name": "Liceum im. Staszica 01",
+      "type": "bus",
+      "lat": 51.2500507,
+      "lon": 22.5352574
+    },
+    {
+      "id": 5239870926,
+      "name": "Liceum im. Staszica 02",
+      "type": "bus",
+      "lat": 51.2495584,
+      "lon": 22.537135
+    },
+    {
+      "id": 2270864860,
+      "name": "Lipeckiego NŻ 01",
+      "type": "bus",
+      "lat": 51.2810478,
+      "lon": 22.6259579
+    },
+    {
+      "id": 2270864861,
+      "name": "Lipeckiego NŻ 02",
+      "type": "bus",
+      "lat": 51.2808147,
+      "lon": 22.6261014
+    },
+    {
+      "id": 1093139467,
+      "name": "Lipniak 02",
+      "type": "bus",
+      "lat": 51.2471447,
+      "lon": 22.4903956
+    },
+    {
+      "id": 815269546,
+      "name": "Lipowa - cmentarz 01",
+      "type": "bus",
+      "lat": 51.243926,
+      "lon": 22.5524942
+    },
+    {
+      "id": 1087584652,
+      "name": "Lipowa - cmentarz 02",
+      "type": "bus",
+      "lat": 51.243857,
+      "lon": 22.5528674
+    },
+    {
+      "id": 838773266,
+      "name": "Lipska 01",
+      "type": "bus",
+      "lat": 51.2006038,
+      "lon": 22.527587
+    },
+    {
+      "id": 838773441,
+      "name": "Lipska 02",
+      "type": "bus",
+      "lat": 51.1993458,
+      "lon": 22.5277425
+    },
+    {
+      "id": 1092172895,
+      "name": "Lisa 01",
+      "type": "bus",
+      "lat": 51.2707855,
+      "lon": 22.5112166
+    },
+    {
+      "id": 1092172893,
+      "name": "Lisa 02",
+      "type": "bus",
+      "lat": 51.2716754,
+      "lon": 22.5105482
+    },
+    {
+      "id": 5643481766,
+      "name": "Lotnicza 01",
+      "type": "bus",
+      "lat": 51.2326536,
+      "lon": 22.5871024
+    },
+    {
+      "id": 886005381,
+      "name": "Lotnicza 02",
+      "type": "bus",
+      "lat": 51.2334189,
+      "lon": 22.5855691
+    },
+    {
+      "id": 6157212276,
+      "name": "Lubella 01",
+      "type": "bus",
+      "lat": 51.2209132,
+      "lon": 22.5520128
+    },
+    {
+      "id": 839912974,
+      "name": "Lubella 02",
+      "type": "bus",
+      "lat": 51.2211354,
+      "lon": 22.5537721
+    },
+    {
+      "id": 836158719,
+      "name": "Lubomelska 02",
+      "type": "bus",
+      "lat": 51.2530479,
+      "lon": 22.5545231
+    },
+    {
+      "id": 1088746389,
+      "name": "MPWiK 01",
+      "type": "bus",
+      "lat": 51.2399392,
+      "lon": 22.5585241
+    },
+    {
+      "id": 1088746386,
+      "name": "MPWiK 02",
+      "type": "bus",
+      "lat": 51.2405192,
+      "lon": 22.5576978
+    },
+    {
+      "id": 1093171326,
+      "name": "Majdanek - pomnik NŻ 01",
+      "type": "bus",
+      "lat": 51.2272101,
+      "lon": 22.6022508
+    },
+    {
+      "id": 1093171324,
+      "name": "Majdanek - pomnik NŻ 02",
+      "type": "bus",
+      "lat": 51.2272765,
+      "lon": 22.6026255
+    },
+    {
+      "id": 1093169946,
+      "name": "Majdanek 01",
+      "type": "bus",
+      "lat": 51.2249055,
+      "lon": 22.608672
+    },
+    {
+      "id": 1093169943,
+      "name": "Majdanek 02",
+      "type": "bus",
+      "lat": 51.2248302,
+      "lon": 22.610071
+    },
+    {
+      "id": 839912956,
+      "name": "Makowa 01",
+      "type": "bus",
+      "lat": 51.2004248,
+      "lon": 22.5858152
+    },
+    {
+      "id": 839912438,
+      "name": "Makowa 02",
+      "type": "bus",
+      "lat": 51.2010977,
+      "lon": 22.586116
+    },
+    {
+      "id": 1703390779,
+      "name": "Makro NŻ 01",
+      "type": "bus",
+      "lat": 51.2379045,
+      "lon": 22.5987175
+    },
+    {
+      "id": 1703390775,
+      "name": "Makro NŻ 02",
+      "type": "bus",
+      "lat": 51.2378125,
+      "lon": 22.6002313
+    },
+    {
+      "id": 838773028,
+      "name": "Marina NŻ 01",
+      "type": "bus",
+      "lat": 51.189966,
+      "lon": 22.5254827
+    },
+    {
+      "id": 838773058,
+      "name": "Marina NŻ 02",
+      "type": "bus",
+      "lat": 51.190511,
+      "lon": 22.5260221
+    },
+    {
+      "id": 1692325404,
+      "name": "Mazowiecka 01",
+      "type": "bus",
+      "lat": 51.2328341,
+      "lon": 22.4910184
+    },
+    {
+      "id": 838772950,
+      "name": "Mazowiecka 02",
+      "type": "bus",
+      "lat": 51.2326803,
+      "lon": 22.4914219
+    },
+    {
+      "id": 5383104819,
+      "name": "Mazowieckiego 01",
+      "type": "bus",
+      "lat": 51.252659,
+      "lon": 22.5018013
+    },
+    {
+      "id": 5685067604,
+      "name": "Mazowieckiego 02",
+      "type": "bus",
+      "lat": 51.2520311,
+      "lon": 22.5037517
+    },
+    {
+      "id": 838772943,
+      "name": "Medalionów 01",
+      "type": "bus",
+      "lat": 51.2181603,
+      "lon": 22.5458527
+    },
+    {
+      "id": 839912948,
+      "name": "Medalionów 02",
+      "type": "bus",
+      "lat": 51.2178413,
+      "lon": 22.5463632
+    },
+    {
+      "id": 2279682611,
+      "name": "Metalurgiczna - hurtownia 01",
+      "type": "bus",
+      "lat": 51.2423948,
+      "lon": 22.6370881
+    },
+    {
+      "id": 2269512976,
+      "name": "Metalurgiczna - hurtownia 02",
+      "type": "bus",
+      "lat": 51.24357,
+      "lon": 22.6351324
+    },
+    {
+      "id": 2279682612,
+      "name": "Metalurgiczna 02",
+      "type": "bus",
+      "lat": 51.2403464,
+      "lon": 22.6494294
+    },
+    {
+      "id": 2279682610,
+      "name": "Metalurgiczna II NŻ 02",
+      "type": "bus",
+      "lat": 51.2422567,
+      "lon": 22.6417659
+    },
+    {
+      "id": 2269512973,
+      "name": "Mełgiewska - chłodnia 01",
+      "type": "bus",
+      "lat": 51.245766,
+      "lon": 22.643045
+    },
+    {
+      "id": 2269512974,
+      "name": "Mełgiewska - chłodnia 02",
+      "type": "bus",
+      "lat": 51.2460788,
+      "lon": 22.641506
+    },
+    {
+      "id": 1093165380,
+      "name": "Mełgiewska WSEI 01",
+      "type": "bus",
+      "lat": 51.2468439,
+      "lon": 22.6117219
+    },
+    {
+      "id": 1093165375,
+      "name": "Mełgiewska WSEI 02",
+      "type": "bus",
+      "lat": 51.2475119,
+      "lon": 22.6097726
+    },
+    {
+      "id": 839912950,
+      "name": "Mickiewicza 01",
+      "type": "bus",
+      "lat": 51.2169647,
+      "lon": 22.5801618
+    },
+    {
+      "id": 839912855,
+      "name": "Mickiewicza 02",
+      "type": "bus",
+      "lat": 51.2163287,
+      "lon": 22.5810216
+    },
+    {
+      "id": 839912646,
+      "name": "Mickiewicza 04",
+      "type": "bus",
+      "lat": 51.2179071,
+      "lon": 22.5797982
+    },
+    {
+      "id": 2268254741,
+      "name": "Mineralna 01",
+      "type": "bus",
+      "lat": 51.2635402,
+      "lon": 22.5286829
+    },
+    {
+      "id": 1092166031,
+      "name": "Mineralna 02",
+      "type": "bus",
+      "lat": 51.262186,
+      "lon": 22.5288585
+    },
+    {
+      "id": 1092166034,
+      "name": "Mineralna 03",
+      "type": "bus",
+      "lat": 51.2629674,
+      "lon": 22.5276539
+    },
+    {
+      "id": 839913063,
+      "name": "Miętowa 01",
+      "type": "bus",
+      "lat": 51.1910811,
+      "lon": 22.5965572
+    },
+    {
+      "id": 839912408,
+      "name": "Miętowa 02",
+      "type": "bus",
+      "lat": 51.1920298,
+      "lon": 22.5971912
+    },
+    {
+      "id": 1090111068,
+      "name": "Montażowa 01",
+      "type": "bus",
+      "lat": 51.2486321,
+      "lon": 22.601028
+    },
+    {
+      "id": 1090111075,
+      "name": "Montażowa 02",
+      "type": "bus",
+      "lat": 51.2487633,
+      "lon": 22.6021546
+    },
+    {
+      "id": 4341315803,
+      "name": "Moritza NŻ 01",
+      "type": "bus",
+      "lat": 51.2201754,
+      "lon": 22.6447218
+    },
+    {
+      "id": 1093148259,
+      "name": "Morwowa - Helenów NŻ 01",
+      "type": "bus",
+      "lat": 51.2482186,
+      "lon": 22.5140267
+    },
+    {
+      "id": 5047828052,
+      "name": "Morwowa - Helenów NŻ 02",
+      "type": "bus",
+      "lat": 51.2486402,
+      "lon": 22.5137464
+    },
+    {
+      "id": 1090080654,
+      "name": "Morzyckiej 01",
+      "type": "bus",
+      "lat": 51.2630983,
+      "lon": 22.5727803
+    },
+    {
+      "id": 10926874350,
+      "name": "Most im. Kaczorowskiego NŻ 01",
+      "type": "bus",
+      "lat": 51.1951665,
+      "lon": 22.5373286
+    },
+    {
+      "id": 1088855714,
+      "name": "Mościckiego 02",
+      "type": "bus",
+      "lat": 51.245243,
+      "lon": 22.5594467
+    },
+    {
+      "id": 11873856812,
+      "name": "Mrłgiewska - chłodnia 03",
+      "type": "bus",
+      "lat": 51.2462983,
+      "lon": 22.6416442
+    },
+    {
+      "id": 836158656,
+      "name": "Muzeum Narodowe - Zamek 01",
+      "type": "bus",
+      "lat": 51.251428,
+      "lon": 22.5697062
+    },
+    {
+      "id": 784012834,
+      "name": "Muzeum Narodowe - Zamek 02",
+      "type": "bus",
+      "lat": 51.2516459,
+      "lon": 22.5709924
+    },
+    {
+      "id": 11822863204,
+      "name": "Muzeum Narodowe - Zamek 04",
+      "type": "bus",
+      "lat": 51.2515727,
+      "lon": 22.5715106
+    },
+    {
+      "id": 815269566,
+      "name": "Muzyczna 01",
+      "type": "bus",
+      "lat": 51.2396587,
+      "lon": 22.5527041
+    },
+    {
+      "id": 1087348911,
+      "name": "Muzyczna 02",
+      "type": "bus",
+      "lat": 51.2401856,
+      "lon": 22.5535222
+    },
+    {
+      "id": 1087700407,
+      "name": "Muzyczna 03",
+      "type": "bus",
+      "lat": 51.239436,
+      "lon": 22.5514338
+    },
+    {
+      "id": 1090067598,
+      "name": "Młodej Polski 01",
+      "type": "bus",
+      "lat": 51.2660727,
+      "lon": 22.5584944
+    },
+    {
+      "id": 1090067585,
+      "name": "Młodej Polski 02",
+      "type": "bus",
+      "lat": 51.2670823,
+      "lon": 22.5580394
+    },
+    {
+      "id": 839912896,
+      "name": "Młodzieżowa 01",
+      "type": "bus",
+      "lat": 51.2129096,
+      "lon": 22.5742021
+    },
+    {
+      "id": 839912618,
+      "name": "Młodzieżowa 02",
+      "type": "bus",
+      "lat": 51.2139348,
+      "lon": 22.5723652
+    },
+    {
+      "id": 2280842959,
+      "name": "Narcyzowa 01",
+      "type": "bus",
+      "lat": 51.2788185,
+      "lon": 22.5962057
+    },
+    {
+      "id": 2280842960,
+      "name": "Narcyzowa 02",
+      "type": "bus",
+      "lat": 51.2789087,
+      "lon": 22.5941211
+    },
+    {
+      "id": 13273703076,
+      "name": "Nasturcjowa 02",
+      "type": "bus",
+      "lat": 51.2687073,
+      "lon": 22.5927052
+    },
+    {
+      "id": 13273684011,
+      "name": "Nasturcjowa 03",
+      "type": "bus",
+      "lat": 51.2690725,
+      "lon": 22.5935593
+    },
+    {
+      "id": 5385225997,
+      "name": "Nasutowska IKEA NŻ 01",
+      "type": "bus",
+      "lat": 51.2813346,
+      "lon": 22.5684673
+    },
+    {
+      "id": 5385238864,
+      "name": "Nasutowska IKEA NŻ 02",
+      "type": "bus",
+      "lat": 51.2807791,
+      "lon": 22.5701893
+    },
+    {
+      "id": 1087698982,
+      "name": "Nałęczowska 01",
+      "type": "bus",
+      "lat": 51.248221,
+      "lon": 22.5189713
+    },
+    {
+      "id": 937203915,
+      "name": "Nałęczowska 02",
+      "type": "bus",
+      "lat": 51.2488429,
+      "lon": 22.5210775
+    },
+    {
+      "id": 13188842998,
+      "name": "Nałęczowska 04",
+      "type": "bus",
+      "lat": 51.2476225,
+      "lon": 22.5205357
+    },
+    {
+      "id": 2268316717,
+      "name": "Niepodległości 01",
+      "type": "bus",
+      "lat": 51.25796,
+      "lon": 22.5935644
+    },
+    {
+      "id": 1088819652,
+      "name": "Niepodległości 02",
+      "type": "bus",
+      "lat": 51.2577659,
+      "lon": 22.5940488
+    },
+    {
+      "id": 5435063533,
+      "name": "Nowickiego 01",
+      "type": "bus",
+      "lat": 51.2616145,
+      "lon": 22.5306379
+    },
+    {
+      "id": 1092166030,
+      "name": "Nowickiego 02",
+      "type": "bus",
+      "lat": 51.2605686,
+      "lon": 22.5311586
+    },
+    {
+      "id": 5435058195,
+      "name": "Nowickiego 03",
+      "type": "bus",
+      "lat": 51.2606564,
+      "lon": 22.5317434
+    },
+    {
+      "id": 3600102911,
+      "name": "Nowy Świat 01",
+      "type": "bus",
+      "lat": 51.2257813,
+      "lon": 22.5637744
+    },
+    {
+      "id": 839913092,
+      "name": "Nowy Świat 02",
+      "type": "bus",
+      "lat": 51.2258131,
+      "lon": 22.5646327
+    },
+    {
+      "id": 1093153934,
+      "name": "Ofelii NŻ 01",
+      "type": "bus",
+      "lat": 51.2402253,
+      "lon": 22.4936437
+    },
+    {
+      "id": 1093153938,
+      "name": "Ofelii NŻ 02",
+      "type": "bus",
+      "lat": 51.2389415,
+      "lon": 22.4942947
+    },
+    {
+      "id": 1092169972,
+      "name": "Ogród Botaniczny 02",
+      "type": "bus",
+      "lat": 51.2655682,
+      "lon": 22.5174306
+    },
+    {
+      "id": 815269539,
+      "name": "Ogród Saski 01",
+      "type": "bus",
+      "lat": 51.2472001,
+      "lon": 22.5514453
+    },
+    {
+      "id": 809902733,
+      "name": "Ogród Saski 03",
+      "type": "bus",
+      "lat": 51.2477193,
+      "lon": 22.5501037
+    },
+    {
+      "id": 2278588249,
+      "name": "Okopowa 01",
+      "type": "bus",
+      "lat": 51.2453034,
+      "lon": 22.5551456
+    },
+    {
+      "id": 1088855695,
+      "name": "Okopowa 02",
+      "type": "bus",
+      "lat": 51.245381,
+      "lon": 22.5557598
+    },
+    {
+      "id": 11847617508,
+      "name": "Okopowa 03",
+      "type": "bus",
+      "lat": 51.2451758,
+      "lon": 22.5573339
+    },
+    {
+      "id": 1093176081,
+      "name": "Olchowa 01",
+      "type": "bus",
+      "lat": 51.2278225,
+      "lon": 22.5851346
+    },
+    {
+      "id": 1090084865,
+      "name": "Olimp 01",
+      "type": "bus",
+      "lat": 51.265614,
+      "lon": 22.5730481
+    },
+    {
+      "id": 1090084862,
+      "name": "Olimp 02",
+      "type": "bus",
+      "lat": 51.2670292,
+      "lon": 22.5726957
+    },
+    {
+      "id": 2269564236,
+      "name": "Oratoryjna 01",
+      "type": "bus",
+      "lat": 51.2590436,
+      "lon": 22.5536404
+    },
+    {
+      "id": 1088946534,
+      "name": "Oratoryjna 02",
+      "type": "bus",
+      "lat": 51.2584011,
+      "lon": 22.5534598
+    },
+    {
+      "id": 4341766612,
+      "name": "Ordonówny NŻ 01",
+      "type": "bus",
+      "lat": 51.2318794,
+      "lon": 22.6080075
+    },
+    {
+      "id": 1090065585,
+      "name": "Orfeusz 01",
+      "type": "bus",
+      "lat": 51.2633453,
+      "lon": 22.5518963
+    },
+    {
+      "id": 1088946530,
+      "name": "Orfeusz 02",
+      "type": "bus",
+      "lat": 51.2615786,
+      "lon": 22.5518868
+    },
+    {
+      "id": 1088957283,
+      "name": "Orfeusz 03",
+      "type": "bus",
+      "lat": 51.2624275,
+      "lon": 22.5537103
+    },
+    {
+      "id": 1088950227,
+      "name": "Orfeusz 04",
+      "type": "bus",
+      "lat": 51.2625261,
+      "lon": 22.5502168
+    },
+    {
+      "id": 1088941128,
+      "name": "Organowa 01",
+      "type": "bus",
+      "lat": 51.2577898,
+      "lon": 22.558579
+    },
+    {
+      "id": 1088941118,
+      "name": "Organowa 02",
+      "type": "bus",
+      "lat": 51.2585171,
+      "lon": 22.5582836
+    },
+    {
+      "id": 838773187,
+      "name": "Os. Górki 01",
+      "type": "bus",
+      "lat": 51.2254203,
+      "lon": 22.5316053
+    },
+    {
+      "id": 838773455,
+      "name": "Os. Górki 02",
+      "type": "bus",
+      "lat": 51.2253582,
+      "lon": 22.5301989
+    },
+    {
+      "id": 1088950225,
+      "name": "Os. Lipińskiego 01",
+      "type": "bus",
+      "lat": 51.2577864,
+      "lon": 22.5461319
+    },
+    {
+      "id": 1088950224,
+      "name": "Os. Lipińskiego 02",
+      "type": "bus",
+      "lat": 51.2574029,
+      "lon": 22.5456117
+    },
+    {
+      "id": 838772912,
+      "name": "Os. Nałkowskich 01",
+      "type": "bus",
+      "lat": 51.2100391,
+      "lon": 22.5416788
+    },
+    {
+      "id": 838772909,
+      "name": "Os. Nałkowskich 02",
+      "type": "bus",
+      "lat": 51.2108065,
+      "lon": 22.542208
+    },
+    {
+      "id": 2268515339,
+      "name": "Os. Poręba 01",
+      "type": "bus",
+      "lat": 51.222116,
+      "lon": 22.5018274
+    },
+    {
+      "id": 1086537480,
+      "name": "Os. Poręba 02",
+      "type": "bus",
+      "lat": 51.2213732,
+      "lon": 22.5022131
+    },
+    {
+      "id": 774614553,
+      "name": "Os. Skarpa 01",
+      "type": "bus",
+      "lat": 51.2258837,
+      "lon": 22.5371561
+    },
+    {
+      "id": 774615589,
+      "name": "Os. Skarpa 02",
+      "type": "bus",
+      "lat": 51.2258012,
+      "lon": 22.5375563
+    },
+    {
+      "id": 1090098573,
+      "name": "Os. Szymanowskiego 01",
+      "type": "bus",
+      "lat": 51.2759352,
+      "lon": 22.5434896
+    },
+    {
+      "id": 1090098569,
+      "name": "Os. Szymanowskiego 02",
+      "type": "bus",
+      "lat": 51.2750496,
+      "lon": 22.5428436
+    },
+    {
+      "id": 1088739683,
+      "name": "Os. Słowackiego 01",
+      "type": "bus",
+      "lat": 51.2430164,
+      "lon": 22.5202132
+    },
+    {
+      "id": 812390091,
+      "name": "Os. Słowackiego 02",
+      "type": "bus",
+      "lat": 51.2433936,
+      "lon": 22.5216042
+    },
+    {
+      "id": 838773047,
+      "name": "Os. Widok 01",
+      "type": "bus",
+      "lat": 51.2233977,
+      "lon": 22.5229219
+    },
+    {
+      "id": 2255578277,
+      "name": "Os. Widok 02",
+      "type": "bus",
+      "lat": 51.2232142,
+      "lon": 22.5232509
+    },
+    {
+      "id": 1088724186,
+      "name": "Os. Świt 01",
+      "type": "bus",
+      "lat": 51.2290358,
+      "lon": 22.492238
+    },
+    {
+      "id": 838773216,
+      "name": "Os. Świt 02",
+      "type": "bus",
+      "lat": 51.2299616,
+      "lon": 22.4925227
+    },
+    {
+      "id": 839912295,
+      "name": "Osmolicka NŻ 01",
+      "type": "bus",
+      "lat": 51.1942277,
+      "lon": 22.5468193
+    },
+    {
+      "id": 8894968456,
+      "name": "Osmolicka NŻ 02",
+      "type": "bus",
+      "lat": 51.1953327,
+      "lon": 22.5475507
+    },
+    {
+      "id": 4349053089,
+      "name": "Osmolicka NŻ 03",
+      "type": "bus",
+      "lat": 51.1951652,
+      "lon": 22.5447303
+    },
+    {
+      "id": 2265928672,
+      "name": "Outlet Center NŻ 01",
+      "type": "bus",
+      "lat": 51.2464505,
+      "lon": 22.6139012
+    },
+    {
+      "id": 3601524532,
+      "name": "Outlet Center NŻ 02",
+      "type": "bus",
+      "lat": 51.2468018,
+      "lon": 22.6139221
+    },
+    {
+      "id": 838773242,
+      "name": "Ośrodek Wrotków NŻ 01",
+      "type": "bus",
+      "lat": 51.1885071,
+      "lon": 22.5450054
+    },
+    {
+      "id": 838773450,
+      "name": "Ośrodek Wrotków NŻ 02",
+      "type": "bus",
+      "lat": 51.1893164,
+      "lon": 22.5454096
+    },
+    {
+      "id": 9176609363,
+      "name": "Paderewskiego 01",
+      "type": "bus",
+      "lat": 51.276555,
+      "lon": 22.5534924
+    },
+    {
+      "id": 969842276,
+      "name": "Paderewskiego 02",
+      "type": "bus",
+      "lat": 51.276177,
+      "lon": 22.5539239
+    },
+    {
+      "id": 3579140056,
+      "name": "Paderewskiego 03",
+      "type": "bus",
+      "lat": 51.2773527,
+      "lon": 22.5529851
+    },
+    {
+      "id": 9176609356,
+      "name": "Paderewskiego 04",
+      "type": "bus",
+      "lat": 51.2763191,
+      "lon": 22.5544415
+    },
+    {
+      "id": 3579140055,
+      "name": "Paderewskiego 05",
+      "type": "bus",
+      "lat": 51.2776008,
+      "lon": 22.5541624
+    },
+    {
+      "id": 5385402130,
+      "name": "Paderewskiego 06",
+      "type": "bus",
+      "lat": 51.2768182,
+      "lon": 22.5557361
+    },
+    {
+      "id": 1088944502,
+      "name": "Paganiniego 01",
+      "type": "bus",
+      "lat": 51.2541152,
+      "lon": 22.5524687
+    },
+    {
+      "id": 1088944519,
+      "name": "Paganiniego 02",
+      "type": "bus",
+      "lat": 51.2537184,
+      "lon": 22.5499627
+    },
+    {
+      "id": 1088944514,
+      "name": "Paganiniego 03",
+      "type": "bus",
+      "lat": 51.2538063,
+      "lon": 22.5508444
+    },
+    {
+      "id": 1088944506,
+      "name": "Paganiniego 04",
+      "type": "bus",
+      "lat": 51.2548742,
+      "lon": 22.5521215
+    },
+    {
+      "id": 1087817262,
+      "name": "Pana Tadeusza 01",
+      "type": "bus",
+      "lat": 51.2446439,
+      "lon": 22.5315288
+    },
+    {
+      "id": 836158768,
+      "name": "Pana Tadeusza 02",
+      "type": "bus",
+      "lat": 51.244245,
+      "lon": 22.5323067
+    },
+    {
+      "id": 5382957143,
+      "name": "Pancerniaków 01",
+      "type": "bus",
+      "lat": 51.2302042,
+      "lon": 22.6214884
+    },
+    {
+      "id": 1821295195,
+      "name": "Pancerniaków 02",
+      "type": "bus",
+      "lat": 51.2312615,
+      "lon": 22.6232036
+    },
+    {
+      "id": 2266169040,
+      "name": "Pancerniaków 03",
+      "type": "bus",
+      "lat": 51.2305704,
+      "lon": 22.623424
+    },
+    {
+      "id": 3782741422,
+      "name": "Pancerniaków 04",
+      "type": "bus",
+      "lat": 51.2302694,
+      "lon": 22.6220543
+    },
+    {
+      "id": 2956681232,
+      "name": "Pancerniaków 06",
+      "type": "bus",
+      "lat": 51.2315236,
+      "lon": 22.6207839
+    },
+    {
+      "id": 5382749400,
+      "name": "Pancerniaków Felicity 01",
+      "type": "bus",
+      "lat": 51.2324195,
+      "lon": 22.618189
+    },
+    {
+      "id": 2956681334,
+      "name": "Pancerniaków Felicity 02",
+      "type": "bus",
+      "lat": 51.2324828,
+      "lon": 22.6174443
+    },
+    {
+      "id": 2956681333,
+      "name": "Pancerniaków Felicity 03",
+      "type": "bus",
+      "lat": 51.2326035,
+      "lon": 22.6171041
+    },
+    {
+      "id": 838773426,
+      "name": "Parczewska NŻ 01",
+      "type": "bus",
+      "lat": 51.2103419,
+      "lon": 22.5303162
+    },
+    {
+      "id": 838773177,
+      "name": "Parczewska NŻ 02",
+      "type": "bus",
+      "lat": 51.2106441,
+      "lon": 22.5309264
+    },
+    {
+      "id": 1087687544,
+      "name": "Park Akademicki 01",
+      "type": "bus",
+      "lat": 51.2433671,
+      "lon": 22.535485
+    },
+    {
+      "id": 1087816897,
+      "name": "Park Akademicki 03",
+      "type": "bus",
+      "lat": 51.2440197,
+      "lon": 22.5350347
+    },
+    {
+      "id": 5239870950,
+      "name": "Park Akademicki 04",
+      "type": "bus",
+      "lat": 51.2426577,
+      "lon": 22.5400212
+    },
+    {
+      "id": 839912802,
+      "name": "Park Bronowice 01",
+      "type": "bus",
+      "lat": 51.2368717,
+      "lon": 22.5777135
+    },
+    {
+      "id": 839912308,
+      "name": "Park Bronowice 02",
+      "type": "bus",
+      "lat": 51.2361799,
+      "lon": 22.5759366
+    },
+    {
+      "id": 839912745,
+      "name": "Park Bronowice 03",
+      "type": "bus",
+      "lat": 51.2360888,
+      "lon": 22.5775453
+    },
+    {
+      "id": 839912680,
+      "name": "Park Bronowice 04",
+      "type": "bus",
+      "lat": 51.2370419,
+      "lon": 22.5755463
+    },
+    {
+      "id": 2406089253,
+      "name": "Park Naukowo-Technologiczny NŻ 01",
+      "type": "bus",
+      "lat": 51.2227544,
+      "lon": 22.6144115
+    },
+    {
+      "id": 2120541014,
+      "name": "Park Naukowo-Technologiczny NŻ 03",
+      "type": "bus",
+      "lat": 51.2236852,
+      "lon": 22.6144453
+    },
+    {
+      "id": 839913044,
+      "name": "Pawia 01",
+      "type": "bus",
+      "lat": 51.2274753,
+      "lon": 22.5737527
+    },
+    {
+      "id": 10829001004,
+      "name": "Pawia 02",
+      "type": "bus",
+      "lat": 51.228131,
+      "lon": 22.5754365
+    },
+    {
+      "id": 838773206,
+      "name": "Perłowa 01",
+      "type": "bus",
+      "lat": 51.2251146,
+      "lon": 22.5040018
+    },
+    {
+      "id": 838773293,
+      "name": "Perłowa 02",
+      "type": "bus",
+      "lat": 51.2253123,
+      "lon": 22.5054535
+    },
+    {
+      "id": 1087780084,
+      "name": "Piastowska 01",
+      "type": "bus",
+      "lat": 51.2404758,
+      "lon": 22.5308972
+    },
+    {
+      "id": 1087780917,
+      "name": "Piastowska 02",
+      "type": "bus",
+      "lat": 51.2405514,
+      "lon": 22.5315226
+    },
+    {
+      "id": 3579140057,
+      "name": "Pienińska NŻ 01",
+      "type": "bus",
+      "lat": 51.2808885,
+      "lon": 22.5530543
+    },
+    {
+      "id": 6925163443,
+      "name": "Pienińska NŻ 02",
+      "type": "bus",
+      "lat": 51.2788858,
+      "lon": 22.5532103
+    },
+    {
+      "id": 839912928,
+      "name": "Plac Bychawski 01",
+      "type": "bus",
+      "lat": 51.2338749,
+      "lon": 22.5708684
+    },
+    {
+      "id": 839913017,
+      "name": "Plac Bychawski 02",
+      "type": "bus",
+      "lat": 51.2347351,
+      "lon": 22.5720831
+    },
+    {
+      "id": 839912233,
+      "name": "Plac Bychawski 03",
+      "type": "bus",
+      "lat": 51.2345097,
+      "lon": 22.5720325
+    },
+    {
+      "id": 1088852978,
+      "name": "Plac Litewski 01",
+      "type": "bus",
+      "lat": 51.2492012,
+      "lon": 22.5579521
+    },
+    {
+      "id": 836158674,
+      "name": "Plac Litewski 02",
+      "type": "bus",
+      "lat": 51.248412,
+      "lon": 22.5582031
+    },
+    {
+      "id": 1088783590,
+      "name": "Plac Singera 01",
+      "type": "bus",
+      "lat": 51.2529948,
+      "lon": 22.5768206
+    },
+    {
+      "id": 2394160404,
+      "name": "Plac Singera 02",
+      "type": "bus",
+      "lat": 51.2532679,
+      "lon": 22.5764565
+    },
+    {
+      "id": 7770663959,
+      "name": "Plac Singera 03",
+      "type": "bus",
+      "lat": 51.2535135,
+      "lon": 22.5754464
+    },
+    {
+      "id": 1088858200,
+      "name": "Plac Wolności 01",
+      "type": "bus",
+      "lat": 51.2469041,
+      "lon": 22.5629899
+    },
+    {
+      "id": 886005387,
+      "name": "Plac Wolności 02",
+      "type": "bus",
+      "lat": 51.2467623,
+      "lon": 22.5630903
+    },
+    {
+      "id": 6553699559,
+      "name": "Plewińskiego MPK 02",
+      "type": "bus",
+      "lat": 51.230195,
+      "lon": 22.6269568
+    },
+    {
+      "id": 6899533515,
+      "name": "Plewińskiego NŻ 01",
+      "type": "bus",
+      "lat": 51.2300439,
+      "lon": 22.6361526
+    },
+    {
+      "id": 6553699558,
+      "name": "Plewińskiego NŻ 02",
+      "type": "bus",
+      "lat": 51.230744,
+      "lon": 22.6347432
+    },
+    {
+      "id": 1088717646,
+      "name": "Poczekajka 01",
+      "type": "bus",
+      "lat": 51.2422993,
+      "lon": 22.5058907
+    },
+    {
+      "id": 1088717637,
+      "name": "Poczekajka 02",
+      "type": "bus",
+      "lat": 51.2431337,
+      "lon": 22.5084592
+    },
+    {
+      "id": 7619712530,
+      "name": "Poczekajka 03",
+      "type": "bus",
+      "lat": 51.2432803,
+      "lon": 22.5067133
+    },
+    {
+      "id": 1087694612,
+      "name": "Poczekajka 04",
+      "type": "bus",
+      "lat": 51.2419805,
+      "lon": 22.50772
+    },
+    {
+      "id": 886005383,
+      "name": "Pogodna 01",
+      "type": "bus",
+      "lat": 51.235031,
+      "lon": 22.5946003
+    },
+    {
+      "id": 1093173473,
+      "name": "Pogodna 02",
+      "type": "bus",
+      "lat": 51.2359932,
+      "lon": 22.5946784
+    },
+    {
+      "id": 1093145384,
+      "name": "Polfa 01",
+      "type": "bus",
+      "lat": 51.2471701,
+      "lon": 22.5014571
+    },
+    {
+      "id": 1093145382,
+      "name": "Polfa 02",
+      "type": "bus",
+      "lat": 51.2469619,
+      "lon": 22.5031698
+    },
+    {
+      "id": 2268254743,
+      "name": "Poligon 01",
+      "type": "bus",
+      "lat": 51.2805449,
+      "lon": 22.5299024
+    },
+    {
+      "id": 2268254744,
+      "name": "Poligon 02",
+      "type": "bus",
+      "lat": 51.2807153,
+      "lon": 22.5298052
+    },
+    {
+      "id": 1092192600,
+      "name": "Poligonowa - Osiedle 01",
+      "type": "bus",
+      "lat": 51.267359,
+      "lon": 22.5290209
+    },
+    {
+      "id": 1092192612,
+      "name": "Poligonowa - osiedle 02",
+      "type": "bus",
+      "lat": 51.2664618,
+      "lon": 22.5285119
+    },
+    {
+      "id": 1092187044,
+      "name": "Poligonowa 02",
+      "type": "bus",
+      "lat": 51.2843673,
+      "lon": 22.5300544
+    },
+    {
+      "id": 839912683,
+      "name": "Politechnika 01",
+      "type": "bus",
+      "lat": 51.236171,
+      "lon": 22.5468294
+    },
+    {
+      "id": 839912392,
+      "name": "Politechnika 02",
+      "type": "bus",
+      "lat": 51.2369107,
+      "lon": 22.548601
+    },
+    {
+      "id": 1087595074,
+      "name": "Popiełuszki 01",
+      "type": "bus",
+      "lat": 51.2556202,
+      "lon": 22.5306246
+    },
+    {
+      "id": 1087593853,
+      "name": "Popiełuszki 02",
+      "type": "bus",
+      "lat": 51.2547449,
+      "lon": 22.5281828
+    },
+    {
+      "id": 838773193,
+      "name": "Poranna NŻ 01",
+      "type": "bus",
+      "lat": 51.1536505,
+      "lon": 22.5102186
+    },
+    {
+      "id": 838772944,
+      "name": "Poranna NŻ 02",
+      "type": "bus",
+      "lat": 51.1544702,
+      "lon": 22.5106128
+    },
+    {
+      "id": 839913012,
+      "name": "Powojowa NŻ 01",
+      "type": "bus",
+      "lat": 51.1942725,
+      "lon": 22.5855345
+    },
+    {
+      "id": 839912826,
+      "name": "Powojowa NŻ 02",
+      "type": "bus",
+      "lat": 51.1954712,
+      "lon": 22.5859663
+    },
+    {
+      "id": 11212575531,
+      "name": "Poziomkowa 01",
+      "type": "bus",
+      "lat": 51.2694584,
+      "lon": 22.5897907
+    },
+    {
+      "id": 11212575532,
+      "name": "Poziomkowa 02",
+      "type": "bus",
+      "lat": 51.2700985,
+      "lon": 22.5885428
+    },
+    {
+      "id": 838773049,
+      "name": "Poznańska 01",
+      "type": "bus",
+      "lat": 51.2335172,
+      "lon": 22.499252
+    },
+    {
+      "id": 838773277,
+      "name": "Poznańska 02",
+      "type": "bus",
+      "lat": 51.2333595,
+      "lon": 22.4979797
+    },
+    {
+      "id": 838773413,
+      "name": "Pozytywistów 01",
+      "type": "bus",
+      "lat": 51.2319043,
+      "lon": 22.5378351
+    },
+    {
+      "id": 838772981,
+      "name": "Pozytywistów 02",
+      "type": "bus",
+      "lat": 51.2323405,
+      "lon": 22.5387576
+    },
+    {
+      "id": 838772921,
+      "name": "Prawiedniki 02",
+      "type": "bus",
+      "lat": 51.1409295,
+      "lon": 22.5039638
+    },
+    {
+      "id": 1088841436,
+      "name": "Probostwo 01",
+      "type": "bus",
+      "lat": 51.2522317,
+      "lon": 22.5684785
+    },
+    {
+      "id": 1088841444,
+      "name": "Probostwo 02",
+      "type": "bus",
+      "lat": 51.2527589,
+      "lon": 22.5685543
+    },
+    {
+      "id": 1088932059,
+      "name": "Prusa 01",
+      "type": "bus",
+      "lat": 51.2574349,
+      "lon": 22.5656991
+    },
+    {
+      "id": 1088932038,
+      "name": "Prusa 02",
+      "type": "bus",
+      "lat": 51.2552782,
+      "lon": 22.5634444
+    },
+    {
+      "id": 1088932053,
+      "name": "Prusa 03",
+      "type": "bus",
+      "lat": 51.2555172,
+      "lon": 22.5628119
+    },
+    {
+      "id": 1090116055,
+      "name": "Przyjaźni 01",
+      "type": "bus",
+      "lat": 51.2420232,
+      "lon": 22.5889783
+    },
+    {
+      "id": 1090116048,
+      "name": "Przyjaźni 02",
+      "type": "bus",
+      "lat": 51.2428759,
+      "lon": 22.5904941
+    },
+    {
+      "id": 1891911641,
+      "name": "Przyjaźni 03",
+      "type": "bus",
+      "lat": 51.241977,
+      "lon": 22.5915195
+    },
+    {
+      "id": 3104853840,
+      "name": "Pszczela - cmentarz NŻ 02",
+      "type": "bus",
+      "lat": 51.1780128,
+      "lon": 22.5030664
+    },
+    {
+      "id": 838772894,
+      "name": "Ptasia NŻ 01",
+      "type": "bus",
+      "lat": 51.1591171,
+      "lon": 22.4855565
+    },
+    {
+      "id": 838772957,
+      "name": "Ptasia NŻ 02",
+      "type": "bus",
+      "lat": 51.159257,
+      "lon": 22.4858528
+    },
+    {
+      "id": 1087776692,
+      "name": "Puławska 01",
+      "type": "bus",
+      "lat": 51.254253,
+      "lon": 22.532769
+    },
+    {
+      "id": 1087776694,
+      "name": "Puławska 02",
+      "type": "bus",
+      "lat": 51.2542292,
+      "lon": 22.5321064
+    },
+    {
+      "id": 1090077701,
+      "name": "Rapackiego 01",
+      "type": "bus",
+      "lat": 51.2734549,
+      "lon": 22.5669146
+    },
+    {
+      "id": 3896753419,
+      "name": "Rapackiego 02",
+      "type": "bus",
+      "lat": 51.2733228,
+      "lon": 22.5673467
+    },
+    {
+      "id": 2268399474,
+      "name": "Rataja 01",
+      "type": "bus",
+      "lat": 51.2356443,
+      "lon": 22.6276598
+    },
+    {
+      "id": 7044583850,
+      "name": "Rataja 02",
+      "type": "bus",
+      "lat": 51.2357118,
+      "lon": 22.6284934
+    },
+    {
+      "id": 839912412,
+      "name": "Reja 01",
+      "type": "bus",
+      "lat": 51.212347,
+      "lon": 22.5838072
+    },
+    {
+      "id": 839912771,
+      "name": "Reja 02",
+      "type": "bus",
+      "lat": 51.2118374,
+      "lon": 22.5843857
+    },
+    {
+      "id": 2274062943,
+      "name": "Rogowskiego 01",
+      "type": "bus",
+      "lat": 51.256704,
+      "lon": 22.5402868
+    },
+    {
+      "id": 2274062947,
+      "name": "Rogowskiego 02",
+      "type": "bus",
+      "lat": 51.2567646,
+      "lon": 22.5397246
+    },
+    {
+      "id": 4341763986,
+      "name": "Rolna Osada NŻ 01",
+      "type": "bus",
+      "lat": 51.2329723,
+      "lon": 22.6049787
+    },
+    {
+      "id": 2266169076,
+      "name": "Rolna Osada NŻ 02",
+      "type": "bus",
+      "lat": 51.2329942,
+      "lon": 22.6065106
+    },
+    {
+      "id": 838773204,
+      "name": "Romera - kościół 01",
+      "type": "bus",
+      "lat": 51.2146864,
+      "lon": 22.5452507
+    },
+    {
+      "id": 838773392,
+      "name": "Romera - kościół 02",
+      "type": "bus",
+      "lat": 51.2144994,
+      "lon": 22.5453871
+    },
+    {
+      "id": 838773358,
+      "name": "Romera 01",
+      "type": "bus",
+      "lat": 51.2057295,
+      "lon": 22.5423549
+    },
+    {
+      "id": 838773175,
+      "name": "Romera 02",
+      "type": "bus",
+      "lat": 51.2063613,
+      "lon": 22.5422644
+    },
+    {
+      "id": 2268293267,
+      "name": "Rondo Berbeckiego 01",
+      "type": "bus",
+      "lat": 51.2573685,
+      "lon": 22.5840672
+    },
+    {
+      "id": 1088790510,
+      "name": "Rondo Berbeckiego 02",
+      "type": "bus",
+      "lat": 51.2576248,
+      "lon": 22.5839159
+    },
+    {
+      "id": 1088831076,
+      "name": "Rondo Berbeckiego 04",
+      "type": "bus",
+      "lat": 51.2588624,
+      "lon": 22.583283
+    },
+    {
+      "id": 1088831112,
+      "name": "Rondo Berbeckiego 05",
+      "type": "bus",
+      "lat": 51.2586088,
+      "lon": 22.583152
+    },
+    {
+      "id": 2269841210,
+      "name": "Rondo Dmowskiego 01",
+      "type": "bus",
+      "lat": 51.2497566,
+      "lon": 22.5743484
+    },
+    {
+      "id": 3846971251,
+      "name": "Rondo Dmowskiego 03",
+      "type": "bus",
+      "lat": 51.2506828,
+      "lon": 22.5763632
+    },
+    {
+      "id": 8169078375,
+      "name": "Rondo Geodetów NŻ 01",
+      "type": "bus",
+      "lat": 51.2338824,
+      "lon": 22.6257695
+    },
+    {
+      "id": 6389074777,
+      "name": "Rondo Geodetów NŻ 02",
+      "type": "bus",
+      "lat": 51.2351999,
+      "lon": 22.6277978
+    },
+    {
+      "id": 1088957281,
+      "name": "Rondo Kamińskiego 01",
+      "type": "bus",
+      "lat": 51.2634847,
+      "lon": 22.5603494
+    },
+    {
+      "id": 1088957278,
+      "name": "Rondo Kamińskiego 02",
+      "type": "bus",
+      "lat": 51.2630412,
+      "lon": 22.5596556
+    },
+    {
+      "id": 1088941114,
+      "name": "Rondo Kamińskiego 04",
+      "type": "bus",
+      "lat": 51.2623964,
+      "lon": 22.5580489
+    },
+    {
+      "id": 4543626158,
+      "name": "Rondo Karszo-Siedlewskiego NŻ 01",
+      "type": "bus",
+      "lat": 51.2233148,
+      "lon": 22.6428602
+    },
+    {
+      "id": 4543626159,
+      "name": "Rondo Karszo-Siedlewskiego NŻ 02",
+      "type": "bus",
+      "lat": 51.2239521,
+      "lon": 22.6404676
+    },
+    {
+      "id": 4543626160,
+      "name": "Rondo Karszo-Siedlewskiego NŻ 03",
+      "type": "bus",
+      "lat": 51.2243675,
+      "lon": 22.6433262
+    },
+    {
+      "id": 3104853837,
+      "name": "Rondo Kilara 01",
+      "type": "bus",
+      "lat": 51.268,
+      "lon": 22.5430143
+    },
+    {
+      "id": 3104853838,
+      "name": "Rondo Kilara 02",
+      "type": "bus",
+      "lat": 51.2669274,
+      "lon": 22.5423852
+    },
+    {
+      "id": 1090064536,
+      "name": "Rondo Kilara 04",
+      "type": "bus",
+      "lat": 51.2671177,
+      "lon": 22.5442241
+    },
+    {
+      "id": 836158712,
+      "name": "Rondo Krwiodawców 01",
+      "type": "bus",
+      "lat": 51.2520453,
+      "lon": 22.5264267
+    },
+    {
+      "id": 5239870923,
+      "name": "Rondo Krwiodawców 02",
+      "type": "bus",
+      "lat": 51.2511239,
+      "lon": 22.5269761
+    },
+    {
+      "id": 836158636,
+      "name": "Rondo Krwiodawców 03",
+      "type": "bus",
+      "lat": 51.2504382,
+      "lon": 22.5239289
+    },
+    {
+      "id": 937203916,
+      "name": "Rondo Krwiodawców 05",
+      "type": "bus",
+      "lat": 51.2526751,
+      "lon": 22.5232695
+    },
+    {
+      "id": 3896785804,
+      "name": "Rondo Lubelskiego Lipca 01",
+      "type": "bus",
+      "lat": 51.2377929,
+      "lon": 22.5726526
+    },
+    {
+      "id": 839913074,
+      "name": "Rondo Lubelskiego Lipca 02",
+      "type": "bus",
+      "lat": 51.2372626,
+      "lon": 22.5705156
+    },
+    {
+      "id": 839912478,
+      "name": "Rondo Lubelskiego Lipca 03",
+      "type": "bus",
+      "lat": 51.2376328,
+      "lon": 22.5703774
+    },
+    {
+      "id": 6915805790,
+      "name": "Rondo Lubelskiego Lipca 04",
+      "type": "bus",
+      "lat": 51.2382631,
+      "lon": 22.5700496
+    },
+    {
+      "id": 6915805789,
+      "name": "Rondo Lubelskiego Lipca 05",
+      "type": "bus",
+      "lat": 51.2380288,
+      "lon": 22.5696231
+    },
+    {
+      "id": 5382733398,
+      "name": "Rondo Przemysłowców NŻ 01",
+      "type": "bus",
+      "lat": 51.2258436,
+      "lon": 22.6468481
+    },
+    {
+      "id": 5720280922,
+      "name": "Rondo Przemysłowców NŻ 02",
+      "type": "bus",
+      "lat": 51.2263848,
+      "lon": 22.6450577
+    },
+    {
+      "id": 6178830534,
+      "name": "Rondo Przemysłowców NŻ 03",
+      "type": "bus",
+      "lat": 51.2264536,
+      "lon": 22.6463031
+    },
+    {
+      "id": 4341315805,
+      "name": "Rondo Przemysłowców NŻ 04",
+      "type": "bus",
+      "lat": 51.2255386,
+      "lon": 22.6449638
+    },
+    {
+      "id": 838773012,
+      "name": "Rondo Żołnierzy-Górników 01",
+      "type": "bus",
+      "lat": 51.2235665,
+      "lon": 22.5407038
+    },
+    {
+      "id": 838772986,
+      "name": "Rondo Żołnierzy-Górników 02",
+      "type": "bus",
+      "lat": 51.2220825,
+      "lon": 22.5424138
+    },
+    {
+      "id": 6428341669,
+      "name": "Rondo Żołnierzy-Górników 04",
+      "type": "bus",
+      "lat": 51.2232942,
+      "lon": 22.5430481
+    },
+    {
+      "id": 838772914,
+      "name": "Roztocze 01",
+      "type": "bus",
+      "lat": 51.2260341,
+      "lon": 22.4911926
+    },
+    {
+      "id": 929045283,
+      "name": "Roztocze 02",
+      "type": "bus",
+      "lat": 51.2255452,
+      "lon": 22.4927171
+    },
+    {
+      "id": 1088697592,
+      "name": "Roztocze 04",
+      "type": "bus",
+      "lat": 51.2261783,
+      "lon": 22.4920409
+    },
+    {
+      "id": 838773433,
+      "name": "Roślinna 01",
+      "type": "bus",
+      "lat": 51.1637546,
+      "lon": 22.5063466
+    },
+    {
+      "id": 838773128,
+      "name": "Roślinna 02",
+      "type": "bus",
+      "lat": 51.1642107,
+      "lon": 22.5058118
+    },
+    {
+      "id": 2270864864,
+      "name": "Rudnik PKP NŻ 01",
+      "type": "bus",
+      "lat": 51.2891376,
+      "lon": 22.6257151
+    },
+    {
+      "id": 2270864865,
+      "name": "Rudnik PKP NŻ 02",
+      "type": "bus",
+      "lat": 51.2884135,
+      "lon": 22.6245504
+    },
+    {
+      "id": 1088848426,
+      "name": "Ruska 01",
+      "type": "bus",
+      "lat": 51.2527749,
+      "lon": 22.5720754
+    },
+    {
+      "id": 1088848420,
+      "name": "Ruska 02",
+      "type": "bus",
+      "lat": 51.2530146,
+      "lon": 22.5719304
+    },
+    {
+      "id": 838772934,
+      "name": "Rzeckiego 01",
+      "type": "bus",
+      "lat": 51.2347643,
+      "lon": 22.5290514
+    },
+    {
+      "id": 838772956,
+      "name": "Rzeckiego 02",
+      "type": "bus",
+      "lat": 51.2353695,
+      "lon": 22.5293692
+    },
+    {
+      "id": 838772945,
+      "name": "Rzemieślnicza 01",
+      "type": "bus",
+      "lat": 51.2344943,
+      "lon": 22.4884573
+    },
+    {
+      "id": 838773021,
+      "name": "Rzemieślnicza 02",
+      "type": "bus",
+      "lat": 51.2350893,
+      "lon": 22.4905745
+    },
+    {
+      "id": 838772948,
+      "name": "Rzemieślnicza 03",
+      "type": "bus",
+      "lat": 51.2341539,
+      "lon": 22.4899559
+    },
+    {
+      "id": 838773442,
+      "name": "Rąblowska NŻ 01",
+      "type": "bus",
+      "lat": 51.2057433,
+      "lon": 22.5287666
+    },
+    {
+      "id": 838773185,
+      "name": "Rąblowska NŻ 02",
+      "type": "bus",
+      "lat": 51.2061795,
+      "lon": 22.5290855
+    },
+    {
+      "id": 839912556,
+      "name": "Sachsów 01",
+      "type": "bus",
+      "lat": 51.1986599,
+      "lon": 22.5943609
+    },
+    {
+      "id": 2268191612,
+      "name": "Sachsów 02",
+      "type": "bus",
+      "lat": 51.1998435,
+      "lon": 22.5944603
+    },
+    {
+      "id": 839912456,
+      "name": "Samsonowicza 01",
+      "type": "bus",
+      "lat": 51.2102117,
+      "lon": 22.5487997
+    },
+    {
+      "id": 839912269,
+      "name": "Samsonowicza 02",
+      "type": "bus",
+      "lat": 51.2104771,
+      "lon": 22.5484257
+    },
+    {
+      "id": 1088913949,
+      "name": "Sapiehy 02",
+      "type": "bus",
+      "lat": 51.2602898,
+      "lon": 22.5722291
+    },
+    {
+      "id": 839912852,
+      "name": "Sierpińskiego 01",
+      "type": "bus",
+      "lat": 51.2076049,
+      "lon": 22.5881605
+    },
+    {
+      "id": 839913060,
+      "name": "Sierpińskiego 02",
+      "type": "bus",
+      "lat": 51.2089403,
+      "lon": 22.5861078
+    },
+    {
+      "id": 839912971,
+      "name": "Sierpińskiego 03",
+      "type": "bus",
+      "lat": 51.2071234,
+      "lon": 22.5865588
+    },
+    {
+      "id": 5435063534,
+      "name": "Sikorskiego NŻ 01",
+      "type": "bus",
+      "lat": 51.2576064,
+      "lon": 22.535173
+    },
+    {
+      "id": 836158746,
+      "name": "Sikorskiego NŻ 02",
+      "type": "bus",
+      "lat": 51.2580289,
+      "lon": 22.5316103
+    },
+    {
+      "id": 1089147566,
+      "name": "Sikorskiego NŻ 03",
+      "type": "bus",
+      "lat": 51.2588082,
+      "lon": 22.5333732
+    },
+    {
+      "id": 836158662,
+      "name": "Sikorskiego NŻ 05",
+      "type": "bus",
+      "lat": 51.2593712,
+      "lon": 22.5306643
+    },
+    {
+      "id": 11394084256,
+      "name": "Skalskiego 01",
+      "type": "bus",
+      "lat": 51.2170364,
+      "lon": 22.6304802
+    },
+    {
+      "id": 11394084257,
+      "name": "Skalskiego 02",
+      "type": "bus",
+      "lat": 51.2177519,
+      "lon": 22.6290131
+    },
+    {
+      "id": 1092151071,
+      "name": "Skansen 01",
+      "type": "bus",
+      "lat": 51.2641088,
+      "lon": 22.5048153
+    },
+    {
+      "id": 937205922,
+      "name": "Skansen 02",
+      "type": "bus",
+      "lat": 51.2630602,
+      "lon": 22.5050715
+    },
+    {
+      "id": 1092152027,
+      "name": "Skansen 03",
+      "type": "bus",
+      "lat": 51.2639515,
+      "lon": 22.5040313
+    },
+    {
+      "id": 937205941,
+      "name": "Skansen 04",
+      "type": "bus",
+      "lat": 51.2632188,
+      "lon": 22.5043436
+    },
+    {
+      "id": 2270791373,
+      "name": "Skowronkowa NŻ 01",
+      "type": "bus",
+      "lat": 51.2657651,
+      "lon": 22.5009195
+    },
+    {
+      "id": 2270791382,
+      "name": "Skowronkowa NŻ 02",
+      "type": "bus",
+      "lat": 51.2678056,
+      "lon": 22.4969865
+    },
+    {
+      "id": 807747067,
+      "name": "Skrzetuskiego 01",
+      "type": "bus",
+      "lat": 51.2395058,
+      "lon": 22.51269
+    },
+    {
+      "id": 812382945,
+      "name": "Skrzetuskiego 02",
+      "type": "bus",
+      "lat": 51.2395754,
+      "lon": 22.5146526
+    },
+    {
+      "id": 839912265,
+      "name": "Skrzynicka 01",
+      "type": "bus",
+      "lat": 51.2144397,
+      "lon": 22.5917984
+    },
+    {
+      "id": 839912250,
+      "name": "Skrzynicka 02",
+      "type": "bus",
+      "lat": 51.2152657,
+      "lon": 22.5913852
+    },
+    {
+      "id": 1090065597,
+      "name": "Skrzypcowa 02",
+      "type": "bus",
+      "lat": 51.2650533,
+      "lon": 22.5503408
+    },
+    {
+      "id": 839912289,
+      "name": "Skwer Borowiczan 01",
+      "type": "bus",
+      "lat": 51.2240469,
+      "lon": 22.5576846
+    },
+    {
+      "id": 839912796,
+      "name": "Skwer Borowiczan 02",
+      "type": "bus",
+      "lat": 51.2243558,
+      "lon": 22.5586778
+    },
+    {
+      "id": 3579140054,
+      "name": "Składowa 02",
+      "type": "bus",
+      "lat": 51.2389708,
+      "lon": 22.5818148
+    },
+    {
+      "id": 839912922,
+      "name": "Smoluchowskiego - koszary NŻ 01",
+      "type": "bus",
+      "lat": 51.2188087,
+      "lon": 22.5595279
+    },
+    {
+      "id": 839912454,
+      "name": "Smoluchowskiego - koszary NŻ 02",
+      "type": "bus",
+      "lat": 51.2186998,
+      "lon": 22.5602924
+    },
+    {
+      "id": 6433983467,
+      "name": "Smoluchowskiego NŻ 01",
+      "type": "bus",
+      "lat": 51.2225186,
+      "lon": 22.5565018
+    },
+    {
+      "id": 6426221847,
+      "name": "Smoluchowskiego NŻ 02",
+      "type": "bus",
+      "lat": 51.2226269,
+      "lon": 22.5584391
+    },
+    {
+      "id": 2268191617,
+      "name": "Sobótki 01",
+      "type": "bus",
+      "lat": 51.2547665,
+      "lon": 22.4946925
+    },
+    {
+      "id": 11552005799,
+      "name": "Sowińskiego 01",
+      "type": "bus",
+      "lat": 51.2497044,
+      "lon": 22.5394681
+    },
+    {
+      "id": 11746575621,
+      "name": "Sowińskiego 03",
+      "type": "bus",
+      "lat": 51.2489464,
+      "lon": 22.5389254
+    },
+    {
+      "id": 1087591249,
+      "name": "Spadochroniarzy 01",
+      "type": "bus",
+      "lat": 51.250743,
+      "lon": 22.531051
+    },
+    {
+      "id": 1087591254,
+      "name": "Spadochroniarzy 02",
+      "type": "bus",
+      "lat": 51.2502789,
+      "lon": 22.5326307
+    },
+    {
+      "id": 839912832,
+      "name": "Spółdzielcza 01",
+      "type": "bus",
+      "lat": 51.2264044,
+      "lon": 22.5530172
+    },
+    {
+      "id": 839912848,
+      "name": "Spółdzielcza 02",
+      "type": "bus",
+      "lat": 51.2268226,
+      "lon": 22.5544647
+    },
+    {
+      "id": 6925617967,
+      "name": "Stary Gaj 02",
+      "type": "bus",
+      "lat": 51.2054481,
+      "lon": 22.5222704
+    },
+    {
+      "id": 5385402129,
+      "name": "Stefczyka NŻ 01",
+      "type": "bus",
+      "lat": 51.2760267,
+      "lon": 22.5630617
+    },
+    {
+      "id": 5385402128,
+      "name": "Stefczyka NŻ 02",
+      "type": "bus",
+      "lat": 51.27564,
+      "lon": 22.5646486
+    },
+    {
+      "id": 1092801664,
+      "name": "Stolarska NŻ 02",
+      "type": "bus",
+      "lat": 51.243345,
+      "lon": 22.5735298
+    },
+    {
+      "id": 839912215,
+      "name": "Strojnowskiego 01",
+      "type": "bus",
+      "lat": 51.1842763,
+      "lon": 22.5966846
+    },
+    {
+      "id": 839912242,
+      "name": "Strojnowskiego 02",
+      "type": "bus",
+      "lat": 51.1850738,
+      "lon": 22.5968596
+    },
+    {
+      "id": 6372722635,
+      "name": "Strojnowskiego II 01",
+      "type": "bus",
+      "lat": 51.1803468,
+      "lon": 22.5864784
+    },
+    {
+      "id": 6372722636,
+      "name": "Strojnowskiego II 02",
+      "type": "bus",
+      "lat": 51.1812531,
+      "lon": 22.5870462
+    },
+    {
+      "id": 4341356007,
+      "name": "Strzeszewskiego 01",
+      "type": "bus",
+      "lat": 51.2759531,
+      "lon": 22.5803507
+    },
+    {
+      "id": 4341356006,
+      "name": "Strzeszewskiego 02",
+      "type": "bus",
+      "lat": 51.2748178,
+      "lon": 22.5797627
+    },
+    {
+      "id": 3350689783,
+      "name": "Sulisławicka 01",
+      "type": "bus",
+      "lat": 51.2290365,
+      "lon": 22.597162
+    },
+    {
+      "id": 3350689782,
+      "name": "Sulisławicka 02",
+      "type": "bus",
+      "lat": 51.229189,
+      "lon": 22.5973669
+    },
+    {
+      "id": 1093198387,
+      "name": "Sulisławicka 03",
+      "type": "bus",
+      "lat": 51.2298119,
+      "lon": 22.596654
+    },
+    {
+      "id": 838773229,
+      "name": "Sympatyczna 01",
+      "type": "bus",
+      "lat": 51.2308159,
+      "lon": 22.5272974
+    },
+    {
+      "id": 838772923,
+      "name": "Sympatyczna 02",
+      "type": "bus",
+      "lat": 51.2307634,
+      "lon": 22.5277693
+    },
+    {
+      "id": 11942262716,
+      "name": "Szafranowa NŻ 01",
+      "type": "bus",
+      "lat": 51.2814193,
+      "lon": 22.5028573
+    },
+    {
+      "id": 11942262717,
+      "name": "Szafranowa NŻ 02",
+      "type": "bus",
+      "lat": 51.2811354,
+      "lon": 22.5029968
+    },
+    {
+      "id": 2282095790,
+      "name": "Szeligowskiego NŻ 01",
+      "type": "bus",
+      "lat": 51.2544987,
+      "lon": 22.5570269
+    },
+    {
+      "id": 2268191622,
+      "name": "Szerokie 01",
+      "type": "bus",
+      "lat": 51.2551542,
+      "lon": 22.4828455
+    },
+    {
+      "id": 2268191623,
+      "name": "Szerokie 02",
+      "type": "bus",
+      "lat": 51.255257,
+      "lon": 22.4845899
+    },
+    {
+      "id": 1088868817,
+      "name": "Szewska 02",
+      "type": "bus",
+      "lat": 51.2509853,
+      "lon": 22.5664266
+    },
+    {
+      "id": 839912366,
+      "name": "Szklarniana 01",
+      "type": "bus",
+      "lat": 51.2058201,
+      "lon": 22.5967999
+    },
+    {
+      "id": 839912603,
+      "name": "Szklarniana 02",
+      "type": "bus",
+      "lat": 51.2070247,
+      "lon": 22.5979915
+    },
+    {
+      "id": 839912807,
+      "name": "Szklarniana 04",
+      "type": "bus",
+      "lat": 51.2066038,
+      "lon": 22.5963311
+    },
+    {
+      "id": 4858051910,
+      "name": "Szkoła Muzyczna 01",
+      "type": "bus",
+      "lat": 51.2372513,
+      "lon": 22.5550536
+    },
+    {
+      "id": 4851799710,
+      "name": "Szkoła Muzyczna 02",
+      "type": "bus",
+      "lat": 51.2379458,
+      "lon": 22.5547689
+    },
+    {
+      "id": 838773376,
+      "name": "Szmaragdowa 01",
+      "type": "bus",
+      "lat": 51.2275803,
+      "lon": 22.5196154
+    },
+    {
+      "id": 838773099,
+      "name": "Szmaragdowa 02",
+      "type": "bus",
+      "lat": 51.227347,
+      "lon": 22.5194306
+    },
+    {
+      "id": 3348267110,
+      "name": "Szpital Neuropsychiatryczny 01",
+      "type": "bus",
+      "lat": 51.2036503,
+      "lon": 22.5859226
+    },
+    {
+      "id": 3348267111,
+      "name": "Szpital Neuropsychiatryczny 02",
+      "type": "bus",
+      "lat": 51.205768,
+      "lon": 22.5870321
+    },
+    {
+      "id": 807747073,
+      "name": "Szpital Wojewódzki 01",
+      "type": "bus",
+      "lat": 51.2393268,
+      "lon": 22.4992969
+    },
+    {
+      "id": 1088714638,
+      "name": "Szpital Wojewódzki 02",
+      "type": "bus",
+      "lat": 51.2399375,
+      "lon": 22.501303
+    },
+    {
+      "id": 9313029733,
+      "name": "Szpital dziecięcy 02",
+      "type": "bus",
+      "lat": 51.2607145,
+      "lon": 22.5591135
+    },
+    {
+      "id": 1093158737,
+      "name": "Szwedzka NŻ 01",
+      "type": "bus",
+      "lat": 51.2624542,
+      "lon": 22.5714042
+    },
+    {
+      "id": 4903915617,
+      "name": "Szwedzka NŻ 02",
+      "type": "bus",
+      "lat": 51.2621086,
+      "lon": 22.5712663
+    },
+    {
+      "id": 3579140062,
+      "name": "Sławin NŻ 01",
+      "type": "bus",
+      "lat": 51.2563627,
+      "lon": 22.4921891
+    },
+    {
+      "id": 3579140063,
+      "name": "Sławin NŻ 02",
+      "type": "bus",
+      "lat": 51.2563386,
+      "lon": 22.4920212
+    },
+    {
+      "id": 1092169977,
+      "name": "Tarasowa 01",
+      "type": "bus",
+      "lat": 51.2648188,
+      "lon": 22.5213222
+    },
+    {
+      "id": 1092169982,
+      "name": "Tarasowa 02",
+      "type": "bus",
+      "lat": 51.264046,
+      "lon": 22.5238182
+    },
+    {
+      "id": 1092792383,
+      "name": "Targ Pod Zamkiem NŻ 01",
+      "type": "bus",
+      "lat": 51.2459457,
+      "lon": 22.5734981
+    },
+    {
+      "id": 1092798954,
+      "name": "Targ Pod Zamkiem NŻ 02",
+      "type": "bus",
+      "lat": 51.2473247,
+      "lon": 22.574393
+    },
+    {
+      "id": 839912498,
+      "name": "Targi Lublin 01",
+      "type": "bus",
+      "lat": 51.2360518,
+      "lon": 22.5661224
+    },
+    {
+      "id": 839912252,
+      "name": "Targi Lublin 02",
+      "type": "bus",
+      "lat": 51.2353705,
+      "lon": 22.5678168
+    },
+    {
+      "id": 3790936845,
+      "name": "Targi Lublin 03",
+      "type": "bus",
+      "lat": 51.2344846,
+      "lon": 22.5677887
+    },
+    {
+      "id": 839912931,
+      "name": "Targi Lublin 04",
+      "type": "bus",
+      "lat": 51.2353321,
+      "lon": 22.5692407
+    },
+    {
+      "id": 1088804120,
+      "name": "Tatarska 01",
+      "type": "bus",
+      "lat": 51.2516592,
+      "lon": 22.5859948
+    },
+    {
+      "id": 1088804115,
+      "name": "Tatarska 02",
+      "type": "bus",
+      "lat": 51.2519541,
+      "lon": 22.584409
+    },
+    {
+      "id": 2266169021,
+      "name": "Tokarska 01",
+      "type": "bus",
+      "lat": 51.2453124,
+      "lon": 22.6210584
+    },
+    {
+      "id": 2269512970,
+      "name": "Tokarska 02",
+      "type": "bus",
+      "lat": 51.2452398,
+      "lon": 22.6234483
+    },
+    {
+      "id": 1088810813,
+      "name": "Trześniowska 01",
+      "type": "bus",
+      "lat": 51.2621669,
+      "lon": 22.5891169
+    },
+    {
+      "id": 1088810810,
+      "name": "Trześniowska 02",
+      "type": "bus",
+      "lat": 51.2620891,
+      "lon": 22.5894184
+    },
+    {
+      "id": 1929177259,
+      "name": "Turystyczna - Leclerc 01",
+      "type": "bus",
+      "lat": 51.2514935,
+      "lon": 22.5978055
+    },
+    {
+      "id": 1093203348,
+      "name": "Turystyczna - Leclerc 02",
+      "type": "bus",
+      "lat": 51.251874,
+      "lon": 22.5979652
+    },
+    {
+      "id": 1093206238,
+      "name": "Turystyczna 01",
+      "type": "bus",
+      "lat": 51.2545836,
+      "lon": 22.6044646
+    },
+    {
+      "id": 2268103927,
+      "name": "Turystyczna 02",
+      "type": "bus",
+      "lat": 51.2536363,
+      "lon": 22.6019284
+    },
+    {
+      "id": 2279568783,
+      "name": "Turystyczna 04",
+      "type": "bus",
+      "lat": 51.2540834,
+      "lon": 22.6036122
+    },
+    {
+      "id": 2266169028,
+      "name": "Tyszowiecka NŻ 01",
+      "type": "bus",
+      "lat": 51.2442269,
+      "lon": 22.627517
+    },
+    {
+      "id": 2268781002,
+      "name": "UMCS 01",
+      "type": "bus",
+      "lat": 51.2463457,
+      "lon": 22.5391715
+    },
+    {
+      "id": 812390096,
+      "name": "UMCS 02",
+      "type": "bus",
+      "lat": 51.2449099,
+      "lon": 22.5395939
+    },
+    {
+      "id": 1088838984,
+      "name": "Unicka 01",
+      "type": "bus",
+      "lat": 51.2588202,
+      "lon": 22.5725901
+    },
+    {
+      "id": 1088838990,
+      "name": "Unicka 02",
+      "type": "bus",
+      "lat": 51.2581792,
+      "lon": 22.5718401
+    },
+    {
+      "id": 1088839003,
+      "name": "Unicka 03",
+      "type": "bus",
+      "lat": 51.258874,
+      "lon": 22.5713632
+    },
+    {
+      "id": 5395471400,
+      "name": "Unicka 04",
+      "type": "bus",
+      "lat": 51.2580337,
+      "lon": 22.5729647
+    },
+    {
+      "id": 5395447042,
+      "name": "Unicka 05",
+      "type": "bus",
+      "lat": 51.2581349,
+      "lon": 22.5731726
+    },
+    {
+      "id": 1088823821,
+      "name": "Ustronie 01",
+      "type": "bus",
+      "lat": 51.2642463,
+      "lon": 22.5844471
+    },
+    {
+      "id": 1088823807,
+      "name": "Ustronie 02",
+      "type": "bus",
+      "lat": 51.2641134,
+      "lon": 22.5855354
+    },
+    {
+      "id": 3104933238,
+      "name": "Vetterów II NŻ 02",
+      "type": "bus",
+      "lat": 51.2180285,
+      "lon": 22.6516713
+    },
+    {
+      "id": 4341315804,
+      "name": "Vetterów NŻ 02",
+      "type": "bus",
+      "lat": 51.2215433,
+      "lon": 22.6459152
+    },
+    {
+      "id": 3104933239,
+      "name": "Vetterów NŻ 04",
+      "type": "bus",
+      "lat": 51.2205619,
+      "lon": 22.6450507
+    },
+    {
+      "id": 1090071991,
+      "name": "WSPA 01",
+      "type": "bus",
+      "lat": 51.2699736,
+      "lon": 22.5678145
+    },
+    {
+      "id": 1090071986,
+      "name": "WSPA 02",
+      "type": "bus",
+      "lat": 51.269705,
+      "lon": 22.5689672
+    },
+    {
+      "id": 1088826469,
+      "name": "Walecznych - cmentarz 01",
+      "type": "bus",
+      "lat": 51.2632023,
+      "lon": 22.5809256
+    },
+    {
+      "id": 1088826464,
+      "name": "Walecznych - cmentarz 02",
+      "type": "bus",
+      "lat": 51.2633736,
+      "lon": 22.5807738
+    },
+    {
+      "id": 1088837074,
+      "name": "Walecznych 01",
+      "type": "bus",
+      "lat": 51.2556256,
+      "lon": 22.5753504
+    },
+    {
+      "id": 1088837096,
+      "name": "Walecznych 02",
+      "type": "bus",
+      "lat": 51.2554408,
+      "lon": 22.5749881
+    },
+    {
+      "id": 2268399455,
+      "name": "Walentynowicz NŻ 01",
+      "type": "bus",
+      "lat": 51.236641,
+      "lon": 22.6126207
+    },
+    {
+      "id": 2268399459,
+      "name": "Walentynowicz NŻ 02",
+      "type": "bus",
+      "lat": 51.2368063,
+      "lon": 22.6137051
+    },
+    {
+      "id": 4341311194,
+      "name": "Wapowskiego 01",
+      "type": "bus",
+      "lat": 51.2035278,
+      "lon": 22.5433113
+    },
+    {
+      "id": 4341308328,
+      "name": "Wapowskiego 02",
+      "type": "bus",
+      "lat": 51.203965,
+      "lon": 22.5435453
+    },
+    {
+      "id": 2338904041,
+      "name": "Warszawska - cerkiew 01",
+      "type": "bus",
+      "lat": 51.2601136,
+      "lon": 22.5106212
+    },
+    {
+      "id": 937205926,
+      "name": "Warszawska - cerkiew 02",
+      "type": "bus",
+      "lat": 51.2599246,
+      "lon": 22.5105114
+    },
+    {
+      "id": 838773089,
+      "name": "Wertera NŻ 01",
+      "type": "bus",
+      "lat": 51.2360468,
+      "lon": 22.488685
+    },
+    {
+      "id": 838773070,
+      "name": "Wertera NŻ 02",
+      "type": "bus",
+      "lat": 51.2357496,
+      "lon": 22.4887736
+    },
+    {
+      "id": 1088904238,
+      "name": "Wieniawa - stadion 02",
+      "type": "bus",
+      "lat": 51.2511388,
+      "lon": 22.5442589
+    },
+    {
+      "id": 1087816085,
+      "name": "Wiercieńskiego 01",
+      "type": "bus",
+      "lat": 51.2408635,
+      "lon": 22.5466598
+    },
+    {
+      "id": 1087816080,
+      "name": "Wiercieńskiego 02",
+      "type": "bus",
+      "lat": 51.2402337,
+      "lon": 22.5481699
+    },
+    {
+      "id": 838773107,
+      "name": "Wiklinowa 01",
+      "type": "bus",
+      "lat": 51.2324631,
+      "lon": 22.5070107
+    },
+    {
+      "id": 838773037,
+      "name": "Wiklinowa 02",
+      "type": "bus",
+      "lat": 51.2323972,
+      "lon": 22.5059473
+    },
+    {
+      "id": 1093187462,
+      "name": "Wilcza 01",
+      "type": "bus",
+      "lat": 51.2249686,
+      "lon": 22.5861369
+    },
+    {
+      "id": 1093187456,
+      "name": "Wilcza 02",
+      "type": "bus",
+      "lat": 51.2248812,
+      "lon": 22.5864654
+    },
+    {
+      "id": 3104933234,
+      "name": "Wilhelma Hessa NŻ 01",
+      "type": "bus",
+      "lat": 51.2335124,
+      "lon": 22.63879
+    },
+    {
+      "id": 886005384,
+      "name": "Witosa - Carrefour 01",
+      "type": "bus",
+      "lat": 51.2340561,
+      "lon": 22.6014899
+    },
+    {
+      "id": 1703390773,
+      "name": "Witosa - Carrefour 02",
+      "type": "bus",
+      "lat": 51.2349555,
+      "lon": 22.6011074
+    },
+    {
+      "id": 4394140002,
+      "name": "Witosa Felicity 01",
+      "type": "bus",
+      "lat": 51.2300042,
+      "lon": 22.6134143
+    },
+    {
+      "id": 2266169085,
+      "name": "Witosa Felicity 02",
+      "type": "bus",
+      "lat": 51.2307568,
+      "lon": 22.612683
+    },
+    {
+      "id": 1093137744,
+      "name": "Wojciechowska - zespół szkół 01",
+      "type": "bus",
+      "lat": 51.2471549,
+      "lon": 22.5100042
+    },
+    {
+      "id": 1093137739,
+      "name": "Wojciechowska - zespół szkół 02",
+      "type": "bus",
+      "lat": 51.247037,
+      "lon": 22.5082578
+    },
+    {
+      "id": 1087698155,
+      "name": "Wojciechowska 01",
+      "type": "bus",
+      "lat": 51.2458359,
+      "lon": 22.5152484
+    },
+    {
+      "id": 1087698171,
+      "name": "Wojciechowska 02",
+      "type": "bus",
+      "lat": 51.2465943,
+      "lon": 22.516072
+    },
+    {
+      "id": 1087698176,
+      "name": "Wojciechowska 03",
+      "type": "bus",
+      "lat": 51.246054,
+      "lon": 22.5142261
+    },
+    {
+      "id": 1087698179,
+      "name": "Wojciechowska 05",
+      "type": "bus",
+      "lat": 51.2465953,
+      "lon": 22.51471
+    },
+    {
+      "id": 2268191624,
+      "name": "Wola Sławińska 01",
+      "type": "bus",
+      "lat": 51.25479,
+      "lon": 22.4770594
+    },
+    {
+      "id": 2268191625,
+      "name": "Wola Sławińska 02",
+      "type": "bus",
+      "lat": 51.2546912,
+      "lon": 22.478498
+    },
+    {
+      "id": 1088929193,
+      "name": "Wydział Farmaceutyczny 02",
+      "type": "bus",
+      "lat": 51.2627998,
+      "lon": 22.5629565
+    },
+    {
+      "id": 839912728,
+      "name": "Wygodna I NŻ 01",
+      "type": "bus",
+      "lat": 51.1853994,
+      "lon": 22.6071742
+    },
+    {
+      "id": 839912811,
+      "name": "Wygodna I NŻ 02",
+      "type": "bus",
+      "lat": 51.1860491,
+      "lon": 22.6060596
+    },
+    {
+      "id": 1795647246,
+      "name": "Wykietówka NŻ 01",
+      "type": "bus",
+      "lat": 51.1461445,
+      "lon": 22.5084677
+    },
+    {
+      "id": 1795647292,
+      "name": "Wykietówka NŻ 02",
+      "type": "bus",
+      "lat": 51.1463384,
+      "lon": 22.5088628
+    },
+    {
+      "id": 2270791424,
+      "name": "Wytwórnia Szczepionek 02",
+      "type": "bus",
+      "lat": 51.2636907,
+      "lon": 22.4850826
+    },
+    {
+      "id": 6426221860,
+      "name": "Wyścigowa - szkoła 01",
+      "type": "bus",
+      "lat": 51.223426,
+      "lon": 22.5668193
+    },
+    {
+      "id": 6426221861,
+      "name": "Wyścigowa - szkoła 02",
+      "type": "bus",
+      "lat": 51.2231362,
+      "lon": 22.5680181
+    },
+    {
+      "id": 839912284,
+      "name": "Wyścigowa 01",
+      "type": "bus",
+      "lat": 51.2224855,
+      "lon": 22.5758112
+    },
+    {
+      "id": 11901472581,
+      "name": "Wyścigowa 02",
+      "type": "bus",
+      "lat": 51.2239567,
+      "lon": 22.5750964
+    },
+    {
+      "id": 6426224485,
+      "name": "Wyścigowa 03",
+      "type": "bus",
+      "lat": 51.2232076,
+      "lon": 22.5743799
+    },
+    {
+      "id": 1093177262,
+      "name": "Wyścigowa 04",
+      "type": "bus",
+      "lat": 51.223574,
+      "lon": 22.5766267
+    },
+    {
+      "id": 839912780,
+      "name": "Wólczańska 01",
+      "type": "bus",
+      "lat": 51.1834734,
+      "lon": 22.5865869
+    },
+    {
+      "id": 2269841215,
+      "name": "Wólczańska 02",
+      "type": "bus",
+      "lat": 51.1844564,
+      "lon": 22.5865554
+    },
+    {
+      "id": 3579140068,
+      "name": "Wądolna 02",
+      "type": "bus",
+      "lat": 51.2621638,
+      "lon": 22.4834511
+    },
+    {
+      "id": 838773336,
+      "name": "Wąwozowa NŻ 01",
+      "type": "bus",
+      "lat": 51.222064,
+      "lon": 22.5386728
+    },
+    {
+      "id": 838773192,
+      "name": "Wąwozowa NŻ 02",
+      "type": "bus",
+      "lat": 51.2223097,
+      "lon": 22.5386976
+    },
+    {
+      "id": 2278793633,
+      "name": "Węglarza 01",
+      "type": "bus",
+      "lat": 51.2694161,
+      "lon": 22.5831149
+    },
+    {
+      "id": 2278793638,
+      "name": "Węglarza 02",
+      "type": "bus",
+      "lat": 51.2699862,
+      "lon": 22.5816903
+    },
+    {
+      "id": 4347879163,
+      "name": "Węglarza 03",
+      "type": "bus",
+      "lat": 51.2702594,
+      "lon": 22.5826651
+    },
+    {
+      "id": 3851717607,
+      "name": "Węglarza 04",
+      "type": "bus",
+      "lat": 51.2692139,
+      "lon": 22.5821007
+    },
+    {
+      "id": 6334092831,
+      "name": "Węglin - centrum handlowe 02",
+      "type": "bus",
+      "lat": 51.2290152,
+      "lon": 22.4793121
+    },
+    {
+      "id": 2262830021,
+      "name": "Węglin 01",
+      "type": "bus",
+      "lat": 51.2307381,
+      "lon": 22.4808028
+    },
+    {
+      "id": 836158721,
+      "name": "Węglin 02",
+      "type": "bus",
+      "lat": 51.2313964,
+      "lon": 22.4827673
+    },
+    {
+      "id": 3896701176,
+      "name": "Węglin 03",
+      "type": "bus",
+      "lat": 51.2299349,
+      "lon": 22.4803505
+    },
+    {
+      "id": 11933022216,
+      "name": "Węglin Wróbla 01",
+      "type": "bus",
+      "lat": 51.224762,
+      "lon": 22.4689801
+    },
+    {
+      "id": 11933022214,
+      "name": "Węglin Wróbla 02",
+      "type": "bus",
+      "lat": 51.2257164,
+      "lon": 22.4712854
+    },
+    {
+      "id": 11933022215,
+      "name": "Węglin Wróbla 03",
+      "type": "bus",
+      "lat": 51.2249552,
+      "lon": 22.470644
+    },
+    {
+      "id": 1812703083,
+      "name": "Węglinek NŻ 01",
+      "type": "bus",
+      "lat": 51.2273143,
+      "lon": 22.4740283
+    },
+    {
+      "id": 1088701801,
+      "name": "Węglinek NŻ 02",
+      "type": "bus",
+      "lat": 51.2280928,
+      "lon": 22.4762146
+    },
+    {
+      "id": 1812703081,
+      "name": "Węglinek NŻ 04",
+      "type": "bus",
+      "lat": 51.2270427,
+      "lon": 22.476147
+    },
+    {
+      "id": 12964743258,
+      "name": "Włościańska 01",
+      "type": "bus",
+      "lat": 51.2274781,
+      "lon": 22.5486547
+    },
+    {
+      "id": 12954657323,
+      "name": "Włościańska 02",
+      "type": "bus",
+      "lat": 51.2279704,
+      "lon": 22.5510359
+    },
+    {
+      "id": 839912345,
+      "name": "ZSTK 01",
+      "type": "bus",
+      "lat": 51.2080202,
+      "lon": 22.568469
+    },
+    {
+      "id": 839912370,
+      "name": "ZSTK 02",
+      "type": "bus",
+      "lat": 51.207603,
+      "lon": 22.5681732
+    },
+    {
+      "id": 838773379,
+      "name": "ZUS 01",
+      "type": "bus",
+      "lat": 51.2371356,
+      "lon": 22.5290807
+    },
+    {
+      "id": 1087707639,
+      "name": "ZUS 02",
+      "type": "bus",
+      "lat": 51.2387312,
+      "lon": 22.5307045
+    },
+    {
+      "id": 838773225,
+      "name": "ZUS 04",
+      "type": "bus",
+      "lat": 51.2373323,
+      "lon": 22.5309402
+    },
+    {
+      "id": 1087707643,
+      "name": "ZUS 06",
+      "type": "bus",
+      "lat": 51.2383829,
+      "lon": 22.5283692
+    },
+    {
+      "id": 2270864858,
+      "name": "Zabytkowa 01",
+      "type": "bus",
+      "lat": 51.2731979,
+      "lon": 22.6303989
+    },
+    {
+      "id": 2270864859,
+      "name": "Zabytkowa 02",
+      "type": "bus",
+      "lat": 51.2730965,
+      "lon": 22.6301719
+    },
+    {
+      "id": 8116935974,
+      "name": "Zadębie PKP NŻ 01",
+      "type": "bus",
+      "lat": 51.2578657,
+      "lon": 22.6118234
+    },
+    {
+      "id": 2268103929,
+      "name": "Zadębie PKP NŻ 02",
+      "type": "bus",
+      "lat": 51.2587093,
+      "lon": 22.6132191
+    },
+    {
+      "id": 2217116198,
+      "name": "Zagrodna NŻ 01",
+      "type": "bus",
+      "lat": 51.2932378,
+      "lon": 22.6281603
+    },
+    {
+      "id": 2217116228,
+      "name": "Zagrodna NŻ 02",
+      "type": "bus",
+      "lat": 51.2943339,
+      "lon": 22.627716
+    },
+    {
+      "id": 11955994977,
+      "name": "Zajezdnia Grygowej 01",
+      "type": "bus",
+      "lat": 51.2300848,
+      "lon": 22.6254766
+    },
+    {
+      "id": 11861959196,
+      "name": "Zajezdnia Stefczyka",
+      "type": "bus",
+      "lat": 51.2745616,
+      "lon": 22.5636052
+    },
+    {
+      "id": 3725228949,
+      "name": "Zalewskiego 01",
+      "type": "bus",
+      "lat": 51.1960583,
+      "lon": 22.5390694
+    },
+    {
+      "id": 838773195,
+      "name": "Zalewskiego 02",
+      "type": "bus",
+      "lat": 51.1966598,
+      "lon": 22.5397394
+    },
+    {
+      "id": 886005388,
+      "name": "Zamojska 01",
+      "type": "bus",
+      "lat": 51.2421426,
+      "lon": 22.5688353
+    },
+    {
+      "id": 1088871719,
+      "name": "Zamojska 02",
+      "type": "bus",
+      "lat": 51.2416081,
+      "lon": 22.5694101
+    },
+    {
+      "id": 833182748,
+      "name": "Zana Leclerc 01",
+      "type": "bus",
+      "lat": 51.2405934,
+      "lon": 22.5176737
+    },
+    {
+      "id": 807736314,
+      "name": "Zana Leclerc 02",
+      "type": "bus",
+      "lat": 51.241198,
+      "lon": 22.519971
+    },
+    {
+      "id": 807736309,
+      "name": "Zana Leclerc 03",
+      "type": "bus",
+      "lat": 51.2407316,
+      "lon": 22.5206784
+    },
+    {
+      "id": 1087696527,
+      "name": "Zana Leclerc 04",
+      "type": "bus",
+      "lat": 51.2420562,
+      "lon": 22.5174982
+    },
+    {
+      "id": 2265928675,
+      "name": "Zana ZUS 01",
+      "type": "bus",
+      "lat": 51.238667,
+      "lon": 22.5265145
+    },
+    {
+      "id": 1092158509,
+      "name": "Zbożowa 01",
+      "type": "bus",
+      "lat": 51.2757527,
+      "lon": 22.5065558
+    },
+    {
+      "id": 694151039,
+      "name": "Zbożowa 02",
+      "type": "bus",
+      "lat": 51.2751359,
+      "lon": 22.5044833
+    },
+    {
+      "id": 6372470142,
+      "name": "Zbożowa 03",
+      "type": "bus",
+      "lat": 51.27559,
+      "lon": 22.5051597
+    },
+    {
+      "id": 839912261,
+      "name": "Zdrowa NŻ 01",
+      "type": "bus",
+      "lat": 51.1887103,
+      "lon": 22.5998292
+    },
+    {
+      "id": 839912229,
+      "name": "Zdrowa NŻ 02",
+      "type": "bus",
+      "lat": 51.189383,
+      "lon": 22.5985899
+    },
+    {
+      "id": 3851662794,
+      "name": "Zelwerowicza 01",
+      "type": "bus",
+      "lat": 51.2781301,
+      "lon": 22.5442351
+    },
+    {
+      "id": 3851664457,
+      "name": "Zelwerowicza 02",
+      "type": "bus",
+      "lat": 51.276857,
+      "lon": 22.5434387
+    },
+    {
+      "id": 5385648774,
+      "name": "Zelwerowicza 03",
+      "type": "bus",
+      "lat": 51.2775797,
+      "lon": 22.5428472
+    },
+    {
+      "id": 3851663434,
+      "name": "Zelwerowicza 04",
+      "type": "bus",
+      "lat": 51.277253,
+      "lon": 22.544865
+    },
+    {
+      "id": 1840252922,
+      "name": "Zemborzyce - kościół 02",
+      "type": "bus",
+      "lat": 51.1736884,
+      "lon": 22.5083594
+    },
+    {
+      "id": 838772929,
+      "name": "Zemborzyce - kościół 03",
+      "type": "bus",
+      "lat": 51.173846,
+      "lon": 22.5082889
+    },
+    {
+      "id": 2268480293,
+      "name": "Zemborzyce Górne 01",
+      "type": "bus",
+      "lat": 51.1559275,
+      "lon": 22.4817933
+    },
+    {
+      "id": 838772954,
+      "name": "Zemborzyce Górne 04",
+      "type": "bus",
+      "lat": 51.1557891,
+      "lon": 22.4815432
+    },
+    {
+      "id": 838773255,
+      "name": "Zemborzyce Górne I 02",
+      "type": "bus",
+      "lat": 51.1557313,
+      "lon": 22.4817
+    },
+    {
+      "id": 1087597557,
+      "name": "Zesłańców Sybiru 02",
+      "type": "bus",
+      "lat": 51.2455643,
+      "lon": 22.5581812
+    },
+    {
+      "id": 1092198108,
+      "name": "Zielone Wzgórze 01",
+      "type": "bus",
+      "lat": 51.2703035,
+      "lon": 22.5292766
+    },
+    {
+      "id": 2268254742,
+      "name": "Zielone Wzgórze 02",
+      "type": "bus",
+      "lat": 51.269159,
+      "lon": 22.5287456
+    },
+    {
+      "id": 839912458,
+      "name": "Zorza - fabryka NŻ 01",
+      "type": "bus",
+      "lat": 51.20371,
+      "lon": 22.6052847
+    },
+    {
+      "id": 839913039,
+      "name": "Zorza - fabryka NŻ 02",
+      "type": "bus",
+      "lat": 51.2037568,
+      "lon": 22.6046307
+    },
+    {
+      "id": 839912245,
+      "name": "Zorza - sklep NŻ 02",
+      "type": "bus",
+      "lat": 51.2041235,
+      "lon": 22.6095754
+    },
+    {
+      "id": 839912482,
+      "name": "Zorza NŻ 01",
+      "type": "bus",
+      "lat": 51.2021161,
+      "lon": 22.5941734
+    },
+    {
+      "id": 829291473,
+      "name": "Zorza NŻ 02",
+      "type": "bus",
+      "lat": 51.2036103,
+      "lon": 22.5952026
+    },
+    {
+      "id": 829291007,
+      "name": "Zorza NŻ 03",
+      "type": "bus",
+      "lat": 51.2030294,
+      "lon": 22.5955132
+    },
+    {
+      "id": 1090078423,
+      "name": "Związkowa 01",
+      "type": "bus",
+      "lat": 51.2702,
+      "lon": 22.5734511
+    },
+    {
+      "id": 1090075797,
+      "name": "Związkowa 02",
+      "type": "bus",
+      "lat": 51.2693751,
+      "lon": 22.5729408
+    },
+    {
+      "id": 1090075134,
+      "name": "Związkowa 03",
+      "type": "bus",
+      "lat": 51.2698129,
+      "lon": 22.5725055
+    },
+    {
+      "id": 2278793641,
+      "name": "Związkowa 05",
+      "type": "bus",
+      "lat": 51.2696484,
+      "lon": 22.575028
+    },
+    {
+      "id": 1088711242,
+      "name": "Zwycięska 01",
+      "type": "bus",
+      "lat": 51.237498,
+      "lon": 22.4952359
+    },
+    {
+      "id": 1088711228,
+      "name": "Zwycięska 02",
+      "type": "bus",
+      "lat": 51.2380889,
+      "lon": 22.4972254
+    },
+    {
+      "id": 886005382,
+      "name": "Łabędzia 01",
+      "type": "bus",
+      "lat": 51.2319348,
+      "lon": 22.5918173
+    },
+    {
+      "id": 1093173469,
+      "name": "Łabędzia 02",
+      "type": "bus",
+      "lat": 51.2325089,
+      "lon": 22.5917243
+    },
+    {
+      "id": 2268103932,
+      "name": "Łagiewnicka 01",
+      "type": "bus",
+      "lat": 51.2614541,
+      "lon": 22.6254484
+    },
+    {
+      "id": 2270864862,
+      "name": "Łysakowska NŻ 01",
+      "type": "bus",
+      "lat": 51.2846988,
+      "lon": 22.6244125
+    },
+    {
+      "id": 2270864863,
+      "name": "Łysakowska NŻ 02",
+      "type": "bus",
+      "lat": 51.2832944,
+      "lon": 22.6248178
+    },
+    {
+      "id": 1090088676,
+      "name": "Śliwińskiego 01",
+      "type": "bus",
+      "lat": 51.2739929,
+      "lon": 22.5563571
+    },
+    {
+      "id": 1090088657,
+      "name": "Śliwińskiego 02",
+      "type": "bus",
+      "lat": 51.2730381,
+      "lon": 22.5564858
+    },
+    {
+      "id": 3579140066,
+      "name": "Ślężan NŻ 01",
+      "type": "bus",
+      "lat": 51.2576081,
+      "lon": 22.4874558
+    },
+    {
+      "id": 3579140067,
+      "name": "Ślężan NŻ 02",
+      "type": "bus",
+      "lat": 51.2568244,
+      "lon": 22.4878502
+    },
+    {
+      "id": 839913078,
+      "name": "Świętochowskiego 01",
+      "type": "bus",
+      "lat": 51.2117212,
+      "lon": 22.5746177
+    },
+    {
+      "id": 839913088,
+      "name": "Świętochowskiego 02",
+      "type": "bus",
+      "lat": 51.2110392,
+      "lon": 22.5738754
+    },
+    {
+      "id": 8895466276,
+      "name": "Żeglarska 01",
+      "type": "bus",
+      "lat": 51.1949457,
+      "lon": 22.5304122
+    },
+    {
+      "id": 8895487273,
+      "name": "Żeglarska 02",
+      "type": "bus",
+      "lat": 51.1947753,
+      "lon": 22.5316181
+    },
+    {
+      "id": 9352883082,
+      "name": "Żeglarska 04",
+      "type": "bus",
+      "lat": 51.1946381,
+      "lon": 22.5312957
+    },
+    {
+      "id": 838773347,
+      "name": "Żeglarska II NŻ 01",
+      "type": "bus",
+      "lat": 51.195218,
+      "lon": 22.5404317
+    },
+    {
+      "id": 838773000,
+      "name": "Żeglarska II NŻ 02",
+      "type": "bus",
+      "lat": 51.1950622,
+      "lon": 22.541927
+    },
+    {
+      "id": 1093177266,
+      "name": "Żelazna 01",
+      "type": "bus",
+      "lat": 51.2267753,
+      "lon": 22.5820078
+    },
+    {
+      "id": 1093177265,
+      "name": "Żelazna 02",
+      "type": "bus",
+      "lat": 51.2258835,
+      "lon": 22.5810286
+    },
+    {
+      "id": 1090064543,
+      "name": "Żelazowej Woli 01",
+      "type": "bus",
+      "lat": 51.2670635,
+      "lon": 22.5466193
+    },
+    {
+      "id": 2270925959,
+      "name": "Żywnego 01",
+      "type": "bus",
+      "lat": 51.268448,
+      "lon": 22.5536312
+    },
+    {
+      "id": 1090068946,
+      "name": "Żywnego 02",
+      "type": "bus",
+      "lat": 51.2680361,
+      "lon": 22.5514533
+    },
+    {
+      "id": 3457415162,
+      "name": "Lublin Główny",
+      "type": "train",
+      "lat": 51.231292,
+      "lon": 22.5689637
+    },
+    {
+      "id": 2216165703,
+      "name": "Lublin Ponikwoda",
+      "type": "train",
+      "lat": 51.266083,
+      "lon": 22.6059708
+    },
+    {
+      "id": 1090209312,
+      "name": "Lublin Północny",
+      "type": "train",
+      "lat": 51.2422757,
+      "lon": 22.5995426
+    },
+    {
+      "id": 6814014754,
+      "name": "Lublin Zachodni",
+      "type": "train",
+      "lat": 51.2189337,
+      "lon": 22.508927
+    },
+    {
+      "id": 2216165704,
+      "name": "Lublin Zadębie",
+      "type": "train",
+      "lat": 51.2579286,
+      "lon": 22.6100445
+    },
+    {
+      "id": 2970890279,
+      "name": "Lublin Zemborzyce",
+      "type": "train",
+      "lat": 51.1715012,
+      "lon": 22.5028874
+    },
+    {
+      "id": 2216169190,
+      "name": "Rudnik",
+      "type": "train",
+      "lat": 51.2876442,
+      "lon": 22.622535
+    },
+    {
+      "id": 1864421396,
+      "name": "Stasin Polny",
+      "type": "train",
+      "lat": 51.2132592,
+      "lon": 22.4736992
+    }
+  ]
+}

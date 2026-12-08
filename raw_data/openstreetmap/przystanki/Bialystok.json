@@ -1,0 +1,5319 @@
+{
+  "city": "Bialystok",
+  "osm_name": "Białystok",
+  "stops": [
+    {
+      "id": 2951393777,
+      "name": null,
+      "type": "bus",
+      "lat": 53.0904649,
+      "lon": 23.243707
+    },
+    {
+      "id": 2951393788,
+      "name": null,
+      "type": "bus",
+      "lat": 53.0964084,
+      "lon": 23.2334126
+    },
+    {
+      "id": 6760759985,
+      "name": null,
+      "type": "bus",
+      "lat": 53.1138525,
+      "lon": 23.1052914
+    },
+    {
+      "id": 6760759986,
+      "name": null,
+      "type": "bus",
+      "lat": 53.1134717,
+      "lon": 23.1056385
+    },
+    {
+      "id": 8486341644,
+      "name": null,
+      "type": "bus",
+      "lat": 53.0952764,
+      "lon": 23.1339918
+    },
+    {
+      "id": 8486341645,
+      "name": null,
+      "type": "bus",
+      "lat": 53.095451,
+      "lon": 23.1339231
+    },
+    {
+      "id": 11985958966,
+      "name": null,
+      "type": "bus",
+      "lat": 53.12471,
+      "lon": 23.2282124
+    },
+    {
+      "id": 6515322897,
+      "name": "1",
+      "type": "bus",
+      "lat": 53.132659,
+      "lon": 23.1358128
+    },
+    {
+      "id": 6515322905,
+      "name": "10",
+      "type": "bus",
+      "lat": 53.1328516,
+      "lon": 23.1355116
+    },
+    {
+      "id": 9365260500,
+      "name": "1000-lecia PP/Bitwy Białostockiej",
+      "type": "bus",
+      "lat": 53.1460837,
+      "lon": 23.1574332
+    },
+    {
+      "id": 3132202648,
+      "name": "1000-lecia PP/Gen. Maczka NŻ",
+      "type": "bus",
+      "lat": 53.1575744,
+      "lon": 23.1513226
+    },
+    {
+      "id": 9224916302,
+      "name": "1000-lecia PP/Kombatantów",
+      "type": "bus",
+      "lat": 53.1511956,
+      "lon": 23.1547279
+    },
+    {
+      "id": 9224916259,
+      "name": "1000-lecia PP/Sokólska",
+      "type": "bus",
+      "lat": 53.1502954,
+      "lon": 23.1547071
+    },
+    {
+      "id": 2485648140,
+      "name": "1000-lecia PP/Wileńska",
+      "type": "bus",
+      "lat": 53.1554592,
+      "lon": 23.152523
+    },
+    {
+      "id": 7069293112,
+      "name": "1000-lecia PP/Wileńska",
+      "type": "bus",
+      "lat": 53.1542981,
+      "lon": 23.1528303
+    },
+    {
+      "id": 3132202649,
+      "name": "1000-lecia PP/Wodociągi (B) NŻ",
+      "type": "bus",
+      "lat": 53.1664214,
+      "lon": 23.1481678
+    },
+    {
+      "id": 11942903636,
+      "name": "1000-lecia PP/Wodociągi (S) NŻ",
+      "type": "bus",
+      "lat": 53.1673102,
+      "lon": 23.148368
+    },
+    {
+      "id": 1606810034,
+      "name": "1000-lecia PP/Zakłady Graficzne NŻ",
+      "type": "bus",
+      "lat": 53.1437046,
+      "lon": 23.1576735
+    },
+    {
+      "id": 9224916272,
+      "name": "1000-lecia PP/pl. Ks. Sopoćki",
+      "type": "bus",
+      "lat": 53.1452385,
+      "lon": 23.1570446
+    },
+    {
+      "id": 6515322903,
+      "name": "11",
+      "type": "bus",
+      "lat": 53.132793,
+      "lon": 23.1354028
+    },
+    {
+      "id": 14140386597,
+      "name": "11 Listopada/Kampus UwB",
+      "type": "bus",
+      "lat": 53.1106641,
+      "lon": 23.1526996
+    },
+    {
+      "id": 14140386598,
+      "name": "11 Listopada/Kampus UwB",
+      "type": "bus",
+      "lat": 53.110913,
+      "lon": 23.1531065
+    },
+    {
+      "id": 6169273742,
+      "name": "11 Listopada/Park NŻ",
+      "type": "bus",
+      "lat": 53.1214632,
+      "lon": 23.1616464
+    },
+    {
+      "id": 6169273777,
+      "name": "11 Listopada/Stadion NŻ",
+      "type": "bus",
+      "lat": 53.1207968,
+      "lon": 23.1608198
+    },
+    {
+      "id": 6169273778,
+      "name": "11 Listopada/Szpital",
+      "type": "bus",
+      "lat": 53.1233009,
+      "lon": 23.1629468
+    },
+    {
+      "id": 6515322904,
+      "name": "12",
+      "type": "bus",
+      "lat": 53.132703,
+      "lon": 23.135242
+    },
+    {
+      "id": 6515308382,
+      "name": "13",
+      "type": "bus",
+      "lat": 53.1329181,
+      "lon": 23.1354139
+    },
+    {
+      "id": 6515308383,
+      "name": "14",
+      "type": "bus",
+      "lat": 53.1328535,
+      "lon": 23.1352957
+    },
+    {
+      "id": 6515308384,
+      "name": "15",
+      "type": "bus",
+      "lat": 53.1327686,
+      "lon": 23.1351416
+    },
+    {
+      "id": 6515322896,
+      "name": "2",
+      "type": "bus",
+      "lat": 53.1326112,
+      "lon": 23.1357258
+    },
+    {
+      "id": 6515322907,
+      "name": "3",
+      "type": "bus",
+      "lat": 53.1325044,
+      "lon": 23.1355313
+    },
+    {
+      "id": 6515322898,
+      "name": "4",
+      "type": "bus",
+      "lat": 53.1327171,
+      "lon": 23.135718
+    },
+    {
+      "id": 3248012024,
+      "name": "42. Pułku Piechoty/Brzechwy",
+      "type": "bus",
+      "lat": 53.1428899,
+      "lon": 23.2115241
+    },
+    {
+      "id": 6044556324,
+      "name": "42. Pułku Piechoty/Chabrowa NŻ",
+      "type": "bus",
+      "lat": 53.144294,
+      "lon": 23.2006377
+    },
+    {
+      "id": 6174823722,
+      "name": "42. Pułku Piechoty/Dolistowska",
+      "type": "bus",
+      "lat": 53.1424958,
+      "lon": 23.2138304
+    },
+    {
+      "id": 11901892576,
+      "name": "42. Pułku Piechoty/Fredry NŻ",
+      "type": "bus",
+      "lat": 53.1437413,
+      "lon": 23.2028798
+    },
+    {
+      "id": 11075137635,
+      "name": "42. Pułku Piechoty/Giedroycia",
+      "type": "bus",
+      "lat": 53.1414749,
+      "lon": 23.2281073
+    },
+    {
+      "id": 11075137639,
+      "name": "42. Pułku Piechoty/Giedroycia",
+      "type": "bus",
+      "lat": 53.1413058,
+      "lon": 23.2279731
+    },
+    {
+      "id": 6044555583,
+      "name": "42. Pułku Piechoty/Hotel",
+      "type": "bus",
+      "lat": 53.1441744,
+      "lon": 23.1925352
+    },
+    {
+      "id": 6174823694,
+      "name": "42. Pułku Piechoty/Nowa Wygoda",
+      "type": "bus",
+      "lat": 53.1415655,
+      "lon": 23.2250303
+    },
+    {
+      "id": 6044556323,
+      "name": "42. Pułku Piechoty/Robotnicza",
+      "type": "bus",
+      "lat": 53.1443538,
+      "lon": 23.1944679
+    },
+    {
+      "id": 6044555582,
+      "name": "42. Pułku Piechoty/Robotnicza NŻ",
+      "type": "bus",
+      "lat": 53.1442327,
+      "lon": 23.1961519
+    },
+    {
+      "id": 6174823698,
+      "name": "42. Pułku Piechoty/Warzywna Pętla",
+      "type": "bus",
+      "lat": 53.1407197,
+      "lon": 23.2333854
+    },
+    {
+      "id": 5488240567,
+      "name": "42. Pułku Piechoty/Zacisze Dolistówki",
+      "type": "bus",
+      "lat": 53.1419255,
+      "lon": 23.2226542
+    },
+    {
+      "id": 6174823721,
+      "name": "42. Pułku Piechoty/Zacisze Dolistówki",
+      "type": "bus",
+      "lat": 53.1419137,
+      "lon": 23.22098
+    },
+    {
+      "id": 6174823695,
+      "name": "42. Pułku Piechoty/Zakład Poprawczy",
+      "type": "bus",
+      "lat": 53.1427431,
+      "lon": 23.2137681
+    },
+    {
+      "id": 6515322899,
+      "name": "5",
+      "type": "bus",
+      "lat": 53.1326563,
+      "lon": 23.1356057
+    },
+    {
+      "id": 6515322906,
+      "name": "6",
+      "type": "bus",
+      "lat": 53.1325685,
+      "lon": 23.135436
+    },
+    {
+      "id": 6515322902,
+      "name": "7",
+      "type": "bus",
+      "lat": 53.1327887,
+      "lon": 23.135618
+    },
+    {
+      "id": 6515322900,
+      "name": "8",
+      "type": "bus",
+      "lat": 53.1327273,
+      "lon": 23.1355028
+    },
+    {
+      "id": 6515322901,
+      "name": "9",
+      "type": "bus",
+      "lat": 53.1326384,
+      "lon": 23.1353392
+    },
+    {
+      "id": 5948467611,
+      "name": "Antoniuk Fabryczny/Gajowa",
+      "type": "bus",
+      "lat": 53.1464109,
+      "lon": 23.1250993
+    },
+    {
+      "id": 11910711235,
+      "name": "Antoniuk Fabryczny/Jarzębinowa",
+      "type": "bus",
+      "lat": 53.150789,
+      "lon": 23.1120327
+    },
+    {
+      "id": 5708354393,
+      "name": "Antoniuk Fabryczny/Konstytucji 3 Maja",
+      "type": "bus",
+      "lat": 53.1479862,
+      "lon": 23.1182841
+    },
+    {
+      "id": 5948372112,
+      "name": "Antoniuk Fabryczny/Ogrodniczki",
+      "type": "bus",
+      "lat": 53.1454912,
+      "lon": 23.1278684
+    },
+    {
+      "id": 11910577193,
+      "name": "Antoniuk Fabryczny/Swobodna",
+      "type": "bus",
+      "lat": 53.1506237,
+      "lon": 23.1117482
+    },
+    {
+      "id": 12615600633,
+      "name": "Antoniuk Fabryczny/gen. Józefa Hallera",
+      "type": "bus",
+      "lat": 53.148578,
+      "lon": 23.116992
+    },
+    {
+      "id": 5948372110,
+      "name": "Antoniukowska/Knyszyńska",
+      "type": "bus",
+      "lat": 53.1402965,
+      "lon": 23.1380617
+    },
+    {
+      "id": 5948467613,
+      "name": "Antoniukowska/Narewska",
+      "type": "bus",
+      "lat": 53.1427631,
+      "lon": 23.1349222
+    },
+    {
+      "id": 5948467614,
+      "name": "Antoniukowska/Owsiana",
+      "type": "bus",
+      "lat": 53.1410124,
+      "lon": 23.1373982
+    },
+    {
+      "id": 5948372111,
+      "name": "Antoniukowska/Wierzbowa",
+      "type": "bus",
+      "lat": 53.1432408,
+      "lon": 23.1337661
+    },
+    {
+      "id": 5948467612,
+      "name": "Antoniukowska/Świętokrzyska",
+      "type": "bus",
+      "lat": 53.1445768,
+      "lon": 23.1319873
+    },
+    {
+      "id": 6205002930,
+      "name": "Armii Krajowej/Batalionów Chłopskich",
+      "type": "bus",
+      "lat": 53.1286993,
+      "lon": 23.0956901
+    },
+    {
+      "id": 6205002938,
+      "name": "Armii Krajowej/Powstańców",
+      "type": "bus",
+      "lat": 53.1295892,
+      "lon": 23.0947512
+    },
+    {
+      "id": 469057609,
+      "name": "Armii Krajowej/Szkoła",
+      "type": "bus",
+      "lat": 53.1321484,
+      "lon": 23.0895803
+    },
+    {
+      "id": 2217039570,
+      "name": "Baranowicka/Ciołkowskiego",
+      "type": "bus",
+      "lat": 53.1220669,
+      "lon": 23.204431
+    },
+    {
+      "id": 5847049449,
+      "name": "Baranowicka/Gródecka NŻ",
+      "type": "bus",
+      "lat": 53.1227464,
+      "lon": 23.2141958
+    },
+    {
+      "id": 5847049419,
+      "name": "Baranowicka/Leśna",
+      "type": "bus",
+      "lat": 53.1225071,
+      "lon": 23.2083041
+    },
+    {
+      "id": 5223500303,
+      "name": "Baranowicka/Plażowa",
+      "type": "bus",
+      "lat": 53.1231097,
+      "lon": 23.2191421
+    },
+    {
+      "id": 5847049430,
+      "name": "Baranowicka/Plażowa",
+      "type": "bus",
+      "lat": 53.1231384,
+      "lon": 23.2170682
+    },
+    {
+      "id": 2211132283,
+      "name": "Baranowicka/Sowlańska",
+      "type": "bus",
+      "lat": 53.1223554,
+      "lon": 23.208847
+    },
+    {
+      "id": 5847049432,
+      "name": "Baranowicka/Wczasowa NŻ",
+      "type": "bus",
+      "lat": 53.1234127,
+      "lon": 23.2210149
+    },
+    {
+      "id": 5847049444,
+      "name": "Baranowicka/Wczasowa NŻ",
+      "type": "bus",
+      "lat": 53.1233838,
+      "lon": 23.2228352
+    },
+    {
+      "id": 5847049438,
+      "name": "Baranowicka/Zaścianki",
+      "type": "bus",
+      "lat": 53.1242036,
+      "lon": 23.2271776
+    },
+    {
+      "id": 5847049442,
+      "name": "Baranowicka/Zaścianki",
+      "type": "bus",
+      "lat": 53.124461,
+      "lon": 23.2285396
+    },
+    {
+      "id": 7126421979,
+      "name": "Bażantarnia/Pętla",
+      "type": "bus",
+      "lat": 53.116837,
+      "lon": 23.1086396
+    },
+    {
+      "id": 5645815269,
+      "name": "Bitwy Białostockiej/1000-lecia PP NŻ",
+      "type": "bus",
+      "lat": 53.145761,
+      "lon": 23.1587972
+    },
+    {
+      "id": 3248029037,
+      "name": "Bitwy Białostockiej/Kombatantów NŻ",
+      "type": "bus",
+      "lat": 53.1496902,
+      "lon": 23.1654701
+    },
+    {
+      "id": 5645815271,
+      "name": "Bitwy Białostockiej/Kombatantów NŻ",
+      "type": "bus",
+      "lat": 53.1481098,
+      "lon": 23.1635352
+    },
+    {
+      "id": 4789719204,
+      "name": "Boboli/Cmentarz",
+      "type": "bus",
+      "lat": 53.1353623,
+      "lon": 23.0832396
+    },
+    {
+      "id": 1252306363,
+      "name": "Boboli/Cmentarz NŻ",
+      "type": "bus",
+      "lat": 53.1323948,
+      "lon": 23.0839786
+    },
+    {
+      "id": 4789719174,
+      "name": "Boboli/Cmentarz NŻ",
+      "type": "bus",
+      "lat": 53.1317243,
+      "lon": 23.0840517
+    },
+    {
+      "id": 4876632584,
+      "name": "Boboli/Klonowa NŻ",
+      "type": "bus",
+      "lat": 53.124544,
+      "lon": 23.0869971
+    },
+    {
+      "id": 5351137999,
+      "name": "Boboli/Letnia NŻ",
+      "type": "bus",
+      "lat": 53.125382,
+      "lon": 23.0862566
+    },
+    {
+      "id": 9740885471,
+      "name": "Boh. M. Cassino/Ciechanowska",
+      "type": "bus",
+      "lat": 53.1286479,
+      "lon": 23.1361329
+    },
+    {
+      "id": 5145406936,
+      "name": "Boh. M. Cassino/Wyszyńskiego",
+      "type": "bus",
+      "lat": 53.1330963,
+      "lon": 23.1383508
+    },
+    {
+      "id": 11307682518,
+      "name": "Boh. M. Cassino/Łomżyńska",
+      "type": "bus",
+      "lat": 53.1291991,
+      "lon": 23.1362329
+    },
+    {
+      "id": 11940496734,
+      "name": "Boh. Monte Cassino/Dworzec PKS (Komunikacja regionalna)",
+      "type": "bus",
+      "lat": 53.1313903,
+      "lon": 23.135765
+    },
+    {
+      "id": 3273850689,
+      "name": "Bohaterów Getta/Bank",
+      "type": "bus",
+      "lat": 53.1367264,
+      "lon": 23.1522269
+    },
+    {
+      "id": 3273850690,
+      "name": "Bohaterów Getta/Poleska",
+      "type": "bus",
+      "lat": 53.1393532,
+      "lon": 23.1506416
+    },
+    {
+      "id": 5145406934,
+      "name": "Botaniczna/Artyleryjska",
+      "type": "bus",
+      "lat": 53.1365669,
+      "lon": 23.1449287
+    },
+    {
+      "id": 6065984085,
+      "name": "Branickiego/Automobilklub",
+      "type": "bus",
+      "lat": 53.1280267,
+      "lon": 23.1751623
+    },
+    {
+      "id": 5870718417,
+      "name": "Branickiego/Baranowicka NŻ",
+      "type": "bus",
+      "lat": 53.1218505,
+      "lon": 23.1920642
+    },
+    {
+      "id": 3277682965,
+      "name": "Branickiego/Geodetów",
+      "type": "bus",
+      "lat": 53.1229115,
+      "lon": 23.1877058
+    },
+    {
+      "id": 4318455119,
+      "name": "Branickiego/Geodetów",
+      "type": "bus",
+      "lat": 53.1237916,
+      "lon": 23.1865644
+    },
+    {
+      "id": 5870718452,
+      "name": "Branickiego/Miłosza",
+      "type": "bus",
+      "lat": 53.1244755,
+      "lon": 23.1834613
+    },
+    {
+      "id": 5870718450,
+      "name": "Branickiego/Nowowarszawska NŻ",
+      "type": "bus",
+      "lat": 53.1212748,
+      "lon": 23.1928014
+    },
+    {
+      "id": 6065984086,
+      "name": "Branickiego/Piastowska",
+      "type": "bus",
+      "lat": 53.1259381,
+      "lon": 23.1814151
+    },
+    {
+      "id": 1875970192,
+      "name": "Branickiego/Teatr",
+      "type": "bus",
+      "lat": 53.1315336,
+      "lon": 23.1692892
+    },
+    {
+      "id": 6065981384,
+      "name": "Branickiego/Urząd Miejski",
+      "type": "bus",
+      "lat": 53.1311968,
+      "lon": 23.1702072
+    },
+    {
+      "id": 6065984147,
+      "name": "Branickiego/Świętojańska",
+      "type": "bus",
+      "lat": 53.1277386,
+      "lon": 23.1750496
+    },
+    {
+      "id": 3025386349,
+      "name": "Brzechwy/42. Pułku Piechoty",
+      "type": "bus",
+      "lat": 53.1432624,
+      "lon": 23.2128566
+    },
+    {
+      "id": 2450423761,
+      "name": "Brzoskwiniowa/Daliowa",
+      "type": "bus",
+      "lat": 53.0867236,
+      "lon": 23.2075893
+    },
+    {
+      "id": 2450424066,
+      "name": "Brzoskwiniowa/Daliowa (D)",
+      "type": "bus",
+      "lat": 53.0866356,
+      "lon": 23.2078955
+    },
+    {
+      "id": 13510591074,
+      "name": "Brzoskwiniowa/Dzwonkowa NŻ",
+      "type": "bus",
+      "lat": 53.0865035,
+      "lon": 23.221379
+    },
+    {
+      "id": 2450381160,
+      "name": "Brzoskwiniowa/Mickiewicza NŻ",
+      "type": "bus",
+      "lat": 53.0859096,
+      "lon": 23.2008409
+    },
+    {
+      "id": 2450381209,
+      "name": "Brzoskwiniowa/Mickiewicza NŻ",
+      "type": "bus",
+      "lat": 53.0861441,
+      "lon": 23.2014003
+    },
+    {
+      "id": 13510591076,
+      "name": "Brzoskwiniowa/Nektarynkowa",
+      "type": "bus",
+      "lat": 53.0866896,
+      "lon": 23.2126035
+    },
+    {
+      "id": 13510591078,
+      "name": "Brzoskwiniowa/Nektarynkowa",
+      "type": "bus",
+      "lat": 53.0865674,
+      "lon": 23.215461
+    },
+    {
+      "id": 13510591072,
+      "name": "Brzoskwiniowa/Skowronkowa NŻ",
+      "type": "bus",
+      "lat": 53.0866018,
+      "lon": 23.2209233
+    },
+    {
+      "id": 11156487221,
+      "name": "Centrum Przydworcowe st. 1",
+      "type": "bus",
+      "lat": 53.133264,
+      "lon": 23.135999
+    },
+    {
+      "id": 11156487222,
+      "name": "Centrum Przydworcowe st. 2",
+      "type": "bus",
+      "lat": 53.1331884,
+      "lon": 23.1361159
+    },
+    {
+      "id": 11156487223,
+      "name": "Centrum Przydworcowe st. 3",
+      "type": "bus",
+      "lat": 53.1331178,
+      "lon": 23.1362426
+    },
+    {
+      "id": 11156487220,
+      "name": "Centrum Przydworcowe st. 4",
+      "type": "bus",
+      "lat": 53.1330403,
+      "lon": 23.1367931
+    },
+    {
+      "id": 3025153713,
+      "name": "Chełmońskiego/Janickiego",
+      "type": "bus",
+      "lat": 53.1483022,
+      "lon": 23.205716
+    },
+    {
+      "id": 5320136305,
+      "name": "Chełmońskiego/Kazimierza Wielkiego",
+      "type": "bus",
+      "lat": 53.1484704,
+      "lon": 23.2025282
+    },
+    {
+      "id": 3024617733,
+      "name": "Chełmońskiego/Matejki",
+      "type": "bus",
+      "lat": 53.1478355,
+      "lon": 23.2107747
+    },
+    {
+      "id": 3024617734,
+      "name": "Chełmońskiego/Rubinowicza",
+      "type": "bus",
+      "lat": 53.1480003,
+      "lon": 23.2101899
+    },
+    {
+      "id": 5320136310,
+      "name": "Chełmońskiego/Szymanowskiego",
+      "type": "bus",
+      "lat": 53.1481261,
+      "lon": 23.2065585
+    },
+    {
+      "id": 5873123785,
+      "name": "Chorten Arena Stadion Miejski",
+      "type": "bus",
+      "lat": 53.1048138,
+      "lon": 23.1526841
+    },
+    {
+      "id": 3180570092,
+      "name": "Ciołkowskiego/Chorten Arena Stadion Miejski",
+      "type": "bus",
+      "lat": 53.1055176,
+      "lon": 23.1529654
+    },
+    {
+      "id": 5948178044,
+      "name": "Ciołkowskiego/Chorten Arena Stadion Miejski",
+      "type": "bus",
+      "lat": 53.1050341,
+      "lon": 23.1506731
+    },
+    {
+      "id": 7669448598,
+      "name": "Ciołkowskiego/Filipowicza",
+      "type": "bus",
+      "lat": 53.0998716,
+      "lon": 23.1356516
+    },
+    {
+      "id": 5994077094,
+      "name": "Ciołkowskiego/Gen. Sulika NŻ",
+      "type": "bus",
+      "lat": 53.1289269,
+      "lon": 23.2221335
+    },
+    {
+      "id": 6065984146,
+      "name": "Ciołkowskiego/Gen. Sulika NŻ",
+      "type": "bus",
+      "lat": 53.1293655,
+      "lon": 23.2245883
+    },
+    {
+      "id": 5270832079,
+      "name": "Ciołkowskiego/Instytut Meteorologii NŻ",
+      "type": "bus",
+      "lat": 53.1094911,
+      "lon": 23.1648222
+    },
+    {
+      "id": 5270832110,
+      "name": "Ciołkowskiego/Instytut Meteorologii NŻ",
+      "type": "bus",
+      "lat": 53.1091954,
+      "lon": 23.1630267
+    },
+    {
+      "id": 5870718418,
+      "name": "Ciołkowskiego/Kościół NŻ",
+      "type": "bus",
+      "lat": 53.1177928,
+      "lon": 23.1896585
+    },
+    {
+      "id": 3867825084,
+      "name": "Ciołkowskiego/Mickiewicza NŻ",
+      "type": "bus",
+      "lat": 53.1140248,
+      "lon": 23.1773525
+    },
+    {
+      "id": 5270839024,
+      "name": "Ciołkowskiego/Mickiewicza NŻ",
+      "type": "bus",
+      "lat": 53.113642,
+      "lon": 23.1769239
+    },
+    {
+      "id": 5870718440,
+      "name": "Ciołkowskiego/Nowowarszawska NŻ",
+      "type": "bus",
+      "lat": 53.1198534,
+      "lon": 23.1948884
+    },
+    {
+      "id": 6009992174,
+      "name": "Ciołkowskiego/Obrębowa NŻ",
+      "type": "bus",
+      "lat": 53.1247057,
+      "lon": 23.2106094
+    },
+    {
+      "id": 6009992160,
+      "name": "Ciołkowskiego/Plażowa NŻ",
+      "type": "bus",
+      "lat": 53.1266069,
+      "lon": 23.21668
+    },
+    {
+      "id": 6009992898,
+      "name": "Ciołkowskiego/Plażowa NŻ",
+      "type": "bus",
+      "lat": 53.1271908,
+      "lon": 23.2168753
+    },
+    {
+      "id": 6065984138,
+      "name": "Ciołkowskiego/Polna",
+      "type": "bus",
+      "lat": 53.1312152,
+      "lon": 23.2296104
+    },
+    {
+      "id": 6065984140,
+      "name": "Ciołkowskiego/Polna",
+      "type": "bus",
+      "lat": 53.1310493,
+      "lon": 23.2288209
+    },
+    {
+      "id": 5876201842,
+      "name": "Ciołkowskiego/Stacja Paliw NŻ",
+      "type": "bus",
+      "lat": 53.120809,
+      "lon": 23.1986331
+    },
+    {
+      "id": 1986209795,
+      "name": "Ciołkowskiego/Wielkopolska",
+      "type": "bus",
+      "lat": 53.1220642,
+      "lon": 23.2017127
+    },
+    {
+      "id": 6009992113,
+      "name": "Ciołkowskiego/Zaściańska NŻ",
+      "type": "bus",
+      "lat": 53.1238726,
+      "lon": 23.2072114
+    },
+    {
+      "id": 2228876032,
+      "name": "Ciołkowskiego/Śląska NŻ",
+      "type": "bus",
+      "lat": 53.1144187,
+      "lon": 23.1794057
+    },
+    {
+      "id": 5870718385,
+      "name": "Ciołkowskiego/Żwirki i Wigury NŻ",
+      "type": "bus",
+      "lat": 53.1113329,
+      "lon": 23.1702341
+    },
+    {
+      "id": 1717090481,
+      "name": "Częstochowska/Piłsudskiego",
+      "type": "bus",
+      "lat": 53.135457,
+      "lon": 23.151799
+    },
+    {
+      "id": 4742865369,
+      "name": "Dojlidy Fabryczne/Dojnowska",
+      "type": "bus",
+      "lat": 53.1179575,
+      "lon": 23.2004764
+    },
+    {
+      "id": 4750754053,
+      "name": "Dojlidy Fabryczne/Dojnowska",
+      "type": "bus",
+      "lat": 53.1182719,
+      "lon": 23.2002284
+    },
+    {
+      "id": 3002699627,
+      "name": "Dojlidy Fabryczne/Suchowolca",
+      "type": "bus",
+      "lat": 53.1139942,
+      "lon": 23.2018695
+    },
+    {
+      "id": 11942903664,
+      "name": "Dojlidy Górne/Ananasowa NŻ",
+      "type": "bus",
+      "lat": 53.0817381,
+      "lon": 23.2091434
+    },
+    {
+      "id": 2450433135,
+      "name": "Dojlidy Górne/Brzoskwiniowa",
+      "type": "bus",
+      "lat": 53.0880406,
+      "lon": 23.2105423
+    },
+    {
+      "id": 2450432777,
+      "name": "Dojlidy Górne/Brzoskwiniowa (C)",
+      "type": "bus",
+      "lat": 53.087773,
+      "lon": 23.210355
+    },
+    {
+      "id": 11942903665,
+      "name": "Dojlidy Górne/Cytrynowa NŻ",
+      "type": "bus",
+      "lat": 53.0828526,
+      "lon": 23.2094314
+    },
+    {
+      "id": 2450472706,
+      "name": "Dojlidy Górne/Grabowa (C)",
+      "type": "bus",
+      "lat": 53.0919529,
+      "lon": 23.2110679
+    },
+    {
+      "id": 2450471919,
+      "name": "Dojlidy Górne/Grabowa (D)",
+      "type": "bus",
+      "lat": 53.0925664,
+      "lon": 23.2112459
+    },
+    {
+      "id": 11946112480,
+      "name": "Dojlidy Górne/Kameliowa NŻ",
+      "type": "bus",
+      "lat": 53.079122,
+      "lon": 23.2113423
+    },
+    {
+      "id": 11946112482,
+      "name": "Dojlidy Górne/Kameliowa NŻ",
+      "type": "bus",
+      "lat": 53.0786649,
+      "lon": 23.2115387
+    },
+    {
+      "id": 6834170367,
+      "name": "Dojlidy Górne/Pętla",
+      "type": "bus",
+      "lat": 53.0959545,
+      "lon": 23.2101019
+    },
+    {
+      "id": 9103111705,
+      "name": "Dojlidy Górne/Zalesie NŻ",
+      "type": "bus",
+      "lat": 53.1020713,
+      "lon": 23.210738
+    },
+    {
+      "id": 9103111708,
+      "name": "Dojlidy Górne/Zalesie NŻ",
+      "type": "bus",
+      "lat": 53.1013266,
+      "lon": 23.2106503
+    },
+    {
+      "id": 4745098250,
+      "name": "Dojnowska/Plażowa",
+      "type": "bus",
+      "lat": 53.114885,
+      "lon": 23.2155813
+    },
+    {
+      "id": 4745098251,
+      "name": "Dojnowska/Sowlańska NŻ",
+      "type": "bus",
+      "lat": 53.1154576,
+      "lon": 23.2125789
+    },
+    {
+      "id": 4745098252,
+      "name": "Dojnowska/Społem",
+      "type": "bus",
+      "lat": 53.1151591,
+      "lon": 23.2135335
+    },
+    {
+      "id": 10268389836,
+      "name": "Dolistowska/42. Pułku Piechoty",
+      "type": "bus",
+      "lat": 53.1420866,
+      "lon": 23.2125923
+    },
+    {
+      "id": 3132199817,
+      "name": "Dolistowska/Dolistówka NŻ",
+      "type": "bus",
+      "lat": 53.1376744,
+      "lon": 23.211828
+    },
+    {
+      "id": 1880710628,
+      "name": "Dolistowska/Ogródki Działkowe Pieczurki NŻ",
+      "type": "bus",
+      "lat": 53.1383386,
+      "lon": 23.2117819
+    },
+    {
+      "id": 9095231414,
+      "name": "Dolistowska/Osiedle Pieczurki",
+      "type": "bus",
+      "lat": 53.1347261,
+      "lon": 23.2113801
+    },
+    {
+      "id": 701832622,
+      "name": "Dubois/Pawilon",
+      "type": "bus",
+      "lat": 53.1074723,
+      "lon": 23.1248154
+    },
+    {
+      "id": 5708354379,
+      "name": "Dziesięciny/Pętla",
+      "type": "bus",
+      "lat": 53.1536941,
+      "lon": 23.1337715
+    },
+    {
+      "id": 11940496731,
+      "name": "Dziesięciny/Pętla",
+      "type": "bus",
+      "lat": 53.1539256,
+      "lon": 23.1333042
+    },
+    {
+      "id": 5802408813,
+      "name": "Elektociepłownia/Pętla",
+      "type": "bus",
+      "lat": 53.1525821,
+      "lon": 23.1664033
+    },
+    {
+      "id": 11942903626,
+      "name": "Elektociepłownia/Pętla",
+      "type": "bus",
+      "lat": 53.1527293,
+      "lon": 23.1660209
+    },
+    {
+      "id": 8257510924,
+      "name": "Elewatorska NŻ",
+      "type": "bus",
+      "lat": 53.145354,
+      "lon": 23.072536
+    },
+    {
+      "id": 11881204023,
+      "name": "Elewatorska/FADOM NŻ",
+      "type": "bus",
+      "lat": 53.144481,
+      "lon": 23.0737561
+    },
+    {
+      "id": 11881204024,
+      "name": "Elewatorska/FADOM NŻ",
+      "type": "bus",
+      "lat": 53.143892,
+      "lon": 23.0740263
+    },
+    {
+      "id": 11881204019,
+      "name": "Elewatorska/PZZ NŻ",
+      "type": "bus",
+      "lat": 53.1347754,
+      "lon": 23.0751817
+    },
+    {
+      "id": 11881204020,
+      "name": "Elewatorska/PZZ NŻ",
+      "type": "bus",
+      "lat": 53.1356999,
+      "lon": 23.0745572
+    },
+    {
+      "id": 11881204021,
+      "name": "Elewatorska/Polmos",
+      "type": "bus",
+      "lat": 53.1392648,
+      "lon": 23.0746503
+    },
+    {
+      "id": 11881204022,
+      "name": "Elewatorska/Polmos",
+      "type": "bus",
+      "lat": 53.1398701,
+      "lon": 23.0749268
+    },
+    {
+      "id": 11881204017,
+      "name": "Elewatorska/Stadion NŻ",
+      "type": "bus",
+      "lat": 53.1307488,
+      "lon": 23.0767996
+    },
+    {
+      "id": 11881204018,
+      "name": "Elewatorska/Stadion NŻ",
+      "type": "bus",
+      "lat": 53.1322999,
+      "lon": 23.0759797
+    },
+    {
+      "id": 7856808616,
+      "name": "Filipowicza/Pętla",
+      "type": "bus",
+      "lat": 53.0951025,
+      "lon": 23.134054
+    },
+    {
+      "id": 7669448599,
+      "name": "Filipowicza/Wiadukt",
+      "type": "bus",
+      "lat": 53.0993142,
+      "lon": 23.1343536
+    },
+    {
+      "id": 282520206,
+      "name": "Gajowa/Jarzębinowa",
+      "type": "bus",
+      "lat": 53.1550691,
+      "lon": 23.1160894
+    },
+    {
+      "id": 282021085,
+      "name": "Gajowa/Zagórna",
+      "type": "bus",
+      "lat": 53.1530615,
+      "lon": 23.1220228
+    },
+    {
+      "id": 1717107160,
+      "name": "Gajowa/Zagórna",
+      "type": "bus",
+      "lat": 53.15405,
+      "lon": 23.1206943
+    },
+    {
+      "id": 5802408811,
+      "name": "Gen. Andersa/1000-lecia PP NŻ",
+      "type": "bus",
+      "lat": 53.158164,
+      "lon": 23.1524349
+    },
+    {
+      "id": 5802408812,
+      "name": "Gen. Andersa/1000-lecia PP NŻ",
+      "type": "bus",
+      "lat": 53.1584581,
+      "lon": 23.153305
+    },
+    {
+      "id": 5802408799,
+      "name": "Gen. Andersa/Bitwy Białostockiej",
+      "type": "bus",
+      "lat": 53.1522591,
+      "lon": 23.1656948
+    },
+    {
+      "id": 11942903627,
+      "name": "Gen. Andersa/Bitwy Białostockiej NŻ",
+      "type": "bus",
+      "lat": 53.1514475,
+      "lon": 23.1692642
+    },
+    {
+      "id": 11942903628,
+      "name": "Gen. Andersa/Elektrociepłownia NŻ",
+      "type": "bus",
+      "lat": 53.1511765,
+      "lon": 23.1685392
+    },
+    {
+      "id": 5802408800,
+      "name": "Gen. Andersa/Fabryka Dywanów",
+      "type": "bus",
+      "lat": 53.1543613,
+      "lon": 23.159685
+    },
+    {
+      "id": 5802408814,
+      "name": "Gen. Andersa/Fabryka Dywanów",
+      "type": "bus",
+      "lat": 53.1542579,
+      "lon": 23.1615139
+    },
+    {
+      "id": 11942903629,
+      "name": "Gen. Andersa/Fabryka Mebli NŻ",
+      "type": "bus",
+      "lat": 53.148166,
+      "lon": 23.1777656
+    },
+    {
+      "id": 11942903630,
+      "name": "Gen. Andersa/Fabryka Mebli NŻ",
+      "type": "bus",
+      "lat": 53.1478701,
+      "lon": 23.17766
+    },
+    {
+      "id": 11942903633,
+      "name": "Gen. Andersa/Wasilkowska",
+      "type": "bus",
+      "lat": 53.1466018,
+      "lon": 23.1817405
+    },
+    {
+      "id": 5948372100,
+      "name": "Gen. Fieldorfa \"Nila\"",
+      "type": "bus",
+      "lat": 53.1240559,
+      "lon": 23.1162823
+    },
+    {
+      "id": 5708354387,
+      "name": "Gen. Hallera/Brzozowa",
+      "type": "bus",
+      "lat": 53.1519834,
+      "lon": 23.1249263
+    },
+    {
+      "id": 5145406926,
+      "name": "Gen. Hallera/Dziesięciny",
+      "type": "bus",
+      "lat": 53.1542112,
+      "lon": 23.1339929
+    },
+    {
+      "id": 5708354394,
+      "name": "Gen. Hallera/Gajowa",
+      "type": "bus",
+      "lat": 53.1509212,
+      "lon": 23.1228803
+    },
+    {
+      "id": 5802408817,
+      "name": "Gen. Hallera/Kościół",
+      "type": "bus",
+      "lat": 53.1485793,
+      "lon": 23.1189796
+    },
+    {
+      "id": 5145406925,
+      "name": "Gen. Hallera/Palmowa",
+      "type": "bus",
+      "lat": 53.1544865,
+      "lon": 23.1270956
+    },
+    {
+      "id": 5708354386,
+      "name": "Gen. Hallera/Parking",
+      "type": "bus",
+      "lat": 53.1552059,
+      "lon": 23.128509
+    },
+    {
+      "id": 3139676337,
+      "name": "Gen. Kleeberga NŻ",
+      "type": "bus",
+      "lat": 53.1571046,
+      "lon": 23.0899227
+    },
+    {
+      "id": 3139676312,
+      "name": "Gen. Kleeberga/Wróblewskiego NŻ",
+      "type": "bus",
+      "lat": 53.1560266,
+      "lon": 23.0881944
+    },
+    {
+      "id": 5870523872,
+      "name": "Gen. Maczka/Świętokrzyska NŻ",
+      "type": "bus",
+      "lat": 53.1592901,
+      "lon": 23.1423854
+    },
+    {
+      "id": 6044555584,
+      "name": "Gen. Sosabowskiego/Kapralska NŻ",
+      "type": "bus",
+      "lat": 53.1442027,
+      "lon": 23.187609
+    },
+    {
+      "id": 6044556322,
+      "name": "Gen. Sosabowskiego/Krańcowa NŻ",
+      "type": "bus",
+      "lat": 53.144077,
+      "lon": 23.1892564
+    },
+    {
+      "id": 6044556285,
+      "name": "Gen. Sosabowskiego/Wasilkowska",
+      "type": "bus",
+      "lat": 53.1453804,
+      "lon": 23.183626
+    },
+    {
+      "id": 2697753986,
+      "name": "Generała Nikodema Sulika",
+      "type": "bus",
+      "lat": 53.1284588,
+      "lon": 23.2232611
+    },
+    {
+      "id": 13070526027,
+      "name": "Giedroycia/42. Pułku Piechoty NŻ",
+      "type": "bus",
+      "lat": 53.1419726,
+      "lon": 23.2307109
+    },
+    {
+      "id": 12990598031,
+      "name": "Giedroycia/Pendereckiego NŻ",
+      "type": "bus",
+      "lat": 53.1443931,
+      "lon": 23.2310078
+    },
+    {
+      "id": 13071369930,
+      "name": "Giedroycia/Pendereckiego NŻ",
+      "type": "bus",
+      "lat": 53.1454008,
+      "lon": 23.2315033
+    },
+    {
+      "id": 12990598132,
+      "name": "Giedroycia/Wołkowa",
+      "type": "bus",
+      "lat": 53.1485022,
+      "lon": 23.23214
+    },
+    {
+      "id": 13075771229,
+      "name": "Giedroycia/Wołkowa",
+      "type": "bus",
+      "lat": 53.1487308,
+      "lon": 23.2324494
+    },
+    {
+      "id": 9099035454,
+      "name": "Gminna/Zabłudowska",
+      "type": "bus",
+      "lat": 53.0927616,
+      "lon": 23.2408934
+    },
+    {
+      "id": 11946112478,
+      "name": "Halicka/Leśnej Jagody NŻ",
+      "type": "bus",
+      "lat": 53.0764622,
+      "lon": 23.2192356
+    },
+    {
+      "id": 11946112476,
+      "name": "Halicka/Lubczykowa NŻ",
+      "type": "bus",
+      "lat": 53.076765,
+      "lon": 23.2176126
+    },
+    {
+      "id": 6328586398,
+      "name": "Halicka/Margerytki",
+      "type": "bus",
+      "lat": 53.0755999,
+      "lon": 23.2248876
+    },
+    {
+      "id": 8824709575,
+      "name": "Halicka/Pętla",
+      "type": "bus",
+      "lat": 53.0754808,
+      "lon": 23.2254256
+    },
+    {
+      "id": 2656491457,
+      "name": "Herberta/Pętla",
+      "type": "bus",
+      "lat": 53.1482965,
+      "lon": 23.088685
+    },
+    {
+      "id": 6760759966,
+      "name": "Hetmańska/Garaże NŻ",
+      "type": "bus",
+      "lat": 53.1176667,
+      "lon": 23.0992158
+    },
+    {
+      "id": 5948467618,
+      "name": "Hetmańska/Gen. Fieldorfa \"Nila\"",
+      "type": "bus",
+      "lat": 53.1249504,
+      "lon": 23.1162552
+    },
+    {
+      "id": 5948372109,
+      "name": "Hetmańska/Gruntowa",
+      "type": "bus",
+      "lat": 53.1363297,
+      "lon": 23.120756
+    },
+    {
+      "id": 5948372107,
+      "name": "Hetmańska/Marczukowska NŻ",
+      "type": "bus",
+      "lat": 53.1286448,
+      "lon": 23.1176918
+    },
+    {
+      "id": 5948467617,
+      "name": "Hetmańska/Marczukowska NŻ",
+      "type": "bus",
+      "lat": 53.1297247,
+      "lon": 23.1185568
+    },
+    {
+      "id": 6041535271,
+      "name": "Hetmańska/Os. Zielone Wzgórza NŻ",
+      "type": "bus",
+      "lat": 53.120316,
+      "lon": 23.1087138
+    },
+    {
+      "id": 6041535185,
+      "name": "Hetmańska/PKP Energetyka NŻ",
+      "type": "bus",
+      "lat": 53.1207518,
+      "lon": 23.1101887
+    },
+    {
+      "id": 6760759967,
+      "name": "Hetmańska/Parking NŻ",
+      "type": "bus",
+      "lat": 53.117597,
+      "lon": 23.1002193
+    },
+    {
+      "id": 6041535186,
+      "name": "Hetmańska/Piekarnia",
+      "type": "bus",
+      "lat": 53.1186772,
+      "lon": 23.105438
+    },
+    {
+      "id": 6041535272,
+      "name": "Hetmańska/Popiełuszki",
+      "type": "bus",
+      "lat": 53.1234478,
+      "lon": 23.1142791
+    },
+    {
+      "id": 5948372108,
+      "name": "Hetmańska/Promienna",
+      "type": "bus",
+      "lat": 53.1320226,
+      "lon": 23.1190467
+    },
+    {
+      "id": 5948467616,
+      "name": "Hetmańska/Promienna",
+      "type": "bus",
+      "lat": 53.134172,
+      "lon": 23.1202822
+    },
+    {
+      "id": 11881040302,
+      "name": "Hurtowa NŻ",
+      "type": "bus",
+      "lat": 53.1153252,
+      "lon": 23.1202581
+    },
+    {
+      "id": 11881040304,
+      "name": "Hurtowa NŻ",
+      "type": "bus",
+      "lat": 53.11527,
+      "lon": 23.1205761
+    },
+    {
+      "id": 1590691826,
+      "name": "Jagienki/Ciepła",
+      "type": "bus",
+      "lat": 53.1412765,
+      "lon": 23.1686903
+    },
+    {
+      "id": 1590691833,
+      "name": "Jagienki/Wąska",
+      "type": "bus",
+      "lat": 53.141622,
+      "lon": 23.1684521
+    },
+    {
+      "id": 3682310648,
+      "name": "Jana Klemensa Branickiego/Elektryczna (Komunikacja regionalna)",
+      "type": "bus",
+      "lat": 53.1298279,
+      "lon": 23.1715484
+    },
+    {
+      "id": 1590691844,
+      "name": "Jurowiecka/Ciepła",
+      "type": "bus",
+      "lat": 53.1383127,
+      "lon": 23.1614044
+    },
+    {
+      "id": 11921635707,
+      "name": "Jurowiecka/Poleska",
+      "type": "bus",
+      "lat": 53.1409516,
+      "lon": 23.1589661
+    },
+    {
+      "id": 11942117113,
+      "name": "Jurowiecka/Sienkiewicza",
+      "type": "bus",
+      "lat": 53.1364365,
+      "lon": 23.1636498
+    },
+    {
+      "id": 11942117114,
+      "name": "Jurowiecka/Sienkiewicza",
+      "type": "bus",
+      "lat": 53.1363955,
+      "lon": 23.1642478
+    },
+    {
+      "id": 1590691796,
+      "name": "Jurowiecka/Sklep Łowiecki",
+      "type": "bus",
+      "lat": 53.1405155,
+      "lon": 23.1588989
+    },
+    {
+      "id": 6412437690,
+      "name": "KEN/Kołłątaja",
+      "type": "bus",
+      "lat": 53.151202,
+      "lon": 23.0885439
+    },
+    {
+      "id": 11881333430,
+      "name": "KEN/N. Sił Zbrojnych",
+      "type": "bus",
+      "lat": 53.1495273,
+      "lon": 23.0818345
+    },
+    {
+      "id": 3140046443,
+      "name": "KEN/Pietkiewicza",
+      "type": "bus",
+      "lat": 53.1500177,
+      "lon": 23.0837062
+    },
+    {
+      "id": 3140046504,
+      "name": "KEN/Pietkuna",
+      "type": "bus",
+      "lat": 53.1504979,
+      "lon": 23.0851552
+    },
+    {
+      "id": 6412437689,
+      "name": "KEN/Pietkuna",
+      "type": "bus",
+      "lat": 53.150637,
+      "lon": 23.0867802
+    },
+    {
+      "id": 5250492077,
+      "name": "Kaczorowskiego/Cieszyńska",
+      "type": "bus",
+      "lat": 53.126624,
+      "lon": 23.1504245
+    },
+    {
+      "id": 2328776368,
+      "name": "Kaczorowskiego/Opera Podlaska",
+      "type": "bus",
+      "lat": 53.1273812,
+      "lon": 23.1516846
+    },
+    {
+      "id": 11880821769,
+      "name": "Kaczorowskiego/Waszyngtona",
+      "type": "bus",
+      "lat": 53.1245372,
+      "lon": 23.149299
+    },
+    {
+      "id": 5708354358,
+      "name": "Kaczorowskiego/Wyszyńskiego",
+      "type": "bus",
+      "lat": 53.1235227,
+      "lon": 23.1481301
+    },
+    {
+      "id": 5145406942,
+      "name": "Kaczorowskiego/Zwierzyniecka",
+      "type": "bus",
+      "lat": 53.1214008,
+      "lon": 23.1471778
+    },
+    {
+      "id": 6103124929,
+      "name": "Kalinowskiego/Opera Podlaska",
+      "type": "bus",
+      "lat": 53.131445,
+      "lon": 23.1497615
+    },
+    {
+      "id": 1717090475,
+      "name": "Kalinowskiego/Teatr Lalek",
+      "type": "bus",
+      "lat": 53.1312647,
+      "lon": 23.152331
+    },
+    {
+      "id": 1717107157,
+      "name": "Kapralska/Pionierska NŻ",
+      "type": "bus",
+      "lat": 53.1425639,
+      "lon": 23.1858859
+    },
+    {
+      "id": 3248012025,
+      "name": "Kapralska/Pusta NŻ",
+      "type": "bus",
+      "lat": 53.1432941,
+      "lon": 23.1862698
+    },
+    {
+      "id": 3243288462,
+      "name": "Karskiego/Oliwkowa (Z) NŻ",
+      "type": "bus",
+      "lat": 53.1581989,
+      "lon": 23.125571
+    },
+    {
+      "id": 3243288428,
+      "name": "Karskiego/Oliwkowa NŻ",
+      "type": "bus",
+      "lat": 53.1579614,
+      "lon": 23.1267342
+    },
+    {
+      "id": 5873123857,
+      "name": "Kawaleryjska/Bazar NŻ",
+      "type": "bus",
+      "lat": 53.1060575,
+      "lon": 23.1428095
+    },
+    {
+      "id": 4709200749,
+      "name": "Kawaleryjska/Bazar(C) NŻ",
+      "type": "bus",
+      "lat": 53.106021,
+      "lon": 23.1431861
+    },
+    {
+      "id": 2267526532,
+      "name": "Kawaleryjska/Pułaskiego",
+      "type": "bus",
+      "lat": 53.1093146,
+      "lon": 23.1461302
+    },
+    {
+      "id": 701832631,
+      "name": "Kawaleryjska/Uniwersytet Muzyczny",
+      "type": "bus",
+      "lat": 53.1102717,
+      "lon": 23.1470278
+    },
+    {
+      "id": 3076973804,
+      "name": "Kawaleryjska/Zapiecek",
+      "type": "bus",
+      "lat": 53.1031779,
+      "lon": 23.1385087
+    },
+    {
+      "id": 3076982803,
+      "name": "Kawaleryjska/Zapiecek",
+      "type": "bus",
+      "lat": 53.1035606,
+      "lon": 23.1392255
+    },
+    {
+      "id": 5145030159,
+      "name": "Kazimierza Wielkiego/42. Pułku Piechoty NŻ",
+      "type": "bus",
+      "lat": 53.1433281,
+      "lon": 23.2015773
+    },
+    {
+      "id": 5708354337,
+      "name": "Kazimierza Wielkiego/42. Pułku Piechoty NŻ",
+      "type": "bus",
+      "lat": 53.14463,
+      "lon": 23.2020066
+    },
+    {
+      "id": 5145030156,
+      "name": "Kazimierza Wielkiego/Antoniewicza",
+      "type": "bus",
+      "lat": 53.1527227,
+      "lon": 23.2024508
+    },
+    {
+      "id": 5145030166,
+      "name": "Kazimierza Wielkiego/Antoniewicza",
+      "type": "bus",
+      "lat": 53.151746,
+      "lon": 23.2018669
+    },
+    {
+      "id": 5145030165,
+      "name": "Kazimierza Wielkiego/Chełmońskiego",
+      "type": "bus",
+      "lat": 53.1480045,
+      "lon": 23.2014665
+    },
+    {
+      "id": 5708354334,
+      "name": "Kazimierza Wielkiego/Chełmońskiego",
+      "type": "bus",
+      "lat": 53.1492066,
+      "lon": 23.2020368
+    },
+    {
+      "id": 1857023394,
+      "name": "Kazimierza Wielkiego/Gen. Sulika NŻ",
+      "type": "bus",
+      "lat": 53.1412634,
+      "lon": 23.201916
+    },
+    {
+      "id": 5025743420,
+      "name": "Kazimierza Wielkiego/Raginisa",
+      "type": "bus",
+      "lat": 53.1598976,
+      "lon": 23.1996764
+    },
+    {
+      "id": 1869219988,
+      "name": "Kazimierza Wielkiego/Trawiasta",
+      "type": "bus",
+      "lat": 53.1546833,
+      "lon": 23.2022133
+    },
+    {
+      "id": 6044555580,
+      "name": "Kazimierza Wielkiego/Trawiasta",
+      "type": "bus",
+      "lat": 53.1558807,
+      "lon": 23.20275
+    },
+    {
+      "id": 5948178060,
+      "name": "Kleosin/Pętla",
+      "type": "bus",
+      "lat": 53.0919757,
+      "lon": 23.1174402
+    },
+    {
+      "id": 5948178808,
+      "name": "Kleosin/Pętla",
+      "type": "bus",
+      "lat": 53.0923979,
+      "lon": 23.1178743
+    },
+    {
+      "id": 11775250538,
+      "name": "Klepacka",
+      "type": "bus",
+      "lat": 53.112799,
+      "lon": 23.0857404
+    },
+    {
+      "id": 9098857729,
+      "name": "Klepacka/Barszczańska",
+      "type": "bus",
+      "lat": 53.1136317,
+      "lon": 23.0890513
+    },
+    {
+      "id": 11006047032,
+      "name": "Klepacka/Graniczna",
+      "type": "bus",
+      "lat": 53.1116936,
+      "lon": 23.0812453
+    },
+    {
+      "id": 11775250537,
+      "name": "Klepacka/Kościół",
+      "type": "bus",
+      "lat": 53.1129324,
+      "lon": 23.086911
+    },
+    {
+      "id": 6578268003,
+      "name": "Klepacka/Lawendowa",
+      "type": "bus",
+      "lat": 53.1168815,
+      "lon": 23.0970845
+    },
+    {
+      "id": 6772383839,
+      "name": "Klepacka/Lawendowa NŻ",
+      "type": "bus",
+      "lat": 53.1164058,
+      "lon": 23.0962229
+    },
+    {
+      "id": 11929240004,
+      "name": "Klepacka/Pętla",
+      "type": "bus",
+      "lat": 53.1125663,
+      "lon": 23.0857129
+    },
+    {
+      "id": 9098857728,
+      "name": "Klepacka/Wenecka",
+      "type": "bus",
+      "lat": 53.1141834,
+      "lon": 23.09044
+    },
+    {
+      "id": 2606099553,
+      "name": "Kolbego/Gen. Grota-Roweckiego",
+      "type": "bus",
+      "lat": 53.1605283,
+      "lon": 23.193782
+    },
+    {
+      "id": 2606100592,
+      "name": "Kolbego/Kościół",
+      "type": "bus",
+      "lat": 53.1605703,
+      "lon": 23.1905114
+    },
+    {
+      "id": 11898557235,
+      "name": "Kolbego/Raginisa",
+      "type": "bus",
+      "lat": 53.1598779,
+      "lon": 23.1965538
+    },
+    {
+      "id": 3037226698,
+      "name": "Kolbego/Staffa",
+      "type": "bus",
+      "lat": 53.1607144,
+      "lon": 23.1896493
+    },
+    {
+      "id": 5145406933,
+      "name": "Kolejowa/Dworzec PKP",
+      "type": "bus",
+      "lat": 53.1357886,
+      "lon": 23.1367429
+    },
+    {
+      "id": 5708354362,
+      "name": "Kolejowa/Dworzec PKP",
+      "type": "bus",
+      "lat": 53.1349558,
+      "lon": 23.1358596
+    },
+    {
+      "id": 3248029038,
+      "name": "Kombatantów NŻ",
+      "type": "bus",
+      "lat": 53.1507165,
+      "lon": 23.158301
+    },
+    {
+      "id": 9224916286,
+      "name": "Kombatantów/1000-lecia PP",
+      "type": "bus",
+      "lat": 53.1507503,
+      "lon": 23.1552543
+    },
+    {
+      "id": 5802408780,
+      "name": "Konstytucji 3 Maja/Cmentarz Św. Rocha",
+      "type": "bus",
+      "lat": 53.1476235,
+      "lon": 23.1162394
+    },
+    {
+      "id": 5802408819,
+      "name": "Konstytucji 3 Maja/Rzemieślnicza",
+      "type": "bus",
+      "lat": 53.1431977,
+      "lon": 23.1106729
+    },
+    {
+      "id": 5185946974,
+      "name": "Konstytucji 3 Maja/Studzienna",
+      "type": "bus",
+      "lat": 53.145423,
+      "lon": 23.1134801
+    },
+    {
+      "id": 5802408776,
+      "name": "Konstytucji 3 Maja/Swobodna",
+      "type": "bus",
+      "lat": 53.142293,
+      "lon": 23.1091945
+    },
+    {
+      "id": 5802408777,
+      "name": "Konstytucji 3 Maja/Wysoki Stoczek",
+      "type": "bus",
+      "lat": 53.1446318,
+      "lon": 23.1117672
+    },
+    {
+      "id": 5802408830,
+      "name": "Konstytucji 3 Maja/al. Jana Pawła II",
+      "type": "bus",
+      "lat": 53.1402529,
+      "lon": 23.10848
+    },
+    {
+      "id": 11881091889,
+      "name": "Kopernika/Bema",
+      "type": "bus",
+      "lat": 53.1233995,
+      "lon": 23.1417855
+    },
+    {
+      "id": 554703155,
+      "name": "Kopernika/Depowa NŻ",
+      "type": "bus",
+      "lat": 53.1247508,
+      "lon": 23.1385286
+    },
+    {
+      "id": 11881091891,
+      "name": "Kopernika/Kaczorowskiego",
+      "type": "bus",
+      "lat": 53.1217342,
+      "lon": 23.1453079
+    },
+    {
+      "id": 11881039052,
+      "name": "Kopernika/Kanonierska NŻ",
+      "type": "bus",
+      "lat": 53.1249211,
+      "lon": 23.1281559
+    },
+    {
+      "id": 2374276465,
+      "name": "Kopernika/Lokomotywownia NŻ",
+      "type": "bus",
+      "lat": 53.1254357,
+      "lon": 23.1290579
+    },
+    {
+      "id": 538489973,
+      "name": "Kopernika/Osiedle Bema",
+      "type": "bus",
+      "lat": 53.1224053,
+      "lon": 23.143059
+    },
+    {
+      "id": 3458961857,
+      "name": "Kopernika/Składowa",
+      "type": "bus",
+      "lat": 53.1232932,
+      "lon": 23.1226291
+    },
+    {
+      "id": 2592747148,
+      "name": "Kopernika/Stacja Paliw NŻ",
+      "type": "bus",
+      "lat": 53.1257004,
+      "lon": 23.1347013
+    },
+    {
+      "id": 9200410723,
+      "name": "Kopernika/Tunel",
+      "type": "bus",
+      "lat": 53.124237,
+      "lon": 23.124884
+    },
+    {
+      "id": 3140045892,
+      "name": "Kołłątaja/Bacieczki NŻ",
+      "type": "bus",
+      "lat": 53.1481432,
+      "lon": 23.0915611
+    },
+    {
+      "id": 6412440181,
+      "name": "Kołłątaja/Bacieczki NŻ",
+      "type": "bus",
+      "lat": 53.1472152,
+      "lon": 23.0923697
+    },
+    {
+      "id": 3098455346,
+      "name": "Kołłątaja/Dworska (C) NŻ",
+      "type": "bus",
+      "lat": 53.144612,
+      "lon": 23.1023199
+    },
+    {
+      "id": 3098455347,
+      "name": "Kołłątaja/Dworska NŻ",
+      "type": "bus",
+      "lat": 53.1449649,
+      "lon": 23.1006294
+    },
+    {
+      "id": 3140046676,
+      "name": "Kołłątaja/KEN",
+      "type": "bus",
+      "lat": 53.1518065,
+      "lon": 23.0895171
+    },
+    {
+      "id": 3139689432,
+      "name": "Kołłątaja/Mackiewicza",
+      "type": "bus",
+      "lat": 53.1506882,
+      "lon": 23.0895342
+    },
+    {
+      "id": 3140047077,
+      "name": "Kołłątaja/Pietkiewicza",
+      "type": "bus",
+      "lat": 53.1538019,
+      "lon": 23.0883062
+    },
+    {
+      "id": 3140047105,
+      "name": "Kołłątaja/Pileckiego",
+      "type": "bus",
+      "lat": 53.1537873,
+      "lon": 23.0878961
+    },
+    {
+      "id": 11053069226,
+      "name": "Krzywoustego/Raginisa",
+      "type": "bus",
+      "lat": 53.1611733,
+      "lon": 23.198267
+    },
+    {
+      "id": 6480661804,
+      "name": "Krzywoustego/Wysockiego NŻ",
+      "type": "bus",
+      "lat": 53.1673177,
+      "lon": 23.1881663
+    },
+    {
+      "id": 3252215211,
+      "name": "Kuronia/Browar NŻ",
+      "type": "bus",
+      "lat": 53.1043017,
+      "lon": 23.203691
+    },
+    {
+      "id": 3252215210,
+      "name": "Kuronia/Kalicińskiego NŻ",
+      "type": "bus",
+      "lat": 53.1039662,
+      "lon": 23.2055598
+    },
+    {
+      "id": 2226186709,
+      "name": "Kuronia/Mickiewicza",
+      "type": "bus",
+      "lat": 53.1055498,
+      "lon": 23.1860062
+    },
+    {
+      "id": 3248052262,
+      "name": "Kuronia/Myśliwska",
+      "type": "bus",
+      "lat": 53.1056485,
+      "lon": 23.1963423
+    },
+    {
+      "id": 3252215212,
+      "name": "Kuronia/Myśliwska",
+      "type": "bus",
+      "lat": 53.1049161,
+      "lon": 23.1977852
+    },
+    {
+      "id": 3104649630,
+      "name": "Kuronia/Proroka Eliasza NŻ",
+      "type": "bus",
+      "lat": 53.1072802,
+      "lon": 23.2092554
+    },
+    {
+      "id": 3104649888,
+      "name": "Kuronia/Suchowolca NŻ",
+      "type": "bus",
+      "lat": 53.1083318,
+      "lon": 23.2100151
+    },
+    {
+      "id": 3248052263,
+      "name": "Kuronia/Żurawia NŻ",
+      "type": "bus",
+      "lat": 53.1064172,
+      "lon": 23.1916381
+    },
+    {
+      "id": 11880661567,
+      "name": "Legionowa/Piękna",
+      "type": "bus",
+      "lat": 53.1291163,
+      "lon": 23.1551584
+    },
+    {
+      "id": 11880661568,
+      "name": "Legionowa/Szkoła",
+      "type": "bus",
+      "lat": 53.1288504,
+      "lon": 23.1552309
+    },
+    {
+      "id": 6205003037,
+      "name": "Leśna Dolina/Pętla",
+      "type": "bus",
+      "lat": 53.1322706,
+      "lon": 23.0873012
+    },
+    {
+      "id": 11940496729,
+      "name": "Leśna Dolina/Pętla",
+      "type": "bus",
+      "lat": 53.1324275,
+      "lon": 23.0871964
+    },
+    {
+      "id": 11998761348,
+      "name": "Leśna Dolina/Pętla",
+      "type": "bus",
+      "lat": 53.1325213,
+      "lon": 23.0876276
+    },
+    {
+      "id": 11942903624,
+      "name": "Liniarskiego/Plac NZS",
+      "type": "bus",
+      "lat": 53.1312674,
+      "lon": 23.1556069
+    },
+    {
+      "id": 11873934876,
+      "name": "Lipowa/Nowy Świat",
+      "type": "bus",
+      "lat": 53.1333782,
+      "lon": 23.1529006
+    },
+    {
+      "id": 11873934875,
+      "name": "Lipowa/Św. Rocha",
+      "type": "bus",
+      "lat": 53.1339063,
+      "lon": 23.1489342
+    },
+    {
+      "id": 3244120952,
+      "name": "Lodowa/Chłodna",
+      "type": "bus",
+      "lat": 53.1655008,
+      "lon": 23.1183217
+    },
+    {
+      "id": 3244120953,
+      "name": "Lodowa/Skrzetuskiego",
+      "type": "bus",
+      "lat": 53.1665749,
+      "lon": 23.1177109
+    },
+    {
+      "id": 3244120954,
+      "name": "Lodowa/Zamoyskiego",
+      "type": "bus",
+      "lat": 53.1626932,
+      "lon": 23.1208763
+    },
+    {
+      "id": 3244120955,
+      "name": "Lodowa/Zamoyskiego",
+      "type": "bus",
+      "lat": 53.1632491,
+      "lon": 23.1206008
+    },
+    {
+      "id": 5948467607,
+      "name": "Lodowa/Św. Krzysztofa NŻ",
+      "type": "bus",
+      "lat": 53.1691441,
+      "lon": 23.1155721
+    },
+    {
+      "id": 7360145265,
+      "name": "Lodowa/Św. Krzysztofa NŻ",
+      "type": "bus",
+      "lat": 53.1685319,
+      "lon": 23.1158655
+    },
+    {
+      "id": 8756196474,
+      "name": "Magnoliowa/Szkoła",
+      "type": "bus",
+      "lat": 53.1197259,
+      "lon": 23.0953575
+    },
+    {
+      "id": 8756196476,
+      "name": "Magnoliowa/al. Niepodległości",
+      "type": "bus",
+      "lat": 53.11921,
+      "lon": 23.094768
+    },
+    {
+      "id": 6169273783,
+      "name": "Malmeda/Lipowa",
+      "type": "bus",
+      "lat": 53.1332295,
+      "lon": 23.1559132
+    },
+    {
+      "id": 6834170382,
+      "name": "Malmeda/Zamenhofa",
+      "type": "bus",
+      "lat": 53.1336463,
+      "lon": 23.1568255
+    },
+    {
+      "id": 6412426328,
+      "name": "Marczukowska/Piekarnia NŻ",
+      "type": "bus",
+      "lat": 53.1315343,
+      "lon": 23.1114795
+    },
+    {
+      "id": 6412426373,
+      "name": "Marczukowska/Stroma NŻ",
+      "type": "bus",
+      "lat": 53.130587,
+      "lon": 23.112873
+    },
+    {
+      "id": 9083912664,
+      "name": "Meksykańska/IPN",
+      "type": "bus",
+      "lat": 53.1208066,
+      "lon": 23.0841389
+    },
+    {
+      "id": 6041535250,
+      "name": "Meksykańska/IPN (C)",
+      "type": "bus",
+      "lat": 53.1201486,
+      "lon": 23.0840554
+    },
+    {
+      "id": 6041535249,
+      "name": "Meksykańska/Rumuńska",
+      "type": "bus",
+      "lat": 53.1149112,
+      "lon": 23.0825226
+    },
+    {
+      "id": 6041535230,
+      "name": "Meksykańska/Watykańska",
+      "type": "bus",
+      "lat": 53.1154286,
+      "lon": 23.0831694
+    },
+    {
+      "id": 9098055471,
+      "name": "Mickiewicza/Ciołkowskiego NŻ",
+      "type": "bus",
+      "lat": 53.1137093,
+      "lon": 23.1786169
+    },
+    {
+      "id": 9045003411,
+      "name": "Mickiewicza/Grabowa NŻ",
+      "type": "bus",
+      "lat": 53.0941719,
+      "lon": 23.1931393
+    },
+    {
+      "id": 9045029619,
+      "name": "Mickiewicza/Grabowa NŻ",
+      "type": "bus",
+      "lat": 53.0930879,
+      "lon": 23.1936484
+    },
+    {
+      "id": 1237857064,
+      "name": "Mickiewicza/Grottgera",
+      "type": "bus",
+      "lat": 53.1237953,
+      "lon": 23.172178
+    },
+    {
+      "id": 5801276758,
+      "name": "Mickiewicza/Jagiellońska",
+      "type": "bus",
+      "lat": 53.1161428,
+      "lon": 23.1772307
+    },
+    {
+      "id": 3619624332,
+      "name": "Mickiewicza/Kościół Św. Ojca Pio",
+      "type": "bus",
+      "lat": 53.1197118,
+      "lon": 23.1745111
+    },
+    {
+      "id": 3248052264,
+      "name": "Mickiewicza/Liceum",
+      "type": "bus",
+      "lat": 53.1090584,
+      "lon": 23.1826322
+    },
+    {
+      "id": 9098055463,
+      "name": "Mickiewicza/Liceum",
+      "type": "bus",
+      "lat": 53.1082008,
+      "lon": 23.1827735
+    },
+    {
+      "id": 9098055426,
+      "name": "Mickiewicza/Miłosza",
+      "type": "bus",
+      "lat": 53.1209111,
+      "lon": 23.1741928
+    },
+    {
+      "id": 2450334146,
+      "name": "Mickiewicza/Ogródki Działkowe (C) NŻ",
+      "type": "bus",
+      "lat": 53.101433,
+      "lon": 23.1878288
+    },
+    {
+      "id": 2450334420,
+      "name": "Mickiewicza/Ogródki Działkowe NŻ",
+      "type": "bus",
+      "lat": 53.1001031,
+      "lon": 23.1885635
+    },
+    {
+      "id": 9098055425,
+      "name": "Mickiewicza/Orzeszkowej",
+      "type": "bus",
+      "lat": 53.1252034,
+      "lon": 23.1717896
+    },
+    {
+      "id": 2895075574,
+      "name": "Mickiewicza/Sąd Rejonowy",
+      "type": "bus",
+      "lat": 53.1060489,
+      "lon": 23.1848286
+    },
+    {
+      "id": 3248052261,
+      "name": "Mickiewicza/Sąd Rejonowy",
+      "type": "bus",
+      "lat": 53.1048151,
+      "lon": 23.1852216
+    },
+    {
+      "id": 1237866895,
+      "name": "Mickiewicza/Uniwersytet Medyczny",
+      "type": "bus",
+      "lat": 53.1297873,
+      "lon": 23.1676021
+    },
+    {
+      "id": 9098055424,
+      "name": "Mickiewicza/Urząd Wojewódzki",
+      "type": "bus",
+      "lat": 53.1283515,
+      "lon": 23.1692755
+    },
+    {
+      "id": 3248052267,
+      "name": "Mickiewicza/Wiewiórcza NŻ",
+      "type": "bus",
+      "lat": 53.1105395,
+      "lon": 23.1810736
+    },
+    {
+      "id": 9098055433,
+      "name": "Mickiewicza/Wiewiórcza NŻ",
+      "type": "bus",
+      "lat": 53.1115374,
+      "lon": 23.1806885
+    },
+    {
+      "id": 5801171012,
+      "name": "Mickiewicza/Zwierzyniecka",
+      "type": "bus",
+      "lat": 53.1166717,
+      "lon": 23.1765466
+    },
+    {
+      "id": 9997753323,
+      "name": "Mieszka I/Apteka",
+      "type": "bus",
+      "lat": 53.1336253,
+      "lon": 23.1911072
+    },
+    {
+      "id": 10268419734,
+      "name": "Mieszka I/Piastowska",
+      "type": "bus",
+      "lat": 53.1330966,
+      "lon": 23.1924463
+    },
+    {
+      "id": 10268419733,
+      "name": "Mieszka I/Szkoła",
+      "type": "bus",
+      "lat": 53.1349386,
+      "lon": 23.1875235
+    },
+    {
+      "id": 13510580076,
+      "name": "Milowa/Drzewna",
+      "type": "bus",
+      "lat": 53.0890169,
+      "lon": 23.2252472
+    },
+    {
+      "id": 13510580070,
+      "name": "Milowa/Falowa",
+      "type": "bus",
+      "lat": 53.0931385,
+      "lon": 23.2252948
+    },
+    {
+      "id": 13510580078,
+      "name": "Milowa/Wigierska",
+      "type": "bus",
+      "lat": 53.087982,
+      "lon": 23.225043
+    },
+    {
+      "id": 5145406948,
+      "name": "Miłosza/Atrium Biała",
+      "type": "bus",
+      "lat": 53.1217209,
+      "lon": 23.1786394
+    },
+    {
+      "id": 5145406949,
+      "name": "Miłosza/Branickiego",
+      "type": "bus",
+      "lat": 53.1245147,
+      "lon": 23.1812577
+    },
+    {
+      "id": 5708354347,
+      "name": "Miłosza/Drewniana",
+      "type": "bus",
+      "lat": 53.1202632,
+      "lon": 23.175581
+    },
+    {
+      "id": 5708354346,
+      "name": "Miłosza/Kołodziejska",
+      "type": "bus",
+      "lat": 53.1225526,
+      "lon": 23.1803828
+    },
+    {
+      "id": 9103149155,
+      "name": "Myśliwska/Niedźwiedzia NŻ",
+      "type": "bus",
+      "lat": 53.1117166,
+      "lon": 23.2010034
+    },
+    {
+      "id": 11896581812,
+      "name": "Myśliwska/Pętla",
+      "type": "bus",
+      "lat": 53.1092407,
+      "lon": 23.1998318
+    },
+    {
+      "id": 9103149157,
+      "name": "Myśliwska/Sępia",
+      "type": "bus",
+      "lat": 53.1085263,
+      "lon": 23.1996811
+    },
+    {
+      "id": 3139676030,
+      "name": "N. Sił Zbrojnych/KEN",
+      "type": "bus",
+      "lat": 53.1499423,
+      "lon": 23.0804481
+    },
+    {
+      "id": 8486349648,
+      "name": "N. Sił Zbrojnych/KEN",
+      "type": "bus",
+      "lat": 53.1488825,
+      "lon": 23.0807083
+    },
+    {
+      "id": 11809990740,
+      "name": "N. Sił Zbrojnych/Ogródki Działkowe",
+      "type": "bus",
+      "lat": 53.1521617,
+      "lon": 23.0781802
+    },
+    {
+      "id": 8473899669,
+      "name": "N. Sił Zbrojnych/al. Jana Pawła II NŻ",
+      "type": "bus",
+      "lat": 53.1449952,
+      "lon": 23.0846783
+    },
+    {
+      "id": 3248052270,
+      "name": "Niedźwiedzia/Osiedle Dojlidy",
+      "type": "bus",
+      "lat": 53.1145842,
+      "lon": 23.1903249
+    },
+    {
+      "id": 11901892574,
+      "name": "Niedźwiedzia/Osiedle Dojlidy (D)",
+      "type": "bus",
+      "lat": 53.1147093,
+      "lon": 23.1901728
+    },
+    {
+      "id": 5870718433,
+      "name": "Niedźwiedzia/Wilcza NŻ",
+      "type": "bus",
+      "lat": 53.1164319,
+      "lon": 23.1889546
+    },
+    {
+      "id": 6174583947,
+      "name": "Niemeńska I (C)",
+      "type": "bus",
+      "lat": 53.1674904,
+      "lon": 23.2212522
+    },
+    {
+      "id": 6289773111,
+      "name": "Niemeńska/Berezyńska",
+      "type": "bus",
+      "lat": 53.168338,
+      "lon": 23.2183305
+    },
+    {
+      "id": 6289773107,
+      "name": "Niemeńska/Czarnej Hańczy NŻ",
+      "type": "bus",
+      "lat": 53.1660521,
+      "lon": 23.2221325
+    },
+    {
+      "id": 11930242824,
+      "name": "Niemeńska/Pętla",
+      "type": "bus",
+      "lat": 53.1686801,
+      "lon": 23.2125659
+    },
+    {
+      "id": 5343647181,
+      "name": "Niemeńska/Wiślana",
+      "type": "bus",
+      "lat": 53.1640692,
+      "lon": 23.2229538
+    },
+    {
+      "id": 9517175572,
+      "name": "Niewodnicka/Pętla",
+      "type": "bus",
+      "lat": 53.1117577,
+      "lon": 23.0806013
+    },
+    {
+      "id": 6041535248,
+      "name": "Niewodnicka/Spokojna NŻ",
+      "type": "bus",
+      "lat": 53.1127513,
+      "lon": 23.0805205
+    },
+    {
+      "id": 6041535188,
+      "name": "Nowosielska/Osiedle KZKS",
+      "type": "bus",
+      "lat": 53.127374,
+      "lon": 23.0772677
+    },
+    {
+      "id": 6041535252,
+      "name": "Nowosielska/Osiedle KZKS",
+      "type": "bus",
+      "lat": 53.1281972,
+      "lon": 23.076774
+    },
+    {
+      "id": 6041535190,
+      "name": "Nowosielska/Węgierska NŻ",
+      "type": "bus",
+      "lat": 53.1234582,
+      "lon": 23.0817734
+    },
+    {
+      "id": 6041535251,
+      "name": "Nowosielska/Węgierska NŻ",
+      "type": "bus",
+      "lat": 53.1239633,
+      "lon": 23.0808233
+    },
+    {
+      "id": 5870718416,
+      "name": "Nowowarszawska/Ciołkowskiego NŻ",
+      "type": "bus",
+      "lat": 53.1206945,
+      "lon": 23.1954043
+    },
+    {
+      "id": 6760760002,
+      "name": "Paderewskiego",
+      "type": "bus",
+      "lat": 53.1078005,
+      "lon": 23.1160929
+    },
+    {
+      "id": 6803641898,
+      "name": "Paderewskiego/Pułaskiego",
+      "type": "bus",
+      "lat": 53.1068447,
+      "lon": 23.1174437
+    },
+    {
+      "id": 6760760008,
+      "name": "Paderewskiego/Św. Jerzego",
+      "type": "bus",
+      "lat": 53.1064195,
+      "lon": 23.1195511
+    },
+    {
+      "id": 6033783254,
+      "name": "Pałacowa/Hotel",
+      "type": "bus",
+      "lat": 53.1327004,
+      "lon": 23.1694373
+    },
+    {
+      "id": 6033783256,
+      "name": "Pałacowa/Hotel",
+      "type": "bus",
+      "lat": 53.1326516,
+      "lon": 23.1698347
+    },
+    {
+      "id": 3563827994,
+      "name": "Piasta",
+      "type": "bus",
+      "lat": 53.1346751,
+      "lon": 23.183131
+    },
+    {
+      "id": 1859466905,
+      "name": "Piasta/Andrukiewicza",
+      "type": "bus",
+      "lat": 53.1346537,
+      "lon": 23.198909
+    },
+    {
+      "id": 2482976241,
+      "name": "Piasta/Andrukiewicza",
+      "type": "bus",
+      "lat": 53.1348133,
+      "lon": 23.1983649
+    },
+    {
+      "id": 8001455933,
+      "name": "Piasta/Piastowska",
+      "type": "bus",
+      "lat": 53.1349267,
+      "lon": 23.1969795
+    },
+    {
+      "id": 1606917495,
+      "name": "Piasta/Przejazd NŻ",
+      "type": "bus",
+      "lat": 53.1332387,
+      "lon": 23.2045711
+    },
+    {
+      "id": 3563639331,
+      "name": "Piasta/Skorupska",
+      "type": "bus",
+      "lat": 53.1347827,
+      "lon": 23.1811469
+    },
+    {
+      "id": 2733605973,
+      "name": "Piasta/Włościańska NŻ",
+      "type": "bus",
+      "lat": 53.1329548,
+      "lon": 23.2049507
+    },
+    {
+      "id": 5145406950,
+      "name": "Piastowska/Chrobrego",
+      "type": "bus",
+      "lat": 53.1289109,
+      "lon": 23.1880057
+    },
+    {
+      "id": 5708354340,
+      "name": "Piastowska/Chrobrego",
+      "type": "bus",
+      "lat": 53.1294977,
+      "lon": 23.1902391
+    },
+    {
+      "id": 5145406953,
+      "name": "Piastowska/Gen. Sulika NŻ",
+      "type": "bus",
+      "lat": 53.1396074,
+      "lon": 23.1995874
+    },
+    {
+      "id": 5708354339,
+      "name": "Piastowska/Kościół",
+      "type": "bus",
+      "lat": 53.1331705,
+      "lon": 23.1942802
+    },
+    {
+      "id": 5145406951,
+      "name": "Piastowska/Mieszka I",
+      "type": "bus",
+      "lat": 53.131998,
+      "lon": 23.1925321
+    },
+    {
+      "id": 5708354345,
+      "name": "Piastowska/Nowowarszawska",
+      "type": "bus",
+      "lat": 53.1260334,
+      "lon": 23.1835984
+    },
+    {
+      "id": 5145406952,
+      "name": "Piastowska/Os. Piasta",
+      "type": "bus",
+      "lat": 53.134811,
+      "lon": 23.1952376
+    },
+    {
+      "id": 5708354338,
+      "name": "Piastowska/Piasta",
+      "type": "bus",
+      "lat": 53.1358639,
+      "lon": 23.1968459
+    },
+    {
+      "id": 7638632949,
+      "name": "Piastowska/Pętla (W)",
+      "type": "bus",
+      "lat": 53.1260991,
+      "lon": 23.1819681
+    },
+    {
+      "id": 7857240563,
+      "name": "Piastowska/Pętla (Z)",
+      "type": "bus",
+      "lat": 53.1262088,
+      "lon": 23.1817236
+    },
+    {
+      "id": 3132199819,
+      "name": "Pieczurki/Ściegiennego",
+      "type": "bus",
+      "lat": 53.1356187,
+      "lon": 23.2189487
+    },
+    {
+      "id": 11881333428,
+      "name": "Pileckiego/Pietkiewicza",
+      "type": "bus",
+      "lat": 53.1513779,
+      "lon": 23.082534
+    },
+    {
+      "id": 11881333426,
+      "name": "Pileckiego/Pietkuna",
+      "type": "bus",
+      "lat": 53.1523262,
+      "lon": 23.0864616
+    },
+    {
+      "id": 6169273780,
+      "name": "Plac NZS",
+      "type": "bus",
+      "lat": 53.1308382,
+      "lon": 23.1547759
+    },
+    {
+      "id": 9103141019,
+      "name": "Plażowa/Cerkiew Proroka Eliasza",
+      "type": "bus",
+      "lat": 53.1099713,
+      "lon": 23.2131214
+    },
+    {
+      "id": 11942475720,
+      "name": "Plażowa/Dojnowska NŻ",
+      "type": "bus",
+      "lat": 53.1153124,
+      "lon": 23.2170981
+    },
+    {
+      "id": 11942475721,
+      "name": "Plażowa/Dojnowska NŻ",
+      "type": "bus",
+      "lat": 53.114186,
+      "lon": 23.216618
+    },
+    {
+      "id": 11942475718,
+      "name": "Plażowa/Pozioma",
+      "type": "bus",
+      "lat": 53.1191816,
+      "lon": 23.2175546
+    },
+    {
+      "id": 11942475719,
+      "name": "Plażowa/Pozioma",
+      "type": "bus",
+      "lat": 53.1183338,
+      "lon": 23.2176803
+    },
+    {
+      "id": 9103141021,
+      "name": "Plażowa/Pętla",
+      "type": "bus",
+      "lat": 53.1100869,
+      "lon": 23.2125957
+    },
+    {
+      "id": 9103141020,
+      "name": "Plażowa/Suchowolca",
+      "type": "bus",
+      "lat": 53.1097934,
+      "lon": 23.2124117
+    },
+    {
+      "id": 11942475717,
+      "name": "Plażowa/Zuchów",
+      "type": "bus",
+      "lat": 53.1219108,
+      "lon": 23.2177793
+    },
+    {
+      "id": 5948467631,
+      "name": "Pogodna/Bema",
+      "type": "bus",
+      "lat": 53.1158885,
+      "lon": 23.1374534
+    },
+    {
+      "id": 5948372087,
+      "name": "Pogodna/Garaże",
+      "type": "bus",
+      "lat": 53.1164459,
+      "lon": 23.139898
+    },
+    {
+      "id": 5948467635,
+      "name": "Pogodna/Wiejska",
+      "type": "bus",
+      "lat": 53.1175723,
+      "lon": 23.1433879
+    },
+    {
+      "id": 5948372088,
+      "name": "Pogodna/Żeromskiego",
+      "type": "bus",
+      "lat": 53.1137868,
+      "lon": 23.130724
+    },
+    {
+      "id": 975843332,
+      "name": "Poleska/Czysta",
+      "type": "bus",
+      "lat": 53.139952,
+      "lon": 23.1510823
+    },
+    {
+      "id": 5801276452,
+      "name": "Poleska/Jagienki",
+      "type": "bus",
+      "lat": 53.1435334,
+      "lon": 23.1653374
+    },
+    {
+      "id": 1606810037,
+      "name": "Poleska/Jurowiecka",
+      "type": "bus",
+      "lat": 53.1411868,
+      "lon": 23.1573359
+    },
+    {
+      "id": 2267526772,
+      "name": "Poleska/Pogotowie NŻ",
+      "type": "bus",
+      "lat": 53.1382869,
+      "lon": 23.1438855
+    },
+    {
+      "id": 5801171456,
+      "name": "Poleska/Pogotowie NŻ",
+      "type": "bus",
+      "lat": 53.1380518,
+      "lon": 23.1439848
+    },
+    {
+      "id": 5801276445,
+      "name": "Poleska/Sitarska",
+      "type": "bus",
+      "lat": 53.1398686,
+      "lon": 23.1497366
+    },
+    {
+      "id": 1590691787,
+      "name": "Poleska/Szkoła",
+      "type": "bus",
+      "lat": 53.1425313,
+      "lon": 23.1614365
+    },
+    {
+      "id": 5801276450,
+      "name": "Poleska/Wiadukt",
+      "type": "bus",
+      "lat": 53.1420471,
+      "lon": 23.1592879
+    },
+    {
+      "id": 5708354361,
+      "name": "Poleska/Św. Rocha",
+      "type": "bus",
+      "lat": 53.1345576,
+      "lon": 23.1393598
+    },
+    {
+      "id": 5351138000,
+      "name": "Popiełuszki/Batalionów Chłopskich",
+      "type": "bus",
+      "lat": 53.1278222,
+      "lon": 23.0922209
+    },
+    {
+      "id": 464117695,
+      "name": "Popiełuszki/Boboli",
+      "type": "bus",
+      "lat": 53.1286706,
+      "lon": 23.084629
+    },
+    {
+      "id": 5351137990,
+      "name": "Popiełuszki/Boboli",
+      "type": "bus",
+      "lat": 53.128298,
+      "lon": 23.0860526
+    },
+    {
+      "id": 6169273771,
+      "name": "Popiełuszki/Hetmańska",
+      "type": "bus",
+      "lat": 53.1248249,
+      "lon": 23.1143773
+    },
+    {
+      "id": 6169273754,
+      "name": "Popiełuszki/Kościół Św. Jadwigi",
+      "type": "bus",
+      "lat": 53.1263493,
+      "lon": 23.1001176
+    },
+    {
+      "id": 6169273761,
+      "name": "Popiełuszki/Os. Słoneczny Stok",
+      "type": "bus",
+      "lat": 53.1265228,
+      "lon": 23.1016172
+    },
+    {
+      "id": 5351138002,
+      "name": "Popiełuszki/Sikorskiego",
+      "type": "bus",
+      "lat": 53.1273373,
+      "lon": 23.0962126
+    },
+    {
+      "id": 6169273748,
+      "name": "Popiełuszki/Słonecznikowa",
+      "type": "bus",
+      "lat": 53.1253555,
+      "lon": 23.1074796
+    },
+    {
+      "id": 5351137991,
+      "name": "Popiełuszki/Ubocze",
+      "type": "bus",
+      "lat": 53.1271333,
+      "lon": 23.0946819
+    },
+    {
+      "id": 6169273770,
+      "name": "Popiełuszki/Upalna",
+      "type": "bus",
+      "lat": 53.1258942,
+      "lon": 23.1060876
+    },
+    {
+      "id": 1252300924,
+      "name": "Popiełuszki/al. Niepodległości",
+      "type": "bus",
+      "lat": 53.1284923,
+      "lon": 23.086848
+    },
+    {
+      "id": 6760759945,
+      "name": "Popiełuszki/al. Niepodległości",
+      "type": "bus",
+      "lat": 53.1279363,
+      "lon": 23.0891512
+    },
+    {
+      "id": 7418729434,
+      "name": "Produkcyjna",
+      "type": "bus",
+      "lat": 53.1660082,
+      "lon": 23.0805696
+    },
+    {
+      "id": 7418684278,
+      "name": "Produkcyjna/Aksamitna",
+      "type": "bus",
+      "lat": 53.1655643,
+      "lon": 23.082164
+    },
+    {
+      "id": 6337564614,
+      "name": "Produkcyjna/Auchan",
+      "type": "bus",
+      "lat": 53.1597396,
+      "lon": 23.0975236
+    },
+    {
+      "id": 11910577192,
+      "name": "Produkcyjna/Bacieczki",
+      "type": "bus",
+      "lat": 53.1551582,
+      "lon": 23.1033006
+    },
+    {
+      "id": 11910577191,
+      "name": "Produkcyjna/Gen. Kleeberga",
+      "type": "bus",
+      "lat": 53.157914,
+      "lon": 23.0981586
+    },
+    {
+      "id": 7418684246,
+      "name": "Produkcyjna/Gen. Maczka NŻ",
+      "type": "bus",
+      "lat": 53.1603241,
+      "lon": 23.0936147
+    },
+    {
+      "id": 7418729424,
+      "name": "Produkcyjna/Kaszmirowa NŻ",
+      "type": "bus",
+      "lat": 53.1664623,
+      "lon": 23.077616
+    },
+    {
+      "id": 7418729430,
+      "name": "Produkcyjna/Kaszmirowa NŻ",
+      "type": "bus",
+      "lat": 53.1667176,
+      "lon": 23.07687
+    },
+    {
+      "id": 4149888806,
+      "name": "Produkcyjna/Nadrzeczna NŻ",
+      "type": "bus",
+      "lat": 53.1529901,
+      "lon": 23.1078163
+    },
+    {
+      "id": 11910711236,
+      "name": "Produkcyjna/Neptuna",
+      "type": "bus",
+      "lat": 53.1560184,
+      "lon": 23.1022061
+    },
+    {
+      "id": 7418684257,
+      "name": "Produkcyjna/Oczyszczalnia NŻ",
+      "type": "bus",
+      "lat": 53.1646963,
+      "lon": 23.0855278
+    },
+    {
+      "id": 7418684263,
+      "name": "Produkcyjna/Oczyszczalnia NŻ",
+      "type": "bus",
+      "lat": 53.1652998,
+      "lon": 23.0840017
+    },
+    {
+      "id": 2398464474,
+      "name": "Produkcyjna/PEUiM NŻ",
+      "type": "bus",
+      "lat": 53.1614349,
+      "lon": 23.0921774
+    },
+    {
+      "id": 5174927875,
+      "name": "Produkcyjna/Pętla",
+      "type": "bus",
+      "lat": 53.1661363,
+      "lon": 23.0809182
+    },
+    {
+      "id": 11910711237,
+      "name": "Produkcyjna/Saturna",
+      "type": "bus",
+      "lat": 53.1578711,
+      "lon": 23.0987597
+    },
+    {
+      "id": 2883188218,
+      "name": "Proroka Eliasza/Kuronia",
+      "type": "bus",
+      "lat": 53.1056064,
+      "lon": 23.2098419
+    },
+    {
+      "id": 4524691863,
+      "name": "Przędzalniana/Fasty Osiedle NŻ",
+      "type": "bus",
+      "lat": 53.1567184,
+      "lon": 23.0849904
+    },
+    {
+      "id": 11649727893,
+      "name": "Przędzalniana/Fasty Osiedle NŻ",
+      "type": "bus",
+      "lat": 53.157052,
+      "lon": 23.0841915
+    },
+    {
+      "id": 11649727879,
+      "name": "Przędzalniana/Pętla",
+      "type": "bus",
+      "lat": 53.1578652,
+      "lon": 23.0805839
+    },
+    {
+      "id": 11649727894,
+      "name": "Przędzalniana/Pętla",
+      "type": "bus",
+      "lat": 53.1576016,
+      "lon": 23.0805944
+    },
+    {
+      "id": 11649727880,
+      "name": "Przędzalniana/Szosa Ełcka NŻ",
+      "type": "bus",
+      "lat": 53.1590164,
+      "lon": 23.075116
+    },
+    {
+      "id": 11649727886,
+      "name": "Przędzalniana/Szosa Ełcka NŻ",
+      "type": "bus",
+      "lat": 53.1585579,
+      "lon": 23.0767172
+    },
+    {
+      "id": 9458489742,
+      "name": "Pułaskiego/Kawaleryjska",
+      "type": "bus",
+      "lat": 53.1096254,
+      "lon": 23.1456748
+    },
+    {
+      "id": 701832627,
+      "name": "Pułaskiego/Przedszkole",
+      "type": "bus",
+      "lat": 53.1094079,
+      "lon": 23.1254286
+    },
+    {
+      "id": 701832630,
+      "name": "Pułaskiego/Szkoła",
+      "type": "bus",
+      "lat": 53.1094979,
+      "lon": 23.138404
+    },
+    {
+      "id": 5728632581,
+      "name": "Pułaskiego/Szkoła",
+      "type": "bus",
+      "lat": 53.109665,
+      "lon": 23.1372124
+    },
+    {
+      "id": 618685408,
+      "name": "Pułaskiego/Wspólna",
+      "type": "bus",
+      "lat": 53.1095161,
+      "lon": 23.1346317
+    },
+    {
+      "id": 618685423,
+      "name": "Pułaskiego/Wspólna",
+      "type": "bus",
+      "lat": 53.1096739,
+      "lon": 23.1336198
+    },
+    {
+      "id": 5823589226,
+      "name": "Pułaskiego/Zachodnia",
+      "type": "bus",
+      "lat": 53.1096572,
+      "lon": 23.1264
+    },
+    {
+      "id": 5801276447,
+      "name": "Radzymińska/Białostoczek",
+      "type": "bus",
+      "lat": 53.145587,
+      "lon": 23.1529471
+    },
+    {
+      "id": 5801171029,
+      "name": "Radzymińska/Sanktuarium M.B.",
+      "type": "bus",
+      "lat": 53.1455001,
+      "lon": 23.1554058
+    },
+    {
+      "id": 2441675844,
+      "name": "Radzymińska/Sitarska",
+      "type": "bus",
+      "lat": 53.1427966,
+      "lon": 23.1486049
+    },
+    {
+      "id": 2488273378,
+      "name": "Radzymińska/Szkoła",
+      "type": "bus",
+      "lat": 53.1440204,
+      "lon": 23.1497173
+    },
+    {
+      "id": 6044555574,
+      "name": "Raginisa/Baśniowa",
+      "type": "bus",
+      "lat": 53.163528,
+      "lon": 23.201925
+    },
+    {
+      "id": 3025483860,
+      "name": "Raginisa/Cmentarz Farny",
+      "type": "bus",
+      "lat": 53.1528421,
+      "lon": 23.1915408
+    },
+    {
+      "id": 3025483861,
+      "name": "Raginisa/Cmentarz Farny",
+      "type": "bus",
+      "lat": 53.1524388,
+      "lon": 23.1905395
+    },
+    {
+      "id": 6044556328,
+      "name": "Raginisa/Familijna",
+      "type": "bus",
+      "lat": 53.1626182,
+      "lon": 23.2006645
+    },
+    {
+      "id": 6044556331,
+      "name": "Raginisa/Gwiazdkowa",
+      "type": "bus",
+      "lat": 53.1680596,
+      "lon": 23.2094886
+    },
+    {
+      "id": 3037406080,
+      "name": "Raginisa/Kazimierza Wielkiego",
+      "type": "bus",
+      "lat": 53.1609537,
+      "lon": 23.199616
+    },
+    {
+      "id": 2606070461,
+      "name": "Raginisa/Kolbego",
+      "type": "bus",
+      "lat": 53.1599474,
+      "lon": 23.1982768
+    },
+    {
+      "id": 1869219980,
+      "name": "Raginisa/Trawiasta",
+      "type": "bus",
+      "lat": 53.1556791,
+      "lon": 23.1943786
+    },
+    {
+      "id": 1869219985,
+      "name": "Raginisa/Trawiasta",
+      "type": "bus",
+      "lat": 53.1563044,
+      "lon": 23.1952909
+    },
+    {
+      "id": 6044555572,
+      "name": "Raginisa/Uśmiechu NŻ",
+      "type": "bus",
+      "lat": 53.167097,
+      "lon": 23.208004
+    },
+    {
+      "id": 6044556329,
+      "name": "Raginisa/Uśmiechu NŻ",
+      "type": "bus",
+      "lat": 53.1662602,
+      "lon": 23.2054197
+    },
+    {
+      "id": 1606917487,
+      "name": "Raginisa/Wysockiego",
+      "type": "bus",
+      "lat": 53.1498033,
+      "lon": 23.1867345
+    },
+    {
+      "id": 11881040322,
+      "name": "Sejneńska NŻ",
+      "type": "bus",
+      "lat": 53.1174561,
+      "lon": 23.1137342
+    },
+    {
+      "id": 11881040321,
+      "name": "Sejneńska/Cementownia NŻ",
+      "type": "bus",
+      "lat": 53.117698,
+      "lon": 23.1137245
+    },
+    {
+      "id": 11881031463,
+      "name": "Sejneńska/Handlowa NŻ",
+      "type": "bus",
+      "lat": 53.1166652,
+      "lon": 23.1160641
+    },
+    {
+      "id": 6169276686,
+      "name": "Sienkiewicza/Akademia Teatralna",
+      "type": "bus",
+      "lat": 53.1338455,
+      "lon": 23.161731
+    },
+    {
+      "id": 6169276687,
+      "name": "Sienkiewicza/Białówny",
+      "type": "bus",
+      "lat": 53.1332501,
+      "lon": 23.1610491
+    },
+    {
+      "id": 6044556289,
+      "name": "Sienkiewicza/Komenda Woj. Policji",
+      "type": "bus",
+      "lat": 53.1385969,
+      "lon": 23.169952
+    },
+    {
+      "id": 6044556294,
+      "name": "Sienkiewicza/Ogrodowa",
+      "type": "bus",
+      "lat": 53.1369621,
+      "lon": 23.1667582
+    },
+    {
+      "id": 6169273718,
+      "name": "Sienkiewicza/Rynek Kościuszki",
+      "type": "bus",
+      "lat": 53.1317138,
+      "lon": 23.1608047
+    },
+    {
+      "id": 3298141978,
+      "name": "Sienkiewicza/Ryska",
+      "type": "bus",
+      "lat": 53.1411423,
+      "lon": 23.174166
+    },
+    {
+      "id": 5801276754,
+      "name": "Sienkiewicza/Ryska",
+      "type": "bus",
+      "lat": 53.14061,
+      "lon": 23.1728551
+    },
+    {
+      "id": 12615715080,
+      "name": "Sienkiewicza/Rzeka Biała",
+      "type": "bus",
+      "lat": 53.1354711,
+      "lon": 23.1645543
+    },
+    {
+      "id": 12615715081,
+      "name": "Sienkiewicza/Rzeka Biała",
+      "type": "bus",
+      "lat": 53.1354066,
+      "lon": 23.1646595
+    },
+    {
+      "id": 12615715082,
+      "name": "Sienkiewicza/Rzeka Biała",
+      "type": "bus",
+      "lat": 53.135336,
+      "lon": 23.1647748
+    },
+    {
+      "id": 5802408771,
+      "name": "Sikorskiego/Batalionów Chłopskich",
+      "type": "bus",
+      "lat": 53.1291569,
+      "lon": 23.0980838
+    },
+    {
+      "id": 5802408774,
+      "name": "Sikorskiego/Biawar",
+      "type": "bus",
+      "lat": 53.139324,
+      "lon": 23.1067763
+    },
+    {
+      "id": 5802408832,
+      "name": "Sikorskiego/Cerk. Zm. Pańskiego",
+      "type": "bus",
+      "lat": 53.130802,
+      "lon": 23.0994278
+    },
+    {
+      "id": 5802408772,
+      "name": "Sikorskiego/Pętla",
+      "type": "bus",
+      "lat": 53.1349719,
+      "lon": 23.1017954
+    },
+    {
+      "id": 5802408773,
+      "name": "Sikorskiego/Pętla",
+      "type": "bus",
+      "lat": 53.1350375,
+      "lon": 23.1021554
+    },
+    {
+      "id": 5802408833,
+      "name": "Sikorskiego/Upalna",
+      "type": "bus",
+      "lat": 53.1286059,
+      "lon": 23.0984784
+    },
+    {
+      "id": 5802408831,
+      "name": "Sikorskiego/Witosa",
+      "type": "bus",
+      "lat": 53.1342093,
+      "lon": 23.1018856
+    },
+    {
+      "id": 5798195026,
+      "name": "Sitarska/Kozłowa",
+      "type": "bus",
+      "lat": 53.1411677,
+      "lon": 23.1487156
+    },
+    {
+      "id": 5948372093,
+      "name": "Składowa/Hurtowa",
+      "type": "bus",
+      "lat": 53.1176677,
+      "lon": 23.1260333
+    },
+    {
+      "id": 5948372094,
+      "name": "Składowa/Octowa",
+      "type": "bus",
+      "lat": 53.1228151,
+      "lon": 23.1216889
+    },
+    {
+      "id": 5948467630,
+      "name": "Składowa/Stacja Paliw",
+      "type": "bus",
+      "lat": 53.1180333,
+      "lon": 23.1262852
+    },
+    {
+      "id": 5948467619,
+      "name": "Składowa/Tunel",
+      "type": "bus",
+      "lat": 53.1225167,
+      "lon": 23.1224787
+    },
+    {
+      "id": 3867825089,
+      "name": "Składowa/UM",
+      "type": "bus",
+      "lat": 53.1142654,
+      "lon": 23.1295951
+    },
+    {
+      "id": 6169273720,
+      "name": "Skłodowskiej/Hortex",
+      "type": "bus",
+      "lat": 53.1264724,
+      "lon": 23.1613324
+    },
+    {
+      "id": 6169273779,
+      "name": "Skłodowskiej/Książnica Podlaska",
+      "type": "bus",
+      "lat": 53.1278921,
+      "lon": 23.159099
+    },
+    {
+      "id": 12784673431,
+      "name": "Skłodowskiej/USK",
+      "type": "bus",
+      "lat": 53.1254473,
+      "lon": 23.1622895
+    },
+    {
+      "id": 9224916303,
+      "name": "Sokólska/1000-lecia PP",
+      "type": "bus",
+      "lat": 53.1506932,
+      "lon": 23.1541423
+    },
+    {
+      "id": 5802408784,
+      "name": "Sokólska/Szkoła",
+      "type": "bus",
+      "lat": 53.149582,
+      "lon": 23.1521477
+    },
+    {
+      "id": 3664178609,
+      "name": "Sokólska/Zagumienna",
+      "type": "bus",
+      "lat": 53.1476052,
+      "lon": 23.1492665
+    },
+    {
+      "id": 5799127133,
+      "name": "Sopoćki/Hajnowska NŻ",
+      "type": "bus",
+      "lat": 53.1421825,
+      "lon": 23.1465121
+    },
+    {
+      "id": 1899876914,
+      "name": "Sopoćki/Świętokrzyska NŻ",
+      "type": "bus",
+      "lat": 53.1467384,
+      "lon": 23.1375831
+    },
+    {
+      "id": 2076705763,
+      "name": "Sosnowskiego/Grunwaldzka",
+      "type": "bus",
+      "lat": 53.1299231,
+      "lon": 23.145181
+    },
+    {
+      "id": 11942604315,
+      "name": "Sosnowskiego/Wyszyńskiego",
+      "type": "bus",
+      "lat": 53.1288326,
+      "lon": 23.1444828
+    },
+    {
+      "id": 4744700978,
+      "name": "Sowlańska/Dojnowska",
+      "type": "bus",
+      "lat": 53.1166689,
+      "lon": 23.2098796
+    },
+    {
+      "id": 4744700979,
+      "name": "Sowlańska/Dojnowska",
+      "type": "bus",
+      "lat": 53.1182582,
+      "lon": 23.2099334
+    },
+    {
+      "id": 4745098259,
+      "name": "Sowlańska/Piaskowa NŻ",
+      "type": "bus",
+      "lat": 53.1201714,
+      "lon": 23.210164
+    },
+    {
+      "id": 4745098260,
+      "name": "Sowlańska/Piaskowa NŻ",
+      "type": "bus",
+      "lat": 53.120688,
+      "lon": 23.2104161
+    },
+    {
+      "id": 6169273758,
+      "name": "Starosielce PKP/Pętla",
+      "type": "bus",
+      "lat": 53.1218874,
+      "lon": 23.0865222
+    },
+    {
+      "id": 11942903625,
+      "name": "Starosielce PKP/Pętla",
+      "type": "bus",
+      "lat": 53.122133,
+      "lon": 23.0871741
+    },
+    {
+      "id": 6834170369,
+      "name": "Stoczni Gdańskiej/Kościół NŻ",
+      "type": "bus",
+      "lat": 53.0940233,
+      "lon": 23.2162421
+    },
+    {
+      "id": 11878934984,
+      "name": "Stoczni Gdańskiej/Kościół NŻ",
+      "type": "bus",
+      "lat": 53.0939218,
+      "lon": 23.2176561
+    },
+    {
+      "id": 11878934982,
+      "name": "Stoczni Gdańskiej/Milowa",
+      "type": "bus",
+      "lat": 53.0941594,
+      "lon": 23.2262588
+    },
+    {
+      "id": 6834170371,
+      "name": "Stoczni Gdańskiej/Wodna",
+      "type": "bus",
+      "lat": 53.0939609,
+      "lon": 23.2243647
+    },
+    {
+      "id": 6834170373,
+      "name": "Stoczni Gdańskiej/Zabłudowska NŻ",
+      "type": "bus",
+      "lat": 53.0957488,
+      "lon": 23.230027
+    },
+    {
+      "id": 11878934980,
+      "name": "Stoczni Gdańskiej/Zabłudowska NŻ",
+      "type": "bus",
+      "lat": 53.0960549,
+      "lon": 23.2311098
+    },
+    {
+      "id": 3104649323,
+      "name": "Suchowolca/Cmentarz Prawosławny",
+      "type": "bus",
+      "lat": 53.108201,
+      "lon": 23.2120817
+    },
+    {
+      "id": 3104649324,
+      "name": "Suchowolca/Dojlidy Cmentarz I NŻ",
+      "type": "bus",
+      "lat": 53.1062018,
+      "lon": 23.2152914
+    },
+    {
+      "id": 3104649326,
+      "name": "Suchowolca/Dojlidy Cmentarz II (K) NŻ",
+      "type": "bus",
+      "lat": 53.1040823,
+      "lon": 23.2192114
+    },
+    {
+      "id": 9103149149,
+      "name": "Suchowolca/Kościół (C)",
+      "type": "bus",
+      "lat": 53.1106505,
+      "lon": 23.2075488
+    },
+    {
+      "id": 3002655653,
+      "name": "Suchowolca/Myśliwska",
+      "type": "bus",
+      "lat": 53.1128975,
+      "lon": 23.2027181
+    },
+    {
+      "id": 3104649327,
+      "name": "Suchowolca/Ordynacka NŻ",
+      "type": "bus",
+      "lat": 53.1038646,
+      "lon": 23.2200077
+    },
+    {
+      "id": 3104649328,
+      "name": "Suchowolca/Proroka Eliasza",
+      "type": "bus",
+      "lat": 53.1081429,
+      "lon": 23.2115988
+    },
+    {
+      "id": 3104649325,
+      "name": "Suchowolca/Stacja Paliw NŻ",
+      "type": "bus",
+      "lat": 53.1068423,
+      "lon": 23.214569
+    },
+    {
+      "id": 3098455349,
+      "name": "Swobodna",
+      "type": "bus",
+      "lat": 53.1441987,
+      "lon": 23.1071065
+    },
+    {
+      "id": 3098455350,
+      "name": "Swobodna/Szeroka",
+      "type": "bus",
+      "lat": 53.148108,
+      "lon": 23.1092259
+    },
+    {
+      "id": 2266126035,
+      "name": "Swobodna/Wysoki Stoczek",
+      "type": "bus",
+      "lat": 53.144036,
+      "lon": 23.1066335
+    },
+    {
+      "id": 10253538749,
+      "name": "Swobodna/Łagodna",
+      "type": "bus",
+      "lat": 53.1474435,
+      "lon": 23.1085773
+    },
+    {
+      "id": 4830759379,
+      "name": "Sybiraków/Andrukiewicza",
+      "type": "bus",
+      "lat": 53.1312849,
+      "lon": 23.1992053
+    },
+    {
+      "id": 7995115401,
+      "name": "Sybiraków/Kościół",
+      "type": "bus",
+      "lat": 53.1321863,
+      "lon": 23.194499
+    },
+    {
+      "id": 7617542071,
+      "name": "Sybiraków/Pętla",
+      "type": "bus",
+      "lat": 53.1308824,
+      "lon": 23.2025206
+    },
+    {
+      "id": 8001455931,
+      "name": "Sybiraków/Pętla",
+      "type": "bus",
+      "lat": 53.1306052,
+      "lon": 23.2022249
+    },
+    {
+      "id": 9458430926,
+      "name": "Sławińskiego/Jednostka Wojskowa",
+      "type": "bus",
+      "lat": 53.1031772,
+      "lon": 23.1358603
+    },
+    {
+      "id": 9458430925,
+      "name": "Sławińskiego/Kawaleryjska",
+      "type": "bus",
+      "lat": 53.1037336,
+      "lon": 23.1355113
+    },
+    {
+      "id": 8773630445,
+      "name": "Sławińskiego/Wspólna NŻ",
+      "type": "bus",
+      "lat": 53.1066964,
+      "lon": 23.1314999
+    },
+    {
+      "id": 8773630446,
+      "name": "Sławińskiego/Św. Jerzego NŻ",
+      "type": "bus",
+      "lat": 53.1060543,
+      "lon": 23.13148
+    },
+    {
+      "id": 5948467646,
+      "name": "Słoneczna/Ciołkowskiego",
+      "type": "bus",
+      "lat": 53.1059899,
+      "lon": 23.1512164
+    },
+    {
+      "id": 3563639289,
+      "name": "Słonimska/Urząd Miejski",
+      "type": "bus",
+      "lat": 53.1341917,
+      "lon": 23.1746999
+    },
+    {
+      "id": 5300563915,
+      "name": "Słonimska/Urząd Miejski",
+      "type": "bus",
+      "lat": 53.1341743,
+      "lon": 23.1740525
+    },
+    {
+      "id": 2488277885,
+      "name": "Towarowa/Daleka",
+      "type": "bus",
+      "lat": 53.1391876,
+      "lon": 23.1853989
+    },
+    {
+      "id": 1606815195,
+      "name": "Towarowa/Dworzec Fabryczny",
+      "type": "bus",
+      "lat": 53.1383875,
+      "lon": 23.187154
+    },
+    {
+      "id": 5801276757,
+      "name": "Towarowa/Garaże",
+      "type": "bus",
+      "lat": 53.1366567,
+      "lon": 23.1926943
+    },
+    {
+      "id": 1606815204,
+      "name": "Towarowa/Kraszewskiego",
+      "type": "bus",
+      "lat": 53.1404741,
+      "lon": 23.1817216
+    },
+    {
+      "id": 5801171023,
+      "name": "Towarowa/Kraszewskiego",
+      "type": "bus",
+      "lat": 53.1397518,
+      "lon": 23.1834298
+    },
+    {
+      "id": 5801171013,
+      "name": "Towarowa/Parking",
+      "type": "bus",
+      "lat": 53.1371851,
+      "lon": 23.1906735
+    },
+    {
+      "id": 3064089913,
+      "name": "Towarowa/Piastowska",
+      "type": "bus",
+      "lat": 53.1357831,
+      "lon": 23.1951644
+    },
+    {
+      "id": 5801171014,
+      "name": "Towarowa/Pętla",
+      "type": "bus",
+      "lat": 53.1382598,
+      "lon": 23.1873174
+    },
+    {
+      "id": 4352718663,
+      "name": "Transportowa/Ekologiczna",
+      "type": "bus",
+      "lat": 53.1109996,
+      "lon": 23.1200825
+    },
+    {
+      "id": 5893096711,
+      "name": "Transportowa/Ekologiczna",
+      "type": "bus",
+      "lat": 53.1109505,
+      "lon": 23.1187468
+    },
+    {
+      "id": 2131383286,
+      "name": "Transportowa/Pętla",
+      "type": "bus",
+      "lat": 53.1089362,
+      "lon": 23.1151707
+    },
+    {
+      "id": 4352718670,
+      "name": "Transportowa/Składowa",
+      "type": "bus",
+      "lat": 53.1126483,
+      "lon": 23.1265801
+    },
+    {
+      "id": 9401016163,
+      "name": "Transportowa/Składowa",
+      "type": "bus",
+      "lat": 53.1135053,
+      "lon": 23.1289309
+    },
+    {
+      "id": 6777068914,
+      "name": "Transportowa/Straż Pożarna NŻ",
+      "type": "bus",
+      "lat": 53.1124578,
+      "lon": 23.1252965
+    },
+    {
+      "id": 1717092267,
+      "name": "Traugutta/Dworzec Fabryczny",
+      "type": "bus",
+      "lat": 53.1411744,
+      "lon": 23.1841888
+    },
+    {
+      "id": 3109810774,
+      "name": "Traugutta/Kościół",
+      "type": "bus",
+      "lat": 53.1415216,
+      "lon": 23.1834866
+    },
+    {
+      "id": 1717092268,
+      "name": "Traugutta/Wasilkowska",
+      "type": "bus",
+      "lat": 53.142349,
+      "lon": 23.180678
+    },
+    {
+      "id": 1717092269,
+      "name": "Traugutta/Wasilkowska",
+      "type": "bus",
+      "lat": 53.1429691,
+      "lon": 23.1796977
+    },
+    {
+      "id": 6169273709,
+      "name": "Warszawska/Kościół Św. Wojciecha",
+      "type": "bus",
+      "lat": 53.1302994,
+      "lon": 23.1744007
+    },
+    {
+      "id": 3563639146,
+      "name": "Warszawska/Piastowska",
+      "type": "bus",
+      "lat": 53.127881,
+      "lon": 23.1805491
+    },
+    {
+      "id": 6169273708,
+      "name": "Warszawska/Piastowska",
+      "type": "bus",
+      "lat": 53.1275493,
+      "lon": 23.1811305
+    },
+    {
+      "id": 6033783257,
+      "name": "Warszawska/Szpital",
+      "type": "bus",
+      "lat": 53.1336595,
+      "lon": 23.1693311
+    },
+    {
+      "id": 6169276688,
+      "name": "Warszawska/Uniwersytet",
+      "type": "bus",
+      "lat": 53.1306709,
+      "lon": 23.173973
+    },
+    {
+      "id": 11880661566,
+      "name": "Wasilkowska/Błękitna",
+      "type": "bus",
+      "lat": 53.1492108,
+      "lon": 23.185547
+    },
+    {
+      "id": 6044556313,
+      "name": "Wasilkowska/Gen. Andersa",
+      "type": "bus",
+      "lat": 53.1455092,
+      "lon": 23.1809435
+    },
+    {
+      "id": 6044556286,
+      "name": "Wasilkowska/Traugutta",
+      "type": "bus",
+      "lat": 53.144253,
+      "lon": 23.1793216
+    },
+    {
+      "id": 2359499797,
+      "name": "Waszyngtona/Szpital DSK",
+      "type": "bus",
+      "lat": 53.124851,
+      "lon": 23.1554871
+    },
+    {
+      "id": 5312668487,
+      "name": "Waszyngtona/Szpital Uniwersytecki",
+      "type": "bus",
+      "lat": 53.126038,
+      "lon": 23.1588784
+    },
+    {
+      "id": 5351297945,
+      "name": "Waszyngtona/Wesoła",
+      "type": "bus",
+      "lat": 53.1238162,
+      "lon": 23.15044
+    },
+    {
+      "id": 5865494205,
+      "name": "Wiadukt/Kościół",
+      "type": "bus",
+      "lat": 53.0999221,
+      "lon": 23.1338185
+    },
+    {
+      "id": 3180570083,
+      "name": "Wiadukt/PKP Stadion",
+      "type": "bus",
+      "lat": 53.0994038,
+      "lon": 23.1319801
+    },
+    {
+      "id": 3619624364,
+      "name": "Wiejska/Kopernika",
+      "type": "bus",
+      "lat": 53.1205311,
+      "lon": 23.1451092
+    },
+    {
+      "id": 2267526694,
+      "name": "Wiejska/Kręta",
+      "type": "bus",
+      "lat": 53.1132943,
+      "lon": 23.1466709
+    },
+    {
+      "id": 5948362184,
+      "name": "Wiejska/Pogodna",
+      "type": "bus",
+      "lat": 53.1169615,
+      "lon": 23.1442372
+    },
+    {
+      "id": 6169273743,
+      "name": "Wiejska/Pogodna",
+      "type": "bus",
+      "lat": 53.1182401,
+      "lon": 23.1444542
+    },
+    {
+      "id": 5948467641,
+      "name": "Wiejska/Politechnika",
+      "type": "bus",
+      "lat": 53.1162613,
+      "lon": 23.1450761
+    },
+    {
+      "id": 5948467643,
+      "name": "Wiejska/UWB",
+      "type": "bus",
+      "lat": 53.1132727,
+      "lon": 23.1472352
+    },
+    {
+      "id": 5948362180,
+      "name": "Wiejska/Zachodnia",
+      "type": "bus",
+      "lat": 53.1150482,
+      "lon": 23.1454676
+    },
+    {
+      "id": 5708354372,
+      "name": "Wierzbowa/Antoniukowska",
+      "type": "bus",
+      "lat": 53.1434461,
+      "lon": 23.1312769
+    },
+    {
+      "id": 5145406929,
+      "name": "Wierzbowa/Ordonówny",
+      "type": "bus",
+      "lat": 53.1419219,
+      "lon": 23.1289487
+    },
+    {
+      "id": 5708354368,
+      "name": "Wierzbowa/Park",
+      "type": "bus",
+      "lat": 53.1403686,
+      "lon": 23.1227771
+    },
+    {
+      "id": 5145406931,
+      "name": "Wierzbowa/Rondo Reagana",
+      "type": "bus",
+      "lat": 53.1385293,
+      "lon": 23.1214642
+    },
+    {
+      "id": 5145406930,
+      "name": "Wierzbowa/Technikum Mechaniczne",
+      "type": "bus",
+      "lat": 53.1405346,
+      "lon": 23.1243995
+    },
+    {
+      "id": 11896581775,
+      "name": "Wiewiórcza/Borsucza",
+      "type": "bus",
+      "lat": 53.1096488,
+      "lon": 23.1986253
+    },
+    {
+      "id": 11896581823,
+      "name": "Wiewiórcza/Liceum NŻ",
+      "type": "bus",
+      "lat": 53.1109594,
+      "lon": 23.1829683
+    },
+    {
+      "id": 11896581820,
+      "name": "Wiewiórcza/Sokola NŻ",
+      "type": "bus",
+      "lat": 53.1110366,
+      "lon": 23.1838881
+    },
+    {
+      "id": 3248052265,
+      "name": "Wiewiórcza/Szpacza NŻ",
+      "type": "bus",
+      "lat": 53.1098668,
+      "lon": 23.1947357
+    },
+    {
+      "id": 9083863577,
+      "name": "Wiewiórcza/Szpital Zakaźny",
+      "type": "bus",
+      "lat": 53.1101506,
+      "lon": 23.1902282
+    },
+    {
+      "id": 10202945268,
+      "name": "Wiewiórcza/Szpital Zakaźny",
+      "type": "bus",
+      "lat": 53.1105208,
+      "lon": 23.1894744
+    },
+    {
+      "id": 11896581769,
+      "name": "Wiewiórcza/WORD",
+      "type": "bus",
+      "lat": 53.1101666,
+      "lon": 23.1915732
+    },
+    {
+      "id": 6802713383,
+      "name": "Wiosenna",
+      "type": "bus",
+      "lat": 53.1041553,
+      "lon": 23.1523098
+    },
+    {
+      "id": 5948467644,
+      "name": "Wiosenna/11 Listopada",
+      "type": "bus",
+      "lat": 53.1095815,
+      "lon": 23.1492228
+    },
+    {
+      "id": 5721208706,
+      "name": "Wiosenna/Kawaleryjska NŻ",
+      "type": "bus",
+      "lat": 53.1118361,
+      "lon": 23.1474767
+    },
+    {
+      "id": 5948362176,
+      "name": "Wiosenna/Słoneczna",
+      "type": "bus",
+      "lat": 53.1084457,
+      "lon": 23.1493386
+    },
+    {
+      "id": 6412426374,
+      "name": "Witosa/Os. Słoneczny Stok",
+      "type": "bus",
+      "lat": 53.1323403,
+      "lon": 23.1068577
+    },
+    {
+      "id": 6412426714,
+      "name": "Witosa/Pawilon",
+      "type": "bus",
+      "lat": 53.1319633,
+      "lon": 23.1016448
+    },
+    {
+      "id": 6412426326,
+      "name": "Witosa/Przychodnia",
+      "type": "bus",
+      "lat": 53.132181,
+      "lon": 23.1014184
+    },
+    {
+      "id": 6412426327,
+      "name": "Witosa/Skrajna",
+      "type": "bus",
+      "lat": 53.1322867,
+      "lon": 23.1053672
+    },
+    {
+      "id": 5343647187,
+      "name": "Wiślana/Pętla",
+      "type": "bus",
+      "lat": 53.1642009,
+      "lon": 23.2231965
+    },
+    {
+      "id": 5802408770,
+      "name": "Wrocławska/Galeria Zielone Wzgórze",
+      "type": "bus",
+      "lat": 53.1263142,
+      "lon": 23.0968626
+    },
+    {
+      "id": 6169276691,
+      "name": "Wrocławska/Miodowa",
+      "type": "bus",
+      "lat": 53.1226291,
+      "lon": 23.0919779
+    },
+    {
+      "id": 3398702999,
+      "name": "Wrocławska/Rybnika",
+      "type": "bus",
+      "lat": 53.1233462,
+      "lon": 23.0948307
+    },
+    {
+      "id": 6169276689,
+      "name": "Wrocławska/Storczykowa",
+      "type": "bus",
+      "lat": 53.1223089,
+      "lon": 23.0917552
+    },
+    {
+      "id": 3459044568,
+      "name": "Wrocławska/Zielonogórska",
+      "type": "bus",
+      "lat": 53.1240046,
+      "lon": 23.0966255
+    },
+    {
+      "id": 7925147836,
+      "name": "Wrocławska/Zodiak NŻ",
+      "type": "bus",
+      "lat": 53.1221047,
+      "lon": 23.0894385
+    },
+    {
+      "id": 5931979699,
+      "name": "Wysockiego/\"Silikaty\" NŻ",
+      "type": "bus",
+      "lat": 53.1722632,
+      "lon": 23.1865215
+    },
+    {
+      "id": 8491462892,
+      "name": "Wysockiego/\"Silikaty\" NŻ",
+      "type": "bus",
+      "lat": 53.1726649,
+      "lon": 23.1868105
+    },
+    {
+      "id": 491427477,
+      "name": "Wysockiego/Cmentarz Miejski",
+      "type": "bus",
+      "lat": 53.1592188,
+      "lon": 23.185929
+    },
+    {
+      "id": 2569928213,
+      "name": "Wysockiego/Cmentarz Miejski",
+      "type": "bus",
+      "lat": 53.1603749,
+      "lon": 23.1863397
+    },
+    {
+      "id": 6480661815,
+      "name": "Wysockiego/Krzywoustego NŻ",
+      "type": "bus",
+      "lat": 53.1674708,
+      "lon": 23.187084
+    },
+    {
+      "id": 11053069229,
+      "name": "Wysockiego/Krzywoustego NŻ",
+      "type": "bus",
+      "lat": 53.1682905,
+      "lon": 23.1873847
+    },
+    {
+      "id": 6480660776,
+      "name": "Wysockiego/Outlet Białystok NŻ",
+      "type": "bus",
+      "lat": 53.1625406,
+      "lon": 23.1860477
+    },
+    {
+      "id": 6480661769,
+      "name": "Wysockiego/Outlet Białystok NŻ",
+      "type": "bus",
+      "lat": 53.1636323,
+      "lon": 23.1864484
+    },
+    {
+      "id": 6480661758,
+      "name": "Wysockiego/Pietrasze",
+      "type": "bus",
+      "lat": 53.1541426,
+      "lon": 23.1857297
+    },
+    {
+      "id": 3665960597,
+      "name": "Wysockiego/Pętla",
+      "type": "bus",
+      "lat": 53.1766527,
+      "lon": 23.187456
+    },
+    {
+      "id": 11898557220,
+      "name": "Wysockiego/Pętla",
+      "type": "bus",
+      "lat": 53.1768191,
+      "lon": 23.1874182
+    },
+    {
+      "id": 1606917499,
+      "name": "Wysockiego/Raginisa",
+      "type": "bus",
+      "lat": 53.1503905,
+      "lon": 23.1860027
+    },
+    {
+      "id": 6480660775,
+      "name": "Wysockiego/Zgoda",
+      "type": "bus",
+      "lat": 53.1553506,
+      "lon": 23.1860903
+    },
+    {
+      "id": 5708354336,
+      "name": "Wyszyńskiego",
+      "type": "bus",
+      "lat": 53.1299065,
+      "lon": 23.1411665
+    },
+    {
+      "id": 1508656567,
+      "name": "Wyszyńskiego/Bema NŻ",
+      "type": "bus",
+      "lat": 53.1253383,
+      "lon": 23.1456936
+    },
+    {
+      "id": 5145406941,
+      "name": "Wyszyńskiego/Kaczorowskiego",
+      "type": "bus",
+      "lat": 53.1244084,
+      "lon": 23.1477248
+    },
+    {
+      "id": 1508656568,
+      "name": "Wyszyńskiego/Młynowa",
+      "type": "bus",
+      "lat": 53.127614,
+      "lon": 23.1440901
+    },
+    {
+      "id": 5145406939,
+      "name": "Wyszyńskiego/Sosnowskiego",
+      "type": "bus",
+      "lat": 53.1288929,
+      "lon": 23.1430954
+    },
+    {
+      "id": 1508656553,
+      "name": "Wyszyńskiego/Stołeczna",
+      "type": "bus",
+      "lat": 53.1304733,
+      "lon": 23.1407946
+    },
+    {
+      "id": 1508656572,
+      "name": "Wyszyńskiego/Urząd Marszałkowski",
+      "type": "bus",
+      "lat": 53.1316638,
+      "lon": 23.138557
+    },
+    {
+      "id": 1606917494,
+      "name": "Włościańska/Brzostowskiego",
+      "type": "bus",
+      "lat": 53.1339938,
+      "lon": 23.2088333
+    },
+    {
+      "id": 3132199821,
+      "name": "Włościańska/Pieczurki",
+      "type": "bus",
+      "lat": 53.1341455,
+      "lon": 23.2076864
+    },
+    {
+      "id": 3132199820,
+      "name": "Włościańska/Poniatowskiego",
+      "type": "bus",
+      "lat": 53.1341564,
+      "lon": 23.2141555
+    },
+    {
+      "id": 3132199822,
+      "name": "Włościańska/Sklep",
+      "type": "bus",
+      "lat": 53.1341002,
+      "lon": 23.2115747
+    },
+    {
+      "id": 3132199823,
+      "name": "Włościańska/Ściegiennego NŻ",
+      "type": "bus",
+      "lat": 53.1343576,
+      "lon": 23.2192077
+    },
+    {
+      "id": 5568874418,
+      "name": "Zabłudowska/Gminna",
+      "type": "bus",
+      "lat": 53.0912761,
+      "lon": 23.2427647
+    },
+    {
+      "id": 3104649631,
+      "name": "Zabłudowska/Kolonia Dojlidy (K) NŻ",
+      "type": "bus",
+      "lat": 53.1026825,
+      "lon": 23.2218394
+    },
+    {
+      "id": 9103437069,
+      "name": "Zabłudowska/Kolonia Dojlidy NŻ",
+      "type": "bus",
+      "lat": 53.0939927,
+      "lon": 23.2376486
+    },
+    {
+      "id": 11878989858,
+      "name": "Zabłudowska/Masztowa NŻ",
+      "type": "bus",
+      "lat": 53.1010174,
+      "lon": 23.2253353
+    },
+    {
+      "id": 6834170375,
+      "name": "Zabłudowska/Stoczni Gdańskiej",
+      "type": "bus",
+      "lat": 53.0971676,
+      "lon": 23.2319118
+    },
+    {
+      "id": 11878989864,
+      "name": "Zabłudowska/Stoczni Gdańskiej",
+      "type": "bus",
+      "lat": 53.0972001,
+      "lon": 23.2323875
+    },
+    {
+      "id": 9099035455,
+      "name": "Zabłudowska/Zagórki NŻ",
+      "type": "bus",
+      "lat": 53.0950465,
+      "lon": 23.2362945
+    },
+    {
+      "id": 6834170377,
+      "name": "Zabłudowska/Zalesie NŻ",
+      "type": "bus",
+      "lat": 53.1002074,
+      "lon": 23.2264178
+    },
+    {
+      "id": 5802408783,
+      "name": "Zagumienna",
+      "type": "bus",
+      "lat": 53.1461958,
+      "lon": 23.1501679
+    },
+    {
+      "id": 5948178063,
+      "name": "Zambrowska/Politechnika",
+      "type": "bus",
+      "lat": 53.0968429,
+      "lon": 23.1258175
+    },
+    {
+      "id": 3244120956,
+      "name": "Zawady NŻ",
+      "type": "bus",
+      "lat": 53.1640331,
+      "lon": 23.1112944
+    },
+    {
+      "id": 3244120957,
+      "name": "Zawady NŻ",
+      "type": "bus",
+      "lat": 53.16464,
+      "lon": 23.1110079
+    },
+    {
+      "id": 5948467606,
+      "name": "Zawady/Końcowa",
+      "type": "bus",
+      "lat": 53.1661178,
+      "lon": 23.1099601
+    },
+    {
+      "id": 5948372163,
+      "name": "Zawady/Końcowa (B)",
+      "type": "bus",
+      "lat": 53.1669832,
+      "lon": 23.1101041
+    },
+    {
+      "id": 3096446355,
+      "name": "Zawady/Pętla",
+      "type": "bus",
+      "lat": 53.1609653,
+      "lon": 23.1139115
+    },
+    {
+      "id": 3096446356,
+      "name": "Zawady/Pętla",
+      "type": "bus",
+      "lat": 53.1611871,
+      "lon": 23.1136787
+    },
+    {
+      "id": 5477868013,
+      "name": "Zawady/Św. Krzysztofa NŻ",
+      "type": "bus",
+      "lat": 53.1691076,
+      "lon": 23.1101623
+    },
+    {
+      "id": 5802408836,
+      "name": "Zielone Wzgórza Pętla",
+      "type": "bus",
+      "lat": 53.1178897,
+      "lon": 23.1035172
+    },
+    {
+      "id": 5802408769,
+      "name": "Zielonogórska/Bank",
+      "type": "bus",
+      "lat": 53.1230777,
+      "lon": 23.0964694
+    },
+    {
+      "id": 5802408768,
+      "name": "Zielonogórska/Konwaliowa",
+      "type": "bus",
+      "lat": 53.1203275,
+      "lon": 23.100685
+    },
+    {
+      "id": 5802408834,
+      "name": "Zielonogórska/Konwaliowa",
+      "type": "bus",
+      "lat": 53.1210071,
+      "lon": 23.1000507
+    },
+    {
+      "id": 5802408835,
+      "name": "Zielonogórska/Zielone Wzgórza",
+      "type": "bus",
+      "lat": 53.118001,
+      "lon": 23.1040483
+    },
+    {
+      "id": 5145406945,
+      "name": "Zwierzyniecka/11 Listopada NŻ",
+      "type": "bus",
+      "lat": 53.1194328,
+      "lon": 23.1586016
+    },
+    {
+      "id": 5145406946,
+      "name": "Zwierzyniecka/Akcent ZOO NŻ",
+      "type": "bus",
+      "lat": 53.1185851,
+      "lon": 23.1661581
+    },
+    {
+      "id": 5708354354,
+      "name": "Zwierzyniecka/Cmentarz Wojskowy NŻ",
+      "type": "bus",
+      "lat": 53.1189226,
+      "lon": 23.1605621
+    },
+    {
+      "id": 5708354356,
+      "name": "Zwierzyniecka/Domy Studenta",
+      "type": "bus",
+      "lat": 53.1197164,
+      "lon": 23.1521431
+    },
+    {
+      "id": 5145406943,
+      "name": "Zwierzyniecka/Kaczorowskiego",
+      "type": "bus",
+      "lat": 53.1201481,
+      "lon": 23.1509012
+    },
+    {
+      "id": 5145406944,
+      "name": "Zwierzyniecka/Wesoła",
+      "type": "bus",
+      "lat": 53.1197946,
+      "lon": 23.1546901
+    },
+    {
+      "id": 5708354357,
+      "name": "Zwierzyniecka/Wiejska",
+      "type": "bus",
+      "lat": 53.1204228,
+      "lon": 23.1471437
+    },
+    {
+      "id": 5708354355,
+      "name": "Zwierzyniecka/Świerkowa",
+      "type": "bus",
+      "lat": 53.1193801,
+      "lon": 23.1558118
+    },
+    {
+      "id": 5708354364,
+      "name": "Zwycięstwa/Hetmańska",
+      "type": "bus",
+      "lat": 53.1370848,
+      "lon": 23.1224123
+    },
+    {
+      "id": 5145406932,
+      "name": "Zwycięstwa/Prowiantowa",
+      "type": "bus",
+      "lat": 53.1362317,
+      "lon": 23.1279568
+    },
+    {
+      "id": 5708354363,
+      "name": "Zwycięstwa/Prowiantowa",
+      "type": "bus",
+      "lat": 53.1357256,
+      "lon": 23.129937
+    },
+    {
+      "id": 3682310664,
+      "name": "al. Jana Pawła II/Bacieczki NŻ",
+      "type": "bus",
+      "lat": 53.1433047,
+      "lon": 23.0888491
+    },
+    {
+      "id": 11881232920,
+      "name": "al. Jana Pawła II/Biawar",
+      "type": "bus",
+      "lat": 53.1407406,
+      "lon": 23.1013785
+    },
+    {
+      "id": 11881274315,
+      "name": "al. Jana Pawła II/Centrum Handlowe",
+      "type": "bus",
+      "lat": 53.1379486,
+      "lon": 23.116799
+    },
+    {
+      "id": 7995496330,
+      "name": "al. Jana Pawła II/Hotelowa NŻ",
+      "type": "bus",
+      "lat": 53.1446058,
+      "lon": 23.0805111
+    },
+    {
+      "id": 11881232919,
+      "name": "al. Jana Pawła II/Kościół",
+      "type": "bus",
+      "lat": 53.1401933,
+      "lon": 23.1067756
+    },
+    {
+      "id": 3137524880,
+      "name": "al. Jana Pawła II/NSZ NŻ",
+      "type": "bus",
+      "lat": 53.1445584,
+      "lon": 23.0831984
+    },
+    {
+      "id": 11881232921,
+      "name": "al. Jana Pawła II/Pomnik",
+      "type": "bus",
+      "lat": 53.1412851,
+      "lon": 23.1000501
+    },
+    {
+      "id": 11881274316,
+      "name": "al. Jana Pawła II/Rzeka Biała",
+      "type": "bus",
+      "lat": 53.1393719,
+      "lon": 23.1083784
+    },
+    {
+      "id": 11881260872,
+      "name": "al. Jana Pawła II/Stacja Paliw",
+      "type": "bus",
+      "lat": 53.1385467,
+      "lon": 23.115259
+    },
+    {
+      "id": 11881260871,
+      "name": "al. Jana Pawła II/Wierzbowa",
+      "type": "bus",
+      "lat": 53.1378523,
+      "lon": 23.1201431
+    },
+    {
+      "id": 6412430208,
+      "name": "al. Jana Pawła II/al. Niepodległości NŻ",
+      "type": "bus",
+      "lat": 53.1430611,
+      "lon": 23.0885681
+    },
+    {
+      "id": 6760759965,
+      "name": "al. Niepodległości/Lawendowa NŻ",
+      "type": "bus",
+      "lat": 53.1175335,
+      "lon": 23.0975532
+    },
+    {
+      "id": 6803641895,
+      "name": "al. Niepodległości/Lawendowa NŻ",
+      "type": "bus",
+      "lat": 53.117272,
+      "lon": 23.0969895
+    },
+    {
+      "id": 6753374176,
+      "name": "al. Niepodległości/Popiełuszki",
+      "type": "bus",
+      "lat": 53.1291928,
+      "lon": 23.0886069
+    },
+    {
+      "id": 6772383803,
+      "name": "al. Niepodległości/Wrocławska",
+      "type": "bus",
+      "lat": 53.1215602,
+      "lon": 23.0904829
+    },
+    {
+      "id": 11508438585,
+      "name": "al. Niepodległości/al. Jana Pawła II NŻ",
+      "type": "bus",
+      "lat": 53.1434149,
+      "lon": 23.0848326
+    },
+    {
+      "id": 3682310649,
+      "name": "al. Piłsudskiego / Domus (Komunikacja regionalna)",
+      "type": "bus",
+      "lat": 53.135928,
+      "lon": 23.1502067
+    },
+    {
+      "id": 5884541278,
+      "name": "al. Piłsudskiego/Botaniczna",
+      "type": "bus",
+      "lat": 53.1360559,
+      "lon": 23.1477965
+    },
+    {
+      "id": 6412426372,
+      "name": "al. Piłsudskiego/Częstochowska",
+      "type": "bus",
+      "lat": 53.1360147,
+      "lon": 23.1537624
+    },
+    {
+      "id": 6044556290,
+      "name": "al. Piłsudskiego/Kościelna",
+      "type": "bus",
+      "lat": 53.1334936,
+      "lon": 23.1670291
+    },
+    {
+      "id": 6044556291,
+      "name": "al. Piłsudskiego/Pałacowa",
+      "type": "bus",
+      "lat": 53.1328036,
+      "lon": 23.1685628
+    },
+    {
+      "id": 12623821179,
+      "name": "al. Piłsudskiego/Rzeka Biała",
+      "type": "bus",
+      "lat": 53.1355319,
+      "lon": 23.1625986
+    },
+    {
+      "id": 12623821181,
+      "name": "al. Piłsudskiego/Rzeka Biała",
+      "type": "bus",
+      "lat": 53.1354574,
+      "lon": 23.1625031
+    },
+    {
+      "id": 12623821182,
+      "name": "al. Piłsudskiego/Rzeka Biała",
+      "type": "bus",
+      "lat": 53.1354136,
+      "lon": 23.16233
+    },
+    {
+      "id": 11873934874,
+      "name": "al. Piłsudskiego/Sienkiewicza",
+      "type": "bus",
+      "lat": 53.1343075,
+      "lon": 23.1640814
+    },
+    {
+      "id": 1878373360,
+      "name": "al. Piłsudskiego/Waryńskiego",
+      "type": "bus",
+      "lat": 53.1362509,
+      "lon": 23.1535767
+    },
+    {
+      "id": 6041535273,
+      "name": "al. Piłsudskiego/pl. Niepodległości",
+      "type": "bus",
+      "lat": 53.1355717,
+      "lon": 23.1467953
+    },
+    {
+      "id": 3121997519,
+      "name": "al. Solidarności/Broniewskiego",
+      "type": "bus",
+      "lat": 53.1390754,
+      "lon": 23.1339965
+    },
+    {
+      "id": 3121997520,
+      "name": "al. Solidarności/Choroszczańska",
+      "type": "bus",
+      "lat": 53.1388061,
+      "lon": 23.1336983
+    },
+    {
+      "id": 3121997521,
+      "name": "al. Solidarności/Tuwina",
+      "type": "bus",
+      "lat": 53.1382919,
+      "lon": 23.1260739
+    },
+    {
+      "id": 11873934873,
+      "name": "aleja Józefa Piłsudskiego/Kościelna (Komunikacja Regionalna)",
+      "type": "bus",
+      "lat": 53.1338288,
+      "lon": 23.1652924
+    },
+    {
+      "id": 5894793718,
+      "name": "pl. Jana Pawła II/Katedra",
+      "type": "bus",
+      "lat": 53.132035,
+      "lon": 23.1642265
+    },
+    {
+      "id": 5940476333,
+      "name": "pl. Jana Pawła II/Pałac Branickich",
+      "type": "bus",
+      "lat": 53.1318372,
+      "lon": 23.1659488
+    },
+    {
+      "id": 11873934877,
+      "name": "pl. Niepodległości/Kościół Św. Rocha",
+      "type": "bus",
+      "lat": 53.1349854,
+      "lon": 23.1466363
+    },
+    {
+      "id": 11307682520,
+      "name": "Łomżyńska/Młynowa",
+      "type": "bus",
+      "lat": 53.126597,
+      "lon": 23.1378348
+    },
+    {
+      "id": 11879104626,
+      "name": "Św. Jerzego/Dubois",
+      "type": "bus",
+      "lat": 53.1070152,
+      "lon": 23.124
+    },
+    {
+      "id": 11942475731,
+      "name": "Św. Jerzego/Dubois",
+      "type": "bus",
+      "lat": 53.1072163,
+      "lon": 23.1259066
+    },
+    {
+      "id": 6834177687,
+      "name": "Św. Jerzego/Paderewskiego",
+      "type": "bus",
+      "lat": 53.1065147,
+      "lon": 23.1225466
+    },
+    {
+      "id": 11881539000,
+      "name": "Św. Jerzego/Żeromskiego NŻ",
+      "type": "bus",
+      "lat": 53.1080403,
+      "lon": 23.1289143
+    },
+    {
+      "id": 5477868625,
+      "name": "Św. Krzysztofa/Kościół NŻ",
+      "type": "bus",
+      "lat": 53.1694904,
+      "lon": 23.1114918
+    },
+    {
+      "id": 5708354348,
+      "name": "Św. Ojca Pio/Białowieska NŻ",
+      "type": "bus",
+      "lat": 53.118346,
+      "lon": 23.1677685
+    },
+    {
+      "id": 5145406947,
+      "name": "Św. Ojca Pio/Podleśna",
+      "type": "bus",
+      "lat": 53.1199436,
+      "lon": 23.173013
+    },
+    {
+      "id": 5060152969,
+      "name": "Świętojańska/Akademicka",
+      "type": "bus",
+      "lat": 53.1255116,
+      "lon": 23.1676014
+    },
+    {
+      "id": 3819629053,
+      "name": "Świętojańska/Galeria Alfa",
+      "type": "bus",
+      "lat": 53.1257696,
+      "lon": 23.168501
+    },
+    {
+      "id": 3642112073,
+      "name": "Świętokrzyska/Antoniukowska",
+      "type": "bus",
+      "lat": 53.1444309,
+      "lon": 23.1334234
+    },
+    {
+      "id": 5708354373,
+      "name": "Świętokrzyska/Gen. Hallera NŻ",
+      "type": "bus",
+      "lat": 53.1505998,
+      "lon": 23.1375603
+    },
+    {
+      "id": 11932685748,
+      "name": "Świętokrzyska/Gen. Maczka NŻ",
+      "type": "bus",
+      "lat": 53.1587185,
+      "lon": 23.1408395
+    },
+    {
+      "id": 5145406928,
+      "name": "Świętokrzyska/Ogród Działkowy I NŻ",
+      "type": "bus",
+      "lat": 53.1477418,
+      "lon": 23.1373002
+    },
+    {
+      "id": 5145406927,
+      "name": "Świętokrzyska/Ogród Działkowy II NŻ",
+      "type": "bus",
+      "lat": 53.151384,
+      "lon": 23.1382097
+    },
+    {
+      "id": 3642112056,
+      "name": "Świętokrzyska/Orzechowa NŻ",
+      "type": "bus",
+      "lat": 53.155499,
+      "lon": 23.1393254
+    },
+    {
+      "id": 11932685746,
+      "name": "Świętokrzyska/Orzechowa NŻ",
+      "type": "bus",
+      "lat": 53.1563432,
+      "lon": 23.1402872
+    },
+    {
+      "id": 3642112027,
+      "name": "Świętokrzyska/Sopoćki NŻ",
+      "type": "bus",
+      "lat": 53.1468264,
+      "lon": 23.1358352
+    },
+    {
+      "id": 11862248111,
+      "name": "Żeromskiego/Cerkiew Św. Jerzego",
+      "type": "bus",
+      "lat": 53.1102422,
+      "lon": 23.1307972
+    },
+    {
+      "id": 6834170384,
+      "name": "Żeromskiego/Pułaskiego",
+      "type": "bus",
+      "lat": 53.1101438,
+      "lon": 23.1312561
+    },
+    {
+      "id": 277454638,
+      "name": "Żeromskiego/Transportowa",
+      "type": "bus",
+      "lat": 53.1131059,
+      "lon": 23.1299327
+    },
+    {
+      "id": 3000011324,
+      "name": "Żurawia/Borsucza NŻ",
+      "type": "bus",
+      "lat": 53.1076762,
+      "lon": 23.192288
+    },
+    {
+      "id": 5145030176,
+      "name": "Żyzna/Pętla",
+      "type": "bus",
+      "lat": 53.1526899,
+      "lon": 23.2016911
+    },
+    {
+      "id": 3298971170,
+      "name": "Białystok",
+      "type": "train",
+      "lat": 53.1336211,
+      "lon": 23.1354375
+    },
+    {
+      "id": 2180237960,
+      "name": "Białystok Bacieczki",
+      "type": "train",
+      "lat": 53.1505228,
+      "lon": 23.0719921
+    },
+    {
+      "id": 415415713,
+      "name": "Białystok Fabryczny",
+      "type": "train",
+      "lat": 53.1405223,
+      "lon": 23.1841933
+    },
+    {
+      "id": 6405268487,
+      "name": "Białystok Nowe Miasto",
+      "type": "train",
+      "lat": 53.106445,
+      "lon": 23.1137082
+    },
+    {
+      "id": 2181050811,
+      "name": "Białystok Stadion",
+      "type": "train",
+      "lat": 53.0978043,
+      "lon": 23.1295416
+    },
+    {
+      "id": 442591962,
+      "name": "Białystok Starosielce",
+      "type": "train",
+      "lat": 53.1211871,
+      "lon": 23.0867818
+    },
+    {
+      "id": 10842123367,
+      "name": "Białystok Zielone Wzgórza",
+      "type": "train",
+      "lat": 53.1154997,
+      "lon": 23.1030091
+    }
+  ]
+}

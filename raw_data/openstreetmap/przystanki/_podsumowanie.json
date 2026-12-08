@@ -1,0 +1,23 @@
+{
+  "Radom": {
+    "total": 645,
+    "bus": 638,
+    "train": 7
+  },
+  "Bialystok": {
+    "total": 759,
+    "bus": 752,
+    "train": 7
+  },
+  "Rzeszow": {
+    "total": 200,
+    "bus": 187,
+    "train": 13
+  },
+  "Czestochowa": {
+    "total": 647,
+    "bus": 528,
+    "train": 5,
+    "tram": 114
+  }
+}

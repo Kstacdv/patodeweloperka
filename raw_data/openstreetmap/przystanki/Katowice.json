@@ -1,0 +1,5655 @@
+{
+  "city": "Katowice",
+  "osm_name": "Katowice",
+  "stops": [
+    {
+      "id": 7073583672,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2593335,
+      "lon": 19.0103854
+    },
+    {
+      "id": 7073583687,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2591859,
+      "lon": 19.0098724
+    },
+    {
+      "id": 7073583695,
+      "name": null,
+      "type": "bus",
+      "lat": 50.259299,
+      "lon": 19.009679
+    },
+    {
+      "id": 8039770117,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2595074,
+      "lon": 19.0095289
+    },
+    {
+      "id": 8039770121,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2594295,
+      "lon": 19.0096585
+    },
+    {
+      "id": 8039770122,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2593722,
+      "lon": 19.0097565
+    },
+    {
+      "id": 8039770123,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2592867,
+      "lon": 19.0099086
+    },
+    {
+      "id": 8039770125,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2594015,
+      "lon": 19.010068
+    },
+    {
+      "id": 8039770126,
+      "name": null,
+      "type": "bus",
+      "lat": 50.259318,
+      "lon": 19.0101991
+    },
+    {
+      "id": 8039770127,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2592631,
+      "lon": 19.010305
+    },
+    {
+      "id": 8039770128,
+      "name": null,
+      "type": "bus",
+      "lat": 50.259213,
+      "lon": 19.0100302
+    },
+    {
+      "id": 8039770129,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2591546,
+      "lon": 19.0101315
+    },
+    {
+      "id": 8039770130,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2590855,
+      "lon": 19.0102554
+    },
+    {
+      "id": 9006265847,
+      "name": null,
+      "type": "bus",
+      "lat": 50.259427,
+      "lon": 19.0102246
+    },
+    {
+      "id": 9006265848,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2595408,
+      "lon": 19.0100252
+    },
+    {
+      "id": 9006265849,
+      "name": null,
+      "type": "bus",
+      "lat": 50.259091,
+      "lon": 19.0100349
+    },
+    {
+      "id": 11076034137,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2594821,
+      "lon": 19.0099229
+    },
+    {
+      "id": 11076034139,
+      "name": null,
+      "type": "bus",
+      "lat": 50.259538,
+      "lon": 19.009848
+    },
+    {
+      "id": 11076034142,
+      "name": null,
+      "type": "bus",
+      "lat": 50.2596069,
+      "lon": 19.0096912
+    },
+    {
+      "id": 1568958009,
+      "name": "Bogucice Cmentarz",
+      "type": "bus",
+      "lat": 50.272407,
+      "lon": 19.0475764
+    },
+    {
+      "id": 2134152215,
+      "name": "Bogucice Cmentarz",
+      "type": "bus",
+      "lat": 50.2723039,
+      "lon": 19.0469392
+    },
+    {
+      "id": 11084083673,
+      "name": "Bogucice Kościół",
+      "type": "bus",
+      "lat": 50.2695493,
+      "lon": 19.036584
+    },
+    {
+      "id": 13140736744,
+      "name": "Bogucice Kościół",
+      "type": "bus",
+      "lat": 50.2693043,
+      "lon": 19.0360808
+    },
+    {
+      "id": 11093742427,
+      "name": "Bogucice Markiefki",
+      "type": "bus",
+      "lat": 50.2653323,
+      "lon": 19.0414683
+    },
+    {
+      "id": 13140736720,
+      "name": "Bogucice Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2633025,
+      "lon": 19.0450867
+    },
+    {
+      "id": 2122656314,
+      "name": "Bogucice Wróblewskiego",
+      "type": "bus",
+      "lat": 50.26675,
+      "lon": 19.0424967
+    },
+    {
+      "id": 12180975990,
+      "name": "Borki Korczaka",
+      "type": "bus",
+      "lat": 50.2778531,
+      "lon": 19.0896068
+    },
+    {
+      "id": 12180975992,
+      "name": "Borki Korczaka",
+      "type": "bus",
+      "lat": 50.2781848,
+      "lon": 19.0895702
+    },
+    {
+      "id": 8230570241,
+      "name": "Borki Pętla",
+      "type": "bus",
+      "lat": 50.2787491,
+      "lon": 19.095051
+    },
+    {
+      "id": 13186786876,
+      "name": "Brynów Centrum Przesiadkowe",
+      "type": "bus",
+      "lat": 50.2270182,
+      "lon": 18.9945524
+    },
+    {
+      "id": 13186786878,
+      "name": "Brynów Centrum Przesiadkowe",
+      "type": "bus",
+      "lat": 50.2271127,
+      "lon": 18.9953712
+    },
+    {
+      "id": 13143399514,
+      "name": "Brynów Dworska",
+      "type": "bus",
+      "lat": 50.2342295,
+      "lon": 18.9960061
+    },
+    {
+      "id": 13143399515,
+      "name": "Brynów Dworska",
+      "type": "bus",
+      "lat": 50.2326833,
+      "lon": 18.9955139
+    },
+    {
+      "id": 13143399520,
+      "name": "Brynów Dziewięciu z Wujka",
+      "type": "bus",
+      "lat": 50.2398469,
+      "lon": 18.9893621
+    },
+    {
+      "id": 13143399521,
+      "name": "Brynów Dziewięciu z Wujka",
+      "type": "bus",
+      "lat": 50.2401595,
+      "lon": 18.9896956
+    },
+    {
+      "id": 12959343083,
+      "name": "Brynów Gawronów",
+      "type": "bus",
+      "lat": 50.2375258,
+      "lon": 19.0042352
+    },
+    {
+      "id": 12959343084,
+      "name": "Brynów Gawronów",
+      "type": "bus",
+      "lat": 50.2373724,
+      "lon": 19.0041583
+    },
+    {
+      "id": 12959343085,
+      "name": "Brynów Gawronów Kościół",
+      "type": "bus",
+      "lat": 50.2368972,
+      "lon": 19.008806
+    },
+    {
+      "id": 12959343086,
+      "name": "Brynów Gawronów Kościół",
+      "type": "bus",
+      "lat": 50.2368282,
+      "lon": 19.0071975
+    },
+    {
+      "id": 13143399524,
+      "name": "Brynów Kopalnia Wujek",
+      "type": "bus",
+      "lat": 50.2414144,
+      "lon": 18.9880318
+    },
+    {
+      "id": 13143399528,
+      "name": "Brynów Kopalnia Wujek",
+      "type": "bus",
+      "lat": 50.241308,
+      "lon": 18.9872584
+    },
+    {
+      "id": 12959343092,
+      "name": "Brynów Kościuszki",
+      "type": "bus",
+      "lat": 50.2273673,
+      "lon": 18.9929811
+    },
+    {
+      "id": 12959343087,
+      "name": "Brynów Mikołowska Szkoła",
+      "type": "bus",
+      "lat": 50.2450052,
+      "lon": 18.996445
+    },
+    {
+      "id": 12959343088,
+      "name": "Brynów Mikołowska Szkoła",
+      "type": "bus",
+      "lat": 50.2442166,
+      "lon": 18.9967996
+    },
+    {
+      "id": 10106924910,
+      "name": "Brynów Orkana",
+      "type": "bus",
+      "lat": 50.231458,
+      "lon": 18.9886641
+    },
+    {
+      "id": 10106924912,
+      "name": "Brynów Orkana",
+      "type": "bus",
+      "lat": 50.231275,
+      "lon": 18.9892944
+    },
+    {
+      "id": 13186786816,
+      "name": "Brynów Rzepakowa",
+      "type": "bus",
+      "lat": 50.2229474,
+      "lon": 18.9938688
+    },
+    {
+      "id": 13186786817,
+      "name": "Brynów Rzepakowa",
+      "type": "bus",
+      "lat": 50.2229503,
+      "lon": 18.9941144
+    },
+    {
+      "id": 13143399522,
+      "name": "Brynów Różyckiego",
+      "type": "bus",
+      "lat": 50.2383832,
+      "lon": 18.9943872
+    },
+    {
+      "id": 13143399523,
+      "name": "Brynów Różyckiego",
+      "type": "bus",
+      "lat": 50.2392848,
+      "lon": 18.9946458
+    },
+    {
+      "id": 12312479968,
+      "name": "Brynów W. Pola",
+      "type": "bus",
+      "lat": 50.2423416,
+      "lon": 18.9844992
+    },
+    {
+      "id": 12959343089,
+      "name": "Brynów W. Pola",
+      "type": "bus",
+      "lat": 50.2426732,
+      "lon": 18.9835873
+    },
+    {
+      "id": 2130995674,
+      "name": "Burowiec",
+      "type": "bus",
+      "lat": 50.2682577,
+      "lon": 19.0792435
+    },
+    {
+      "id": 14027067850,
+      "name": "Burowiec",
+      "type": "bus",
+      "lat": 50.268427,
+      "lon": 19.0798857
+    },
+    {
+      "id": 14027067853,
+      "name": "Burowiec",
+      "type": "bus",
+      "lat": 50.2690192,
+      "lon": 19.080264
+    },
+    {
+      "id": 14027067856,
+      "name": "Burowiec",
+      "type": "bus",
+      "lat": 50.2690504,
+      "lon": 19.080501
+    },
+    {
+      "id": 14212103249,
+      "name": "Burowiec Kutza",
+      "type": "bus",
+      "lat": 50.2735846,
+      "lon": 19.0850081
+    },
+    {
+      "id": 14212103250,
+      "name": "Burowiec Kutza",
+      "type": "bus",
+      "lat": 50.2735063,
+      "lon": 19.0860968
+    },
+    {
+      "id": 14228545771,
+      "name": "Burowiec Siewna",
+      "type": "bus",
+      "lat": 50.268304,
+      "lon": 19.0838336
+    },
+    {
+      "id": 14228545772,
+      "name": "Burowiec Siewna",
+      "type": "bus",
+      "lat": 50.2684379,
+      "lon": 19.0840352
+    },
+    {
+      "id": 2131003133,
+      "name": "Burowiec Szkoła",
+      "type": "bus",
+      "lat": 50.2732226,
+      "lon": 19.0725435
+    },
+    {
+      "id": 2153323719,
+      "name": "Burowiec Szkoła",
+      "type": "bus",
+      "lat": 50.2730998,
+      "lon": 19.072981
+    },
+    {
+      "id": 12180975987,
+      "name": "Burowiec Szpital",
+      "type": "bus",
+      "lat": 50.2710327,
+      "lon": 19.0858681
+    },
+    {
+      "id": 12180975988,
+      "name": "Burowiec Szpital",
+      "type": "bus",
+      "lat": 50.2719381,
+      "lon": 19.0864706
+    },
+    {
+      "id": 13647755340,
+      "name": "Burowiec Wieża Ciśnień",
+      "type": "bus",
+      "lat": 50.2734214,
+      "lon": 19.087778
+    },
+    {
+      "id": 13647755341,
+      "name": "Burowiec Wieża Ciśnień",
+      "type": "bus",
+      "lat": 50.273448,
+      "lon": 19.0875425
+    },
+    {
+      "id": 2305360781,
+      "name": "Carrefour",
+      "type": "bus",
+      "lat": 50.268831,
+      "lon": 19.0624088
+    },
+    {
+      "id": 9822589024,
+      "name": "Dąb Huta Baildon",
+      "type": "bus",
+      "lat": 50.2677813,
+      "lon": 19.0103132
+    },
+    {
+      "id": 9822589029,
+      "name": "Dąb Huta Baildon",
+      "type": "bus",
+      "lat": 50.2673818,
+      "lon": 19.0092589
+    },
+    {
+      "id": 1901961858,
+      "name": "Dąb Kościół",
+      "type": "bus",
+      "lat": 50.2714881,
+      "lon": 18.9940275
+    },
+    {
+      "id": 10156982610,
+      "name": "Dąb Kościół",
+      "type": "bus",
+      "lat": 50.2706728,
+      "lon": 18.9955593
+    },
+    {
+      "id": 10755837712,
+      "name": "Dąb Kościół",
+      "type": "bus",
+      "lat": 50.2713863,
+      "lon": 18.9968773
+    },
+    {
+      "id": 9775695825,
+      "name": "Dąb Krzyżowa",
+      "type": "bus",
+      "lat": 50.2795474,
+      "lon": 19.0056332
+    },
+    {
+      "id": 9775695828,
+      "name": "Dąb Krzyżowa",
+      "type": "bus",
+      "lat": 50.2793896,
+      "lon": 19.0052668
+    },
+    {
+      "id": 3951497772,
+      "name": "Dąb Silesia Business Park",
+      "type": "bus",
+      "lat": 50.2697637,
+      "lon": 18.999594
+    },
+    {
+      "id": 11036991620,
+      "name": "Dąb Silesia City Center",
+      "type": "bus",
+      "lat": 50.2711865,
+      "lon": 19.0062579
+    },
+    {
+      "id": 9972321702,
+      "name": "Dąb Szkoła",
+      "type": "bus",
+      "lat": 50.2752163,
+      "lon": 19.0005925
+    },
+    {
+      "id": 9972321703,
+      "name": "Dąb Szkoła",
+      "type": "bus",
+      "lat": 50.274284,
+      "lon": 18.9996322
+    },
+    {
+      "id": 2035101000,
+      "name": "Dąb Widok",
+      "type": "bus",
+      "lat": 50.2703163,
+      "lon": 19.0153634
+    },
+    {
+      "id": 2036580618,
+      "name": "Dąb Widok",
+      "type": "bus",
+      "lat": 50.2710626,
+      "lon": 19.0158974
+    },
+    {
+      "id": 13585218347,
+      "name": "Dąbrówka Mała Centrum Handlowe",
+      "type": "bus",
+      "lat": 50.2678813,
+      "lon": 19.0573149
+    },
+    {
+      "id": 14219301044,
+      "name": "Dąbrówka Mała Centrum Handlowe",
+      "type": "bus",
+      "lat": 50.2698857,
+      "lon": 19.0595522
+    },
+    {
+      "id": 4003428091,
+      "name": "Dąbrówka Mała Cmentarz [nż]",
+      "type": "bus",
+      "lat": 50.2763938,
+      "lon": 19.0643858
+    },
+    {
+      "id": 14219301027,
+      "name": "Dąbrówka Mała Dytrycha",
+      "type": "bus",
+      "lat": 50.2794763,
+      "lon": 19.0786953
+    },
+    {
+      "id": 14219301043,
+      "name": "Dąbrówka Mała Dytrycha",
+      "type": "bus",
+      "lat": 50.2795932,
+      "lon": 19.0788055
+    },
+    {
+      "id": 1890412159,
+      "name": "Dąbrówka Mała Grzegorzka",
+      "type": "bus",
+      "lat": 50.2799195,
+      "lon": 19.066381
+    },
+    {
+      "id": 1888600478,
+      "name": "Dąbrówka Mała Kościół",
+      "type": "bus",
+      "lat": 50.2764068,
+      "lon": 19.0694204
+    },
+    {
+      "id": 1568958016,
+      "name": "Dąbrówka Mała Le Ronda",
+      "type": "bus",
+      "lat": 50.2742905,
+      "lon": 19.0566222
+    },
+    {
+      "id": 2112823015,
+      "name": "Dąbrówka Mała Le Ronda",
+      "type": "bus",
+      "lat": 50.2746191,
+      "lon": 19.0578276
+    },
+    {
+      "id": 2153349390,
+      "name": "Dąbrówka Mała Milowicka [nż]",
+      "type": "bus",
+      "lat": 50.2854924,
+      "lon": 19.0715427
+    },
+    {
+      "id": 3400915009,
+      "name": "Dąbrówka Mała Milowicka [nż]",
+      "type": "bus",
+      "lat": 50.286027,
+      "lon": 19.0714368
+    },
+    {
+      "id": 14219301025,
+      "name": "Dąbrówka Mała Nowosam",
+      "type": "bus",
+      "lat": 50.2801013,
+      "lon": 19.0818604
+    },
+    {
+      "id": 14219301003,
+      "name": "Dąbrówka Mała Nowosam nż",
+      "type": "bus",
+      "lat": 50.2790515,
+      "lon": 19.0817109
+    },
+    {
+      "id": 1568958021,
+      "name": "Dąbrówka Mała Oczyszczalnia [nż]",
+      "type": "bus",
+      "lat": 50.2826053,
+      "lon": 19.0711782
+    },
+    {
+      "id": 2153344060,
+      "name": "Dąbrówka Mała Oczyszczalnia [nż]",
+      "type": "bus",
+      "lat": 50.2829218,
+      "lon": 19.0713768
+    },
+    {
+      "id": 9975259099,
+      "name": "Dąbrówka Mała Ośrodek Zdrowia",
+      "type": "bus",
+      "lat": 50.276976,
+      "lon": 19.0672719
+    },
+    {
+      "id": 14219301045,
+      "name": "Dąbrówka Mała Pawilon Agata",
+      "type": "bus",
+      "lat": 50.2679844,
+      "lon": 19.0552638
+    },
+    {
+      "id": 1896572094,
+      "name": "Dąbrówka Mała Pitery",
+      "type": "bus",
+      "lat": 50.2772977,
+      "lon": 19.0655647
+    },
+    {
+      "id": 1568958030,
+      "name": "Dąbrówka Mała Pod Młynem",
+      "type": "bus",
+      "lat": 50.2780583,
+      "lon": 19.0697881
+    },
+    {
+      "id": 1598756178,
+      "name": "Dąbrówka Mała Pod Młynem",
+      "type": "bus",
+      "lat": 50.2793248,
+      "lon": 19.0685676
+    },
+    {
+      "id": 2153320558,
+      "name": "Dąbrówka Mała Pod Młynem",
+      "type": "bus",
+      "lat": 50.2798494,
+      "lon": 19.0678123
+    },
+    {
+      "id": 14219285699,
+      "name": "Dąbrówka Mała Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2735582,
+      "lon": 19.070041
+    },
+    {
+      "id": 14219285700,
+      "name": "Dąbrówka Mała Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2757316,
+      "lon": 19.0729134
+    },
+    {
+      "id": 2153335357,
+      "name": "Dąbrówka Mała Spółdzielnia [nż]",
+      "type": "bus",
+      "lat": 50.2817387,
+      "lon": 19.0649112
+    },
+    {
+      "id": 14052559074,
+      "name": "Dąbrówka Mała Spółdzielnia [nż]",
+      "type": "bus",
+      "lat": 50.2814434,
+      "lon": 19.0654971
+    },
+    {
+      "id": 3209232561,
+      "name": "Dąbrówka Mała Wiertnicza [nż]",
+      "type": "bus",
+      "lat": 50.2724647,
+      "lon": 19.0546982
+    },
+    {
+      "id": 9687535570,
+      "name": "Dąbrówka Mała Wiertnicza [nż]",
+      "type": "bus",
+      "lat": 50.2734588,
+      "lon": 19.0525999
+    },
+    {
+      "id": 1517782239,
+      "name": "Dąbrówka Mała Zespół Szkół",
+      "type": "bus",
+      "lat": 50.2733427,
+      "lon": 19.062272
+    },
+    {
+      "id": 1517782245,
+      "name": "Dąbrówka Mała Zespół Szkół",
+      "type": "bus",
+      "lat": 50.2734069,
+      "lon": 19.0624223
+    },
+    {
+      "id": 1598756180,
+      "name": "Dąbrówka Mała Żwirowa [nż]",
+      "type": "bus",
+      "lat": 50.2855828,
+      "lon": 19.0602432
+    },
+    {
+      "id": 2153341413,
+      "name": "Dąbrówka Mała Żwirowa [nż]",
+      "type": "bus",
+      "lat": 50.2858542,
+      "lon": 19.0598354
+    },
+    {
+      "id": 2135993067,
+      "name": "Dąbrówka Mała Żyzna [nż]",
+      "type": "bus",
+      "lat": 50.2790899,
+      "lon": 19.0747765
+    },
+    {
+      "id": 2135993068,
+      "name": "Dąbrówka Mała Żyzna [nż]",
+      "type": "bus",
+      "lat": 50.2789804,
+      "lon": 19.074477
+    },
+    {
+      "id": 12959343090,
+      "name": "Giszowiec Adama",
+      "type": "bus",
+      "lat": 50.2195788,
+      "lon": 19.0716021
+    },
+    {
+      "id": 12959343091,
+      "name": "Giszowiec Adama",
+      "type": "bus",
+      "lat": 50.2193321,
+      "lon": 19.0728068
+    },
+    {
+      "id": 11514516657,
+      "name": "Giszowiec Gościnna",
+      "type": "bus",
+      "lat": 50.2243786,
+      "lon": 19.0680728
+    },
+    {
+      "id": 13947972438,
+      "name": "Giszowiec Górniczego Stanu",
+      "type": "bus",
+      "lat": 50.2170529,
+      "lon": 19.0597736
+    },
+    {
+      "id": 13947972439,
+      "name": "Giszowiec Górniczego Stanu",
+      "type": "bus",
+      "lat": 50.2181348,
+      "lon": 19.0604903
+    },
+    {
+      "id": 29574038,
+      "name": "Giszowiec Karolinki",
+      "type": "bus",
+      "lat": 50.2267089,
+      "lon": 19.0566072
+    },
+    {
+      "id": 10180883188,
+      "name": "Giszowiec Karolinki",
+      "type": "bus",
+      "lat": 50.226992,
+      "lon": 19.0555837
+    },
+    {
+      "id": 10180883190,
+      "name": "Giszowiec Karolinki",
+      "type": "bus",
+      "lat": 50.227181,
+      "lon": 19.055563
+    },
+    {
+      "id": 10180883193,
+      "name": "Giszowiec Karolinki",
+      "type": "bus",
+      "lat": 50.2278022,
+      "lon": 19.0559582
+    },
+    {
+      "id": 12688434515,
+      "name": "Giszowiec Karolinki",
+      "type": "bus",
+      "lat": 50.2266817,
+      "lon": 19.0562683
+    },
+    {
+      "id": 12297826209,
+      "name": "Giszowiec Kolista Pętla",
+      "type": "bus",
+      "lat": 50.2286934,
+      "lon": 19.0599075
+    },
+    {
+      "id": 9177634211,
+      "name": "Giszowiec Kolista Stacja Paliw",
+      "type": "bus",
+      "lat": 50.2254927,
+      "lon": 19.0614738
+    },
+    {
+      "id": 10180883184,
+      "name": "Giszowiec Kolista Stacja Paliw",
+      "type": "bus",
+      "lat": 50.2252809,
+      "lon": 19.0614603
+    },
+    {
+      "id": 13947972466,
+      "name": "Giszowiec Kopalnia Staszic",
+      "type": "bus",
+      "lat": 50.2245677,
+      "lon": 19.0490647
+    },
+    {
+      "id": 10132174545,
+      "name": "Giszowiec Kosmiczna",
+      "type": "bus",
+      "lat": 50.2261501,
+      "lon": 19.0742199
+    },
+    {
+      "id": 10132174546,
+      "name": "Giszowiec Kosmiczna",
+      "type": "bus",
+      "lat": 50.2261269,
+      "lon": 19.0743856
+    },
+    {
+      "id": 13947989014,
+      "name": "Giszowiec Kościół",
+      "type": "bus",
+      "lat": 50.2241287,
+      "lon": 19.0633452
+    },
+    {
+      "id": 13947989015,
+      "name": "Giszowiec Kościół",
+      "type": "bus",
+      "lat": 50.2242097,
+      "lon": 19.0635838
+    },
+    {
+      "id": 13947989114,
+      "name": "Giszowiec Mysłowicka",
+      "type": "bus",
+      "lat": 50.2259448,
+      "lon": 19.069918
+    },
+    {
+      "id": 13947989115,
+      "name": "Giszowiec Mysłowicka",
+      "type": "bus",
+      "lat": 50.2265702,
+      "lon": 19.0687541
+    },
+    {
+      "id": 10083469287,
+      "name": "Giszowiec Osiedle",
+      "type": "bus",
+      "lat": 50.2233649,
+      "lon": 19.0581525
+    },
+    {
+      "id": 10083469292,
+      "name": "Giszowiec Osiedle",
+      "type": "bus",
+      "lat": 50.224032,
+      "lon": 19.0586517
+    },
+    {
+      "id": 13947989066,
+      "name": "Giszowiec Przyjazna",
+      "type": "bus",
+      "lat": 50.2220092,
+      "lon": 19.0702173
+    },
+    {
+      "id": 13947989069,
+      "name": "Giszowiec Przyjazna",
+      "type": "bus",
+      "lat": 50.2215789,
+      "lon": 19.0704505
+    },
+    {
+      "id": 13947989018,
+      "name": "Giszowiec Radosna",
+      "type": "bus",
+      "lat": 50.2232278,
+      "lon": 19.0665311
+    },
+    {
+      "id": 13947989021,
+      "name": "Giszowiec Radosna",
+      "type": "bus",
+      "lat": 50.2233841,
+      "lon": 19.0669713
+    },
+    {
+      "id": 12803985539,
+      "name": "Giszowiec Szyb Roździeński",
+      "type": "bus",
+      "lat": 50.2221088,
+      "lon": 19.0756496
+    },
+    {
+      "id": 12803985540,
+      "name": "Giszowiec Szyb Roździeński",
+      "type": "bus",
+      "lat": 50.2226878,
+      "lon": 19.0756477
+    },
+    {
+      "id": 10080721760,
+      "name": "Janów Leśnego Potoku",
+      "type": "bus",
+      "lat": 50.2421548,
+      "lon": 19.0928548
+    },
+    {
+      "id": 10080721763,
+      "name": "Janów Leśnego Potoku",
+      "type": "bus",
+      "lat": 50.242258,
+      "lon": 19.092927
+    },
+    {
+      "id": 4844486422,
+      "name": "Janów Lwowska Szkoła",
+      "type": "bus",
+      "lat": 50.2477955,
+      "lon": 19.0893752
+    },
+    {
+      "id": 4933399105,
+      "name": "Janów Lwowska Szkoła",
+      "type": "bus",
+      "lat": 50.2478534,
+      "lon": 19.0899602
+    },
+    {
+      "id": 14085826853,
+      "name": "Janów Osiedle",
+      "type": "bus",
+      "lat": 50.2401126,
+      "lon": 19.0931026
+    },
+    {
+      "id": 14085826854,
+      "name": "Janów Osiedle",
+      "type": "bus",
+      "lat": 50.2395749,
+      "lon": 19.0931552
+    },
+    {
+      "id": 2154417943,
+      "name": "Janów Oswobodzenia Cmentarna",
+      "type": "bus",
+      "lat": 50.2447922,
+      "lon": 19.0938505
+    },
+    {
+      "id": 3666121396,
+      "name": "Janów Oswobodzenia Cmentarna",
+      "type": "bus",
+      "lat": 50.2447091,
+      "lon": 19.0937474
+    },
+    {
+      "id": 14085826899,
+      "name": "Janów Ośrodek Bolina",
+      "type": "bus",
+      "lat": 50.2318813,
+      "lon": 19.0863642
+    },
+    {
+      "id": 14085826529,
+      "name": "Janów Spółdzielnia Inwalidów",
+      "type": "bus",
+      "lat": 50.2462204,
+      "lon": 19.0864568
+    },
+    {
+      "id": 14085826530,
+      "name": "Janów Spółdzielnia Inwalidów",
+      "type": "bus",
+      "lat": 50.2462024,
+      "lon": 19.0861994
+    },
+    {
+      "id": 10301980604,
+      "name": "Janów Strumienna",
+      "type": "bus",
+      "lat": 50.2354333,
+      "lon": 19.0912268
+    },
+    {
+      "id": 10301980605,
+      "name": "Janów Strumienna",
+      "type": "bus",
+      "lat": 50.2353108,
+      "lon": 19.0912236
+    },
+    {
+      "id": 14085826851,
+      "name": "Janów Zamkowa",
+      "type": "bus",
+      "lat": 50.2419106,
+      "lon": 19.0893383
+    },
+    {
+      "id": 14085826852,
+      "name": "Janów Zamkowa",
+      "type": "bus",
+      "lat": 50.242245,
+      "lon": 19.0890036
+    },
+    {
+      "id": 13975549176,
+      "name": "Janów Zamkowa Skwer",
+      "type": "bus",
+      "lat": 50.2439006,
+      "lon": 19.0853001
+    },
+    {
+      "id": 13975549187,
+      "name": "Janów Zamkowa Skwer",
+      "type": "bus",
+      "lat": 50.2444451,
+      "lon": 19.0851185
+    },
+    {
+      "id": 13975549195,
+      "name": "Janów Zamkowa Skwer",
+      "type": "bus",
+      "lat": 50.2437303,
+      "lon": 19.0865513
+    },
+    {
+      "id": 9950222133,
+      "name": "Józefowiec Cmentarz",
+      "type": "bus",
+      "lat": 50.2764204,
+      "lon": 19.0154791
+    },
+    {
+      "id": 9950222138,
+      "name": "Józefowiec Cmentarz",
+      "type": "bus",
+      "lat": 50.2762301,
+      "lon": 19.0162854
+    },
+    {
+      "id": 9786984276,
+      "name": "Józefowiec Jabłoniowa",
+      "type": "bus",
+      "lat": 50.2746911,
+      "lon": 19.0097214
+    },
+    {
+      "id": 9786984277,
+      "name": "Józefowiec Jabłoniowa",
+      "type": "bus",
+      "lat": 50.2749125,
+      "lon": 19.0089986
+    },
+    {
+      "id": 9776685953,
+      "name": "Józefowiec Liceum",
+      "type": "bus",
+      "lat": 50.2791735,
+      "lon": 19.0157367
+    },
+    {
+      "id": 9776685954,
+      "name": "Józefowiec Liceum",
+      "type": "bus",
+      "lat": 50.2790389,
+      "lon": 19.0160066
+    },
+    {
+      "id": 9785176815,
+      "name": "Józefowiec Osiedle",
+      "type": "bus",
+      "lat": 50.2811288,
+      "lon": 19.0098457
+    },
+    {
+      "id": 9785176816,
+      "name": "Józefowiec Osiedle",
+      "type": "bus",
+      "lat": 50.2812755,
+      "lon": 19.0100427
+    },
+    {
+      "id": 13819013392,
+      "name": "Józefowiec Szczecińska nż",
+      "type": "bus",
+      "lat": 50.2794801,
+      "lon": 19.0141528
+    },
+    {
+      "id": 13819013393,
+      "name": "Józefowiec Szczecińska nż",
+      "type": "bus",
+      "lat": 50.2795668,
+      "lon": 19.0140013
+    },
+    {
+      "id": 10068995891,
+      "name": "Józefowiec Szpital",
+      "type": "bus",
+      "lat": 50.2841639,
+      "lon": 19.0137107
+    },
+    {
+      "id": 10068995899,
+      "name": "Józefowiec Szpital",
+      "type": "bus",
+      "lat": 50.2849384,
+      "lon": 19.012966
+    },
+    {
+      "id": 9777895836,
+      "name": "Józefowiec Ściegiennego",
+      "type": "bus",
+      "lat": 50.2780412,
+      "lon": 19.0089358
+    },
+    {
+      "id": 9777895841,
+      "name": "Józefowiec Ściegiennego",
+      "type": "bus",
+      "lat": 50.277424,
+      "lon": 19.0086082
+    },
+    {
+      "id": 9777895842,
+      "name": "Józefowiec Ściegiennego",
+      "type": "bus",
+      "lat": 50.2776105,
+      "lon": 19.0084443
+    },
+    {
+      "id": 11987109747,
+      "name": "Józefowiec Ściegiennego",
+      "type": "bus",
+      "lat": 50.278032,
+      "lon": 19.0071676
+    },
+    {
+      "id": 12466650833,
+      "name": "Katowice AWF",
+      "type": "bus",
+      "lat": 50.2510829,
+      "lon": 19.0044165
+    },
+    {
+      "id": 12466650834,
+      "name": "Katowice AWF",
+      "type": "bus",
+      "lat": 50.2513832,
+      "lon": 19.0046164
+    },
+    {
+      "id": 14138441603,
+      "name": "Katowice Akademia Muzyczna",
+      "type": "bus",
+      "lat": 50.2555754,
+      "lon": 19.0298014
+    },
+    {
+      "id": 2134868497,
+      "name": "Katowice Aleja Korfantego",
+      "type": "bus",
+      "lat": 50.2622475,
+      "lon": 19.0230887
+    },
+    {
+      "id": 14256314655,
+      "name": "Katowice Aleja Korfantego",
+      "type": "bus",
+      "lat": 50.2613609,
+      "lon": 19.0221976
+    },
+    {
+      "id": 13367523861,
+      "name": "Katowice Andrzeja Dworzec",
+      "type": "bus",
+      "lat": 50.2565028,
+      "lon": 19.0147657
+    },
+    {
+      "id": 13367523862,
+      "name": "Katowice Andrzeja Dworzec",
+      "type": "bus",
+      "lat": 50.2562622,
+      "lon": 19.0160225
+    },
+    {
+      "id": 13305109327,
+      "name": "Katowice Arena",
+      "type": "bus",
+      "lat": 50.2510233,
+      "lon": 18.9813728
+    },
+    {
+      "id": 13305109328,
+      "name": "Katowice Arena",
+      "type": "bus",
+      "lat": 50.2509788,
+      "lon": 18.9816822
+    },
+    {
+      "id": 12917357500,
+      "name": "Katowice Arena Parking",
+      "type": "bus",
+      "lat": 50.254151,
+      "lon": 18.972915
+    },
+    {
+      "id": 12747715825,
+      "name": "Katowice Bonifraterska",
+      "type": "bus",
+      "lat": 50.267531,
+      "lon": 19.0353841
+    },
+    {
+      "id": 12747715826,
+      "name": "Katowice Bonifraterska",
+      "type": "bus",
+      "lat": 50.2673866,
+      "lon": 19.0356348
+    },
+    {
+      "id": 2146741978,
+      "name": "Katowice Ceglana Szpital Kliniczny",
+      "type": "bus",
+      "lat": 50.2434622,
+      "lon": 19.0151634
+    },
+    {
+      "id": 9950222158,
+      "name": "Katowice Chorzowska",
+      "type": "bus",
+      "lat": 50.2668285,
+      "lon": 19.0198306
+    },
+    {
+      "id": 9950222159,
+      "name": "Katowice Chorzowska",
+      "type": "bus",
+      "lat": 50.2661093,
+      "lon": 19.0190536
+    },
+    {
+      "id": 9950222162,
+      "name": "Katowice Chorzowska",
+      "type": "bus",
+      "lat": 50.26534,
+      "lon": 19.0178852
+    },
+    {
+      "id": 13030962984,
+      "name": "Katowice Cmentarz Komunalny",
+      "type": "bus",
+      "lat": 50.246616,
+      "lon": 19.0509201
+    },
+    {
+      "id": 13030962985,
+      "name": "Katowice Cmentarz Komunalny",
+      "type": "bus",
+      "lat": 50.246669,
+      "lon": 19.0507622
+    },
+    {
+      "id": 12385230989,
+      "name": "Katowice Cmentarz komunalny",
+      "type": "bus",
+      "lat": 50.2444198,
+      "lon": 19.0520705
+    },
+    {
+      "id": 14138334022,
+      "name": "Katowice Dworzec",
+      "type": "bus",
+      "lat": 50.2584954,
+      "lon": 19.0168593
+    },
+    {
+      "id": 14138334023,
+      "name": "Katowice Dworzec",
+      "type": "bus",
+      "lat": 50.2584698,
+      "lon": 19.0171821
+    },
+    {
+      "id": 14138334024,
+      "name": "Katowice Dworzec",
+      "type": "bus",
+      "lat": 50.2584436,
+      "lon": 19.0175056
+    },
+    {
+      "id": 14138334025,
+      "name": "Katowice Dworzec",
+      "type": "bus",
+      "lat": 50.2584196,
+      "lon": 19.0178288
+    },
+    {
+      "id": 14138334026,
+      "name": "Katowice Dworzec",
+      "type": "bus",
+      "lat": 50.2583922,
+      "lon": 19.018148
+    },
+    {
+      "id": 14138334027,
+      "name": "Katowice Dworzec",
+      "type": "bus",
+      "lat": 50.2583384,
+      "lon": 19.0181374
+    },
+    {
+      "id": 14138334028,
+      "name": "Katowice Dworzec",
+      "type": "bus",
+      "lat": 50.2583655,
+      "lon": 19.0178169
+    },
+    {
+      "id": 14138334029,
+      "name": "Katowice Dworzec",
+      "type": "bus",
+      "lat": 50.2583912,
+      "lon": 19.0174952
+    },
+    {
+      "id": 14138334030,
+      "name": "Katowice Dworzec",
+      "type": "bus",
+      "lat": 50.2584178,
+      "lon": 19.0171715
+    },
+    {
+      "id": 14138334031,
+      "name": "Katowice Dworzec",
+      "type": "bus",
+      "lat": 50.2584433,
+      "lon": 19.016851
+    },
+    {
+      "id": 2315479163,
+      "name": "Katowice Dąbrówki",
+      "type": "bus",
+      "lat": 50.2618758,
+      "lon": 19.008789
+    },
+    {
+      "id": 13375519479,
+      "name": "Katowice Dąbrówki",
+      "type": "bus",
+      "lat": 50.2619866,
+      "lon": 19.0088809
+    },
+    {
+      "id": 14193420486,
+      "name": "Katowice Fabryka Porcelany",
+      "type": "bus",
+      "lat": 50.2541446,
+      "lon": 19.0613738
+    },
+    {
+      "id": 12466564357,
+      "name": "Katowice Francuska",
+      "type": "bus",
+      "lat": 50.253111,
+      "lon": 19.0270305
+    },
+    {
+      "id": 9998650005,
+      "name": "Katowice Francuska Sąd",
+      "type": "bus",
+      "lat": 50.2508683,
+      "lon": 19.0263767
+    },
+    {
+      "id": 9996923516,
+      "name": "Katowice Francuska WORD",
+      "type": "bus",
+      "lat": 50.2439092,
+      "lon": 19.0246025
+    },
+    {
+      "id": 9996923519,
+      "name": "Katowice Francuska WORD",
+      "type": "bus",
+      "lat": 50.2443453,
+      "lon": 19.0245136
+    },
+    {
+      "id": 12987250179,
+      "name": "Katowice Green Park",
+      "type": "bus",
+      "lat": 50.2547103,
+      "lon": 19.0474228
+    },
+    {
+      "id": 12987261732,
+      "name": "Katowice Hutnicza",
+      "type": "bus",
+      "lat": 50.2522366,
+      "lon": 19.0562529
+    },
+    {
+      "id": 10004035149,
+      "name": "Katowice Jagiellońska",
+      "type": "bus",
+      "lat": 50.2540284,
+      "lon": 19.0238877
+    },
+    {
+      "id": 9998635174,
+      "name": "Katowice Komenda Policji",
+      "type": "bus",
+      "lat": 50.2466159,
+      "lon": 19.0255009
+    },
+    {
+      "id": 9998635176,
+      "name": "Katowice Komenda Policji",
+      "type": "bus",
+      "lat": 50.2471716,
+      "lon": 19.025905
+    },
+    {
+      "id": 12466643577,
+      "name": "Katowice Kopernika Dworzec",
+      "type": "bus",
+      "lat": 50.255011,
+      "lon": 19.0144388
+    },
+    {
+      "id": 9993854837,
+      "name": "Katowice Meteorologów",
+      "type": "bus",
+      "lat": 50.2413306,
+      "lon": 19.0171342
+    },
+    {
+      "id": 9993854848,
+      "name": "Katowice Meteorologów",
+      "type": "bus",
+      "lat": 50.2419695,
+      "lon": 19.0181942
+    },
+    {
+      "id": 10727517858,
+      "name": "Katowice Mickiewicza",
+      "type": "bus",
+      "lat": 50.2610257,
+      "lon": 19.018961
+    },
+    {
+      "id": 10727517859,
+      "name": "Katowice Mickiewicza",
+      "type": "bus",
+      "lat": 50.260877,
+      "lon": 19.0192819
+    },
+    {
+      "id": 12747715821,
+      "name": "Katowice Mickiewicza Biurowce",
+      "type": "bus",
+      "lat": 50.2636823,
+      "lon": 19.0124281
+    },
+    {
+      "id": 12747715822,
+      "name": "Katowice Mickiewicza Biurowce",
+      "type": "bus",
+      "lat": 50.2636987,
+      "lon": 19.012706
+    },
+    {
+      "id": 12466653195,
+      "name": "Katowice Mikołowska",
+      "type": "bus",
+      "lat": 50.2528101,
+      "lon": 19.0089734
+    },
+    {
+      "id": 12466653196,
+      "name": "Katowice Mikołowska",
+      "type": "bus",
+      "lat": 50.2545951,
+      "lon": 19.0103455
+    },
+    {
+      "id": 12466641329,
+      "name": "Katowice Mikołowska Sąd",
+      "type": "bus",
+      "lat": 50.2567846,
+      "lon": 19.0131996
+    },
+    {
+      "id": 12396522525,
+      "name": "Katowice Piotra Skargi",
+      "type": "bus",
+      "lat": 50.2621618,
+      "lon": 19.0180139
+    },
+    {
+      "id": 12396522526,
+      "name": "Katowice Piotra Skargi",
+      "type": "bus",
+      "lat": 50.2620276,
+      "lon": 19.0183234
+    },
+    {
+      "id": 12396522527,
+      "name": "Katowice Piotra Skargi",
+      "type": "bus",
+      "lat": 50.2618892,
+      "lon": 19.0186515
+    },
+    {
+      "id": 12223091622,
+      "name": "Katowice Plac Miarki",
+      "type": "bus",
+      "lat": 50.2546021,
+      "lon": 19.0168002
+    },
+    {
+      "id": 12223091623,
+      "name": "Katowice Plac Miarki",
+      "type": "bus",
+      "lat": 50.2548501,
+      "lon": 19.0176514
+    },
+    {
+      "id": 12223091626,
+      "name": "Katowice Plac Miarki",
+      "type": "bus",
+      "lat": 50.2550538,
+      "lon": 19.0178176
+    },
+    {
+      "id": 12223091629,
+      "name": "Katowice Plac Miarki",
+      "type": "bus",
+      "lat": 50.254521,
+      "lon": 19.0195228
+    },
+    {
+      "id": 12511752292,
+      "name": "Katowice Plac Synagogi",
+      "type": "bus",
+      "lat": 50.2613846,
+      "lon": 19.0193786
+    },
+    {
+      "id": 13866501422,
+      "name": "Katowice Plac Wolności",
+      "type": "bus",
+      "lat": 50.2607812,
+      "lon": 19.0142529
+    },
+    {
+      "id": 13866501423,
+      "name": "Katowice Plac Wolności",
+      "type": "bus",
+      "lat": 50.2600443,
+      "lon": 19.0141161
+    },
+    {
+      "id": 13866501426,
+      "name": "Katowice Plac Wolności",
+      "type": "bus",
+      "lat": 50.260371,
+      "lon": 19.0127378
+    },
+    {
+      "id": 10080721758,
+      "name": "Katowice Porcelanowa",
+      "type": "bus",
+      "lat": 50.2509312,
+      "lon": 19.0474778
+    },
+    {
+      "id": 14193437449,
+      "name": "Katowice Porcelanowa",
+      "type": "bus",
+      "lat": 50.2522605,
+      "lon": 19.0485578
+    },
+    {
+      "id": 14193437450,
+      "name": "Katowice Porcelanowa",
+      "type": "bus",
+      "lat": 50.2496536,
+      "lon": 19.0489378
+    },
+    {
+      "id": 12987261733,
+      "name": "Katowice Porcelanowa Zakłady",
+      "type": "bus",
+      "lat": 50.2520447,
+      "lon": 19.053194
+    },
+    {
+      "id": 12987261734,
+      "name": "Katowice Porcelanowa Zakłady",
+      "type": "bus",
+      "lat": 50.2520863,
+      "lon": 19.0516298
+    },
+    {
+      "id": 14211866220,
+      "name": "Katowice Powstańców Przychodnie",
+      "type": "bus",
+      "lat": 50.2521535,
+      "lon": 19.0238373
+    },
+    {
+      "id": 2467109972,
+      "name": "Katowice Sobieskiego",
+      "type": "bus",
+      "lat": 50.2603255,
+      "lon": 19.01186
+    },
+    {
+      "id": 6342160096,
+      "name": "Katowice Sokolska",
+      "type": "bus",
+      "lat": 50.2639758,
+      "lon": 19.018063
+    },
+    {
+      "id": 9950222169,
+      "name": "Katowice Sokolska",
+      "type": "bus",
+      "lat": 50.2635885,
+      "lon": 19.0171623
+    },
+    {
+      "id": 10727517865,
+      "name": "Katowice Sokolska",
+      "type": "bus",
+      "lat": 50.2641216,
+      "lon": 19.0182351
+    },
+    {
+      "id": 10727517866,
+      "name": "Katowice Sokolska",
+      "type": "bus",
+      "lat": 50.2642712,
+      "lon": 19.0183869
+    },
+    {
+      "id": 12894862528,
+      "name": "Katowice Stadion Śląski",
+      "type": "bus",
+      "lat": 50.2868728,
+      "lon": 18.9682826
+    },
+    {
+      "id": 13140736715,
+      "name": "Katowice Strefa Kultury",
+      "type": "bus",
+      "lat": 50.2618802,
+      "lon": 19.03695
+    },
+    {
+      "id": 13140736717,
+      "name": "Katowice Strefa Kultury",
+      "type": "bus",
+      "lat": 50.2624845,
+      "lon": 19.0370134
+    },
+    {
+      "id": 13085258781,
+      "name": "Katowice Strefa Kultury Muzeum Śląskie",
+      "type": "bus",
+      "lat": 50.2631533,
+      "lon": 19.0359969
+    },
+    {
+      "id": 13085258782,
+      "name": "Katowice Strefa Kultury Muzeum Śląskie",
+      "type": "bus",
+      "lat": 50.2632269,
+      "lon": 19.035602
+    },
+    {
+      "id": 13140736747,
+      "name": "Katowice Strefa Kultury NOSPR",
+      "type": "bus",
+      "lat": 50.2631939,
+      "lon": 19.0281892
+    },
+    {
+      "id": 13140736749,
+      "name": "Katowice Strefa Kultury NOSPR",
+      "type": "bus",
+      "lat": 50.2636186,
+      "lon": 19.0278135
+    },
+    {
+      "id": 10860249165,
+      "name": "Katowice Stęślickiego",
+      "type": "bus",
+      "lat": 50.2675558,
+      "lon": 19.0132419
+    },
+    {
+      "id": 14256314654,
+      "name": "Katowice Szkolna",
+      "type": "bus",
+      "lat": 50.2587283,
+      "lon": 19.0270002
+    },
+    {
+      "id": 14138441605,
+      "name": "Katowice Szkoła Filmowa UŚ",
+      "type": "bus",
+      "lat": 50.257974,
+      "lon": 19.0307268
+    },
+    {
+      "id": 7073583702,
+      "name": "Katowice Sądowa",
+      "type": "bus",
+      "lat": 50.2594116,
+      "lon": 19.0094861
+    },
+    {
+      "id": 13866501427,
+      "name": "Katowice Sądowa",
+      "type": "bus",
+      "lat": 50.2587295,
+      "lon": 19.01109
+    },
+    {
+      "id": 13866501428,
+      "name": "Katowice Sądowa",
+      "type": "bus",
+      "lat": 50.2588291,
+      "lon": 19.0106847
+    },
+    {
+      "id": 13866501429,
+      "name": "Katowice Sądowa",
+      "type": "bus",
+      "lat": 50.2587809,
+      "lon": 19.0114252
+    },
+    {
+      "id": 13866501430,
+      "name": "Katowice Sądowa",
+      "type": "bus",
+      "lat": 50.2589483,
+      "lon": 19.011154
+    },
+    {
+      "id": 9975777660,
+      "name": "Katowice Uniwersytet Śląski",
+      "type": "bus",
+      "lat": 50.2614607,
+      "lon": 19.025643
+    },
+    {
+      "id": 13204740890,
+      "name": "Kokociniec Kijowska",
+      "type": "bus",
+      "lat": 50.236379,
+      "lon": 18.9651909
+    },
+    {
+      "id": 13204740891,
+      "name": "Kokociniec Kijowska",
+      "type": "bus",
+      "lat": 50.2363557,
+      "lon": 18.9648768
+    },
+    {
+      "id": 13204740912,
+      "name": "Kokociniec Ogrodowa",
+      "type": "bus",
+      "lat": 50.2344188,
+      "lon": 18.9550449
+    },
+    {
+      "id": 13204740913,
+      "name": "Kokociniec Ogrodowa",
+      "type": "bus",
+      "lat": 50.2348375,
+      "lon": 18.9557172
+    },
+    {
+      "id": 13204740888,
+      "name": "Kokociniec Płochy",
+      "type": "bus",
+      "lat": 50.2335961,
+      "lon": 18.9635544
+    },
+    {
+      "id": 13204740889,
+      "name": "Kokociniec Płochy",
+      "type": "bus",
+      "lat": 50.2337334,
+      "lon": 18.9634609
+    },
+    {
+      "id": 13204740898,
+      "name": "Kokociniec Wybickiego",
+      "type": "bus",
+      "lat": 50.2371205,
+      "lon": 18.9606855
+    },
+    {
+      "id": 13204740899,
+      "name": "Kokociniec Wybickiego",
+      "type": "bus",
+      "lat": 50.2375087,
+      "lon": 18.9611132
+    },
+    {
+      "id": 2143163459,
+      "name": "Kolonia Agnieszki Bytomska",
+      "type": "bus",
+      "lat": 50.2870196,
+      "lon": 19.0066698
+    },
+    {
+      "id": 11299597487,
+      "name": "Kolonia Agnieszki Bytomska",
+      "type": "bus",
+      "lat": 50.2870025,
+      "lon": 19.0065996
+    },
+    {
+      "id": 11299597512,
+      "name": "Kolonia Agnieszki Bytomska",
+      "type": "bus",
+      "lat": 50.285732,
+      "lon": 19.0069095
+    },
+    {
+      "id": 9473021206,
+      "name": "Kolonia Agnieszki Promienna",
+      "type": "bus",
+      "lat": 50.2873657,
+      "lon": 19.0076167
+    },
+    {
+      "id": 9473021207,
+      "name": "Kolonia Agnieszki Promienna",
+      "type": "bus",
+      "lat": 50.2874776,
+      "lon": 19.0075077
+    },
+    {
+      "id": 13030962982,
+      "name": "Kolonia Amandy nż",
+      "type": "bus",
+      "lat": 50.2458259,
+      "lon": 19.0604836
+    },
+    {
+      "id": 13030962983,
+      "name": "Kolonia Amandy nż",
+      "type": "bus",
+      "lat": 50.2461408,
+      "lon": 19.0623702
+    },
+    {
+      "id": 14085826666,
+      "name": "Kolonia Stawiska nż",
+      "type": "bus",
+      "lat": 50.2508064,
+      "lon": 19.1102976
+    },
+    {
+      "id": 14085826667,
+      "name": "Kolonia Stawiska nż",
+      "type": "bus",
+      "lat": 50.2506839,
+      "lon": 19.1100719
+    },
+    {
+      "id": 13968960258,
+      "name": "Kolonia Wysockiego Kulika",
+      "type": "bus",
+      "lat": 50.2362,
+      "lon": 19.0733198
+    },
+    {
+      "id": 13968960259,
+      "name": "Kolonia Wysockiego Kulika",
+      "type": "bus",
+      "lat": 50.236629,
+      "lon": 19.0741201
+    },
+    {
+      "id": 2154098528,
+      "name": "Kolonia Wysockiego Woźniaków",
+      "type": "bus",
+      "lat": 50.2342037,
+      "lon": 19.0699145
+    },
+    {
+      "id": 13975512752,
+      "name": "Kolonia Wysockiego Woźniaków",
+      "type": "bus",
+      "lat": 50.2335538,
+      "lon": 19.0682836
+    },
+    {
+      "id": 10083469278,
+      "name": "Kolonia Zuzanna [nż]",
+      "type": "bus",
+      "lat": 50.2352855,
+      "lon": 19.0547576
+    },
+    {
+      "id": 10083469279,
+      "name": "Kolonia Zuzanna [nż]",
+      "type": "bus",
+      "lat": 50.2351905,
+      "lon": 19.0541468
+    },
+    {
+      "id": 11739148671,
+      "name": "Kostuchna Cmentarz",
+      "type": "bus",
+      "lat": 50.1882873,
+      "lon": 18.9888747
+    },
+    {
+      "id": 11739148672,
+      "name": "Kostuchna Cmentarz",
+      "type": "bus",
+      "lat": 50.1882886,
+      "lon": 18.9901779
+    },
+    {
+      "id": 12677304685,
+      "name": "Kostuchna Fińskie Domki",
+      "type": "bus",
+      "lat": 50.1966779,
+      "lon": 18.9790708
+    },
+    {
+      "id": 12677304686,
+      "name": "Kostuchna Fińskie Domki",
+      "type": "bus",
+      "lat": 50.1963418,
+      "lon": 18.9790837
+    },
+    {
+      "id": 12685535615,
+      "name": "Kostuchna Granica [nż]",
+      "type": "bus",
+      "lat": 50.175455,
+      "lon": 19.0158269
+    },
+    {
+      "id": 12685535616,
+      "name": "Kostuchna Granica [nż]",
+      "type": "bus",
+      "lat": 50.17517,
+      "lon": 19.016298
+    },
+    {
+      "id": 12685535607,
+      "name": "Kostuchna Kopalnia Murcki",
+      "type": "bus",
+      "lat": 50.1801311,
+      "lon": 19.0044257
+    },
+    {
+      "id": 12685535608,
+      "name": "Kostuchna Kopalnia Murcki",
+      "type": "bus",
+      "lat": 50.1799484,
+      "lon": 19.0044159
+    },
+    {
+      "id": 12685535603,
+      "name": "Kostuchna Kościół",
+      "type": "bus",
+      "lat": 50.1883583,
+      "lon": 18.9918929
+    },
+    {
+      "id": 12685535604,
+      "name": "Kostuchna Kościół",
+      "type": "bus",
+      "lat": 50.1884334,
+      "lon": 18.9921472
+    },
+    {
+      "id": 11547976965,
+      "name": "Kostuchna Migdałowców",
+      "type": "bus",
+      "lat": 50.1887114,
+      "lon": 18.9819656
+    },
+    {
+      "id": 11547976966,
+      "name": "Kostuchna Migdałowców",
+      "type": "bus",
+      "lat": 50.1888094,
+      "lon": 18.9821751
+    },
+    {
+      "id": 12685535605,
+      "name": "Kostuchna Osiedle",
+      "type": "bus",
+      "lat": 50.1838802,
+      "lon": 18.9974566
+    },
+    {
+      "id": 12685535606,
+      "name": "Kostuchna Osiedle",
+      "type": "bus",
+      "lat": 50.1830169,
+      "lon": 18.9991022
+    },
+    {
+      "id": 11547976961,
+      "name": "Kostuchna Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.1938968,
+      "lon": 18.9813279
+    },
+    {
+      "id": 11547976962,
+      "name": "Kostuchna Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.1937152,
+      "lon": 18.9817888
+    },
+    {
+      "id": 12147627988,
+      "name": "Kostuchna Stabika",
+      "type": "bus",
+      "lat": 50.1923762,
+      "lon": 18.9731188
+    },
+    {
+      "id": 12147627989,
+      "name": "Kostuchna Stabika",
+      "type": "bus",
+      "lat": 50.1921617,
+      "lon": 18.9699352
+    },
+    {
+      "id": 11739148675,
+      "name": "Kostuchna Szarych Szeregów",
+      "type": "bus",
+      "lat": 50.1934225,
+      "lon": 18.9910177
+    },
+    {
+      "id": 11739148676,
+      "name": "Kostuchna Szarych Szeregów",
+      "type": "bus",
+      "lat": 50.193626,
+      "lon": 18.9905329
+    },
+    {
+      "id": 11740886705,
+      "name": "Kostuchna Szkoła",
+      "type": "bus",
+      "lat": 50.1875111,
+      "lon": 18.9950036
+    },
+    {
+      "id": 12685535609,
+      "name": "Kostuchna Zakłady",
+      "type": "bus",
+      "lat": 50.1773423,
+      "lon": 19.0128851
+    },
+    {
+      "id": 12685535610,
+      "name": "Kostuchna Zakłady",
+      "type": "bus",
+      "lat": 50.1777647,
+      "lon": 19.0120561
+    },
+    {
+      "id": 1594624377,
+      "name": "Koszutka GIG",
+      "type": "bus",
+      "lat": 50.2711162,
+      "lon": 19.024764
+    },
+    {
+      "id": 9950222143,
+      "name": "Koszutka Iłłakowiczówny",
+      "type": "bus",
+      "lat": 50.2748185,
+      "lon": 19.022034
+    },
+    {
+      "id": 9950222144,
+      "name": "Koszutka Iłłakowiczówny",
+      "type": "bus",
+      "lat": 50.2747442,
+      "lon": 19.0222481
+    },
+    {
+      "id": 10731668010,
+      "name": "Koszutka Katowicka",
+      "type": "bus",
+      "lat": 50.2699726,
+      "lon": 19.0266014
+    },
+    {
+      "id": 10731668013,
+      "name": "Koszutka Katowicka",
+      "type": "bus",
+      "lat": 50.2698443,
+      "lon": 19.0263366
+    },
+    {
+      "id": 9950222157,
+      "name": "Koszutka Kino Kosmos",
+      "type": "bus",
+      "lat": 50.268419,
+      "lon": 19.0196526
+    },
+    {
+      "id": 9950222151,
+      "name": "Koszutka Kościół",
+      "type": "bus",
+      "lat": 50.2717195,
+      "lon": 19.0189797
+    },
+    {
+      "id": 9950222155,
+      "name": "Koszutka Kościół",
+      "type": "bus",
+      "lat": 50.2718262,
+      "lon": 19.0179033
+    },
+    {
+      "id": 9975134814,
+      "name": "Koszutka Kościół",
+      "type": "bus",
+      "lat": 50.2713725,
+      "lon": 19.0203499
+    },
+    {
+      "id": 10728412149,
+      "name": "Koszutka Morcinka",
+      "type": "bus",
+      "lat": 50.2681688,
+      "lon": 19.02121
+    },
+    {
+      "id": 1596066468,
+      "name": "Koszutka Słoneczna",
+      "type": "bus",
+      "lat": 50.2739729,
+      "lon": 19.0239678
+    },
+    {
+      "id": 13204740925,
+      "name": "Ligota Akademiki",
+      "type": "bus",
+      "lat": 50.218064,
+      "lon": 18.9585978
+    },
+    {
+      "id": 13204740941,
+      "name": "Ligota Akademiki",
+      "type": "bus",
+      "lat": 50.2180017,
+      "lon": 18.9579965
+    },
+    {
+      "id": 13204740923,
+      "name": "Ligota Bronisławy",
+      "type": "bus",
+      "lat": 50.220976,
+      "lon": 18.9595578
+    },
+    {
+      "id": 13204740924,
+      "name": "Ligota Bronisławy",
+      "type": "bus",
+      "lat": 50.2202895,
+      "lon": 18.9600525
+    },
+    {
+      "id": 9864054499,
+      "name": "Ligota Dom Kultury [nż]",
+      "type": "bus",
+      "lat": 50.2278728,
+      "lon": 18.9743726
+    },
+    {
+      "id": 9913220814,
+      "name": "Ligota Dworzec PKP",
+      "type": "bus",
+      "lat": 50.2262056,
+      "lon": 18.97648
+    },
+    {
+      "id": 9913220815,
+      "name": "Ligota Dworzec PKP",
+      "type": "bus",
+      "lat": 50.2261087,
+      "lon": 18.976656
+    },
+    {
+      "id": 10834487626,
+      "name": "Ligota Franciszkańska",
+      "type": "bus",
+      "lat": 50.2279732,
+      "lon": 18.9704791
+    },
+    {
+      "id": 12959343093,
+      "name": "Ligota Kiepury",
+      "type": "bus",
+      "lat": 50.2267663,
+      "lon": 18.9918494
+    },
+    {
+      "id": 13186786872,
+      "name": "Ligota Kiepury",
+      "type": "bus",
+      "lat": 50.2267357,
+      "lon": 18.9896826
+    },
+    {
+      "id": 13204740841,
+      "name": "Ligota Kolejowa",
+      "type": "bus",
+      "lat": 50.2272053,
+      "lon": 18.9784725
+    },
+    {
+      "id": 13186786811,
+      "name": "Ligota Kolejowa LIBERO",
+      "type": "bus",
+      "lat": 50.2232729,
+      "lon": 18.9852579
+    },
+    {
+      "id": 13186786814,
+      "name": "Ligota Kolejowa LIBERO",
+      "type": "bus",
+      "lat": 50.2230634,
+      "lon": 18.9854178
+    },
+    {
+      "id": 9913250221,
+      "name": "Ligota Kłodnicka",
+      "type": "bus",
+      "lat": 50.2277658,
+      "lon": 18.9796298
+    },
+    {
+      "id": 13186786815,
+      "name": "Ligota LIBERO",
+      "type": "bus",
+      "lat": 50.2241397,
+      "lon": 18.9900419
+    },
+    {
+      "id": 2137145050,
+      "name": "Ligota Medyków",
+      "type": "bus",
+      "lat": 50.227144,
+      "lon": 18.9602052
+    },
+    {
+      "id": 13204740875,
+      "name": "Ligota Medyków",
+      "type": "bus",
+      "lat": 50.2265773,
+      "lon": 18.9584524
+    },
+    {
+      "id": 13204740883,
+      "name": "Ligota Medyków",
+      "type": "bus",
+      "lat": 50.2278606,
+      "lon": 18.9600593
+    },
+    {
+      "id": 10840466614,
+      "name": "Ligota Ośrodek Zdrowia",
+      "type": "bus",
+      "lat": 50.2298106,
+      "lon": 18.970913
+    },
+    {
+      "id": 10840466615,
+      "name": "Ligota Ośrodek Zdrowia",
+      "type": "bus",
+      "lat": 50.2300881,
+      "lon": 18.9715535
+    },
+    {
+      "id": 2588092881,
+      "name": "Ligota Panewnicka",
+      "type": "bus",
+      "lat": 50.2254873,
+      "lon": 18.968024
+    },
+    {
+      "id": 13204740838,
+      "name": "Ligota Panewnicka",
+      "type": "bus",
+      "lat": 50.2256795,
+      "lon": 18.9700756
+    },
+    {
+      "id": 13204740833,
+      "name": "Ligota Poleska",
+      "type": "bus",
+      "lat": 50.223136,
+      "lon": 18.969244
+    },
+    {
+      "id": 13204740836,
+      "name": "Ligota Poleska",
+      "type": "bus",
+      "lat": 50.2230184,
+      "lon": 18.9697898
+    },
+    {
+      "id": 13204740837,
+      "name": "Ligota Poleska",
+      "type": "bus",
+      "lat": 50.2243521,
+      "lon": 18.9696617
+    },
+    {
+      "id": 9954925396,
+      "name": "Ligota Rzeszótki",
+      "type": "bus",
+      "lat": 50.2274092,
+      "lon": 18.9819705
+    },
+    {
+      "id": 12949388604,
+      "name": "Ligota Szpital",
+      "type": "bus",
+      "lat": 50.2247615,
+      "lon": 18.9576695
+    },
+    {
+      "id": 12949388605,
+      "name": "Ligota Szpital",
+      "type": "bus",
+      "lat": 50.2244597,
+      "lon": 18.9578925
+    },
+    {
+      "id": 13204740856,
+      "name": "Ligota Wileńska",
+      "type": "bus",
+      "lat": 50.2232951,
+      "lon": 18.9643864
+    },
+    {
+      "id": 13204740867,
+      "name": "Ligota Wileńska",
+      "type": "bus",
+      "lat": 50.2251544,
+      "lon": 18.9649859
+    },
+    {
+      "id": 7325208932,
+      "name": "Ligota Zadole",
+      "type": "bus",
+      "lat": 50.219587,
+      "lon": 18.9743604
+    },
+    {
+      "id": 13204740942,
+      "name": "Ligota Śląska Pętla",
+      "type": "bus",
+      "lat": 50.2117948,
+      "lon": 18.9576394
+    },
+    {
+      "id": 12459815356,
+      "name": "Muchowiec 73 Pułku Piechoty nż",
+      "type": "bus",
+      "lat": 50.2270087,
+      "lon": 19.0278137
+    },
+    {
+      "id": 12459815357,
+      "name": "Muchowiec 73 Pułku Piechoty nż",
+      "type": "bus",
+      "lat": 50.2271359,
+      "lon": 19.0279698
+    },
+    {
+      "id": 13030962989,
+      "name": "Muchowiec Droga do Lotniska",
+      "type": "bus",
+      "lat": 50.2408657,
+      "lon": 19.0248812
+    },
+    {
+      "id": 13030962990,
+      "name": "Muchowiec Droga do Lotniska",
+      "type": "bus",
+      "lat": 50.2409718,
+      "lon": 19.0251817
+    },
+    {
+      "id": 13030962988,
+      "name": "Muchowiec Korty Pętla",
+      "type": "bus",
+      "lat": 50.2302204,
+      "lon": 19.0263589
+    },
+    {
+      "id": 13030962986,
+      "name": "Muchowiec Park",
+      "type": "bus",
+      "lat": 50.2347552,
+      "lon": 19.0260812
+    },
+    {
+      "id": 13030962987,
+      "name": "Muchowiec Park",
+      "type": "bus",
+      "lat": 50.234979,
+      "lon": 19.0263334
+    },
+    {
+      "id": 13046457627,
+      "name": "Murcki Bielska",
+      "type": "bus",
+      "lat": 50.1983107,
+      "lon": 19.0454198
+    },
+    {
+      "id": 13046457628,
+      "name": "Murcki Bielska",
+      "type": "bus",
+      "lat": 50.1977083,
+      "lon": 19.0453687
+    },
+    {
+      "id": 13046457706,
+      "name": "Murcki Cegielnia [nż]",
+      "type": "bus",
+      "lat": 50.2043124,
+      "lon": 19.0183947
+    },
+    {
+      "id": 13046457707,
+      "name": "Murcki Cegielnia [nż]",
+      "type": "bus",
+      "lat": 50.2043835,
+      "lon": 19.0184441
+    },
+    {
+      "id": 13046457698,
+      "name": "Murcki Cmentarz [nż]",
+      "type": "bus",
+      "lat": 50.2061008,
+      "lon": 19.0421629
+    },
+    {
+      "id": 13046449496,
+      "name": "Murcki Dolina Murckowska [nż]",
+      "type": "bus",
+      "lat": 50.1999718,
+      "lon": 19.0523253
+    },
+    {
+      "id": 13046457724,
+      "name": "Murcki Kołodzieja",
+      "type": "bus",
+      "lat": 50.1933931,
+      "lon": 19.0380749
+    },
+    {
+      "id": 13046457725,
+      "name": "Murcki Kołodzieja",
+      "type": "bus",
+      "lat": 50.1934571,
+      "lon": 19.037882
+    },
+    {
+      "id": 13046449429,
+      "name": "Murcki Leśników [nż]",
+      "type": "bus",
+      "lat": 50.1874633,
+      "lon": 19.038394
+    },
+    {
+      "id": 13046449430,
+      "name": "Murcki Leśników [nż]",
+      "type": "bus",
+      "lat": 50.1865638,
+      "lon": 19.0370252
+    },
+    {
+      "id": 13046457690,
+      "name": "Murcki Osiedle",
+      "type": "bus",
+      "lat": 50.2039459,
+      "lon": 19.0428696
+    },
+    {
+      "id": 13046457691,
+      "name": "Murcki Osiedle",
+      "type": "bus",
+      "lat": 50.2037536,
+      "lon": 19.0431344
+    },
+    {
+      "id": 13046457701,
+      "name": "Murcki PKP",
+      "type": "bus",
+      "lat": 50.2021667,
+      "lon": 19.0240434
+    },
+    {
+      "id": 13046457649,
+      "name": "Murcki Rynek",
+      "type": "bus",
+      "lat": 50.1979627,
+      "lon": 19.0432521
+    },
+    {
+      "id": 13046457650,
+      "name": "Murcki Szebesty [nż]",
+      "type": "bus",
+      "lat": 50.2040939,
+      "lon": 19.0477803
+    },
+    {
+      "id": 12688434513,
+      "name": "Murcki Szyb Stanisław",
+      "type": "bus",
+      "lat": 50.2064829,
+      "lon": 19.0418787
+    },
+    {
+      "id": 12688434514,
+      "name": "Murcki Szyb Stanisław",
+      "type": "bus",
+      "lat": 50.2069267,
+      "lon": 19.0418232
+    },
+    {
+      "id": 13046457709,
+      "name": "Murcki Tartaczna [nż]",
+      "type": "bus",
+      "lat": 50.1941552,
+      "lon": 19.0336519
+    },
+    {
+      "id": 13046457710,
+      "name": "Murcki Tartaczna [nż]",
+      "type": "bus",
+      "lat": 50.1940998,
+      "lon": 19.0335859
+    },
+    {
+      "id": 13046457620,
+      "name": "Murcki Wiadukt [nż]",
+      "type": "bus",
+      "lat": 50.1991874,
+      "lon": 19.0544344
+    },
+    {
+      "id": 13046457621,
+      "name": "Murcki Wiadukt [nż]",
+      "type": "bus",
+      "lat": 50.1995248,
+      "lon": 19.0553281
+    },
+    {
+      "id": 13046449474,
+      "name": "Murcki Wzgórze Wandy",
+      "type": "bus",
+      "lat": 50.1950067,
+      "lon": 19.0455303
+    },
+    {
+      "id": 13046449475,
+      "name": "Murcki Wzgórze Wandy",
+      "type": "bus",
+      "lat": 50.1924945,
+      "lon": 19.0423941
+    },
+    {
+      "id": 13975549172,
+      "name": "Nikiszowiec Kościół",
+      "type": "bus",
+      "lat": 50.2436507,
+      "lon": 19.0817502
+    },
+    {
+      "id": 13975549173,
+      "name": "Nikiszowiec Kościół",
+      "type": "bus",
+      "lat": 50.2436246,
+      "lon": 19.0822488
+    },
+    {
+      "id": 13308691437,
+      "name": "Nikiszowiec Lodowisko",
+      "type": "bus",
+      "lat": 50.2449204,
+      "lon": 19.0819738
+    },
+    {
+      "id": 13975549174,
+      "name": "Nikiszowiec Szpital",
+      "type": "bus",
+      "lat": 50.2460189,
+      "lon": 19.0799123
+    },
+    {
+      "id": 13975549175,
+      "name": "Nikiszowiec Szpital",
+      "type": "bus",
+      "lat": 50.2460168,
+      "lon": 19.0801816
+    },
+    {
+      "id": 13968960260,
+      "name": "Nikiszowiec Szyb Pułaski",
+      "type": "bus",
+      "lat": 50.2407303,
+      "lon": 19.0784819
+    },
+    {
+      "id": 13968960261,
+      "name": "Nikiszowiec Szyb Pułaski",
+      "type": "bus",
+      "lat": 50.2406699,
+      "lon": 19.0782209
+    },
+    {
+      "id": 14085826589,
+      "name": "Nikiszowiec Szyb Wilson",
+      "type": "bus",
+      "lat": 50.2499935,
+      "lon": 19.0820817
+    },
+    {
+      "id": 14085826590,
+      "name": "Nikiszowiec Szyb Wilson",
+      "type": "bus",
+      "lat": 50.2499909,
+      "lon": 19.0817991
+    },
+    {
+      "id": 13030962980,
+      "name": "Nowy Nikiszowiec",
+      "type": "bus",
+      "lat": 50.2475989,
+      "lon": 19.0731408
+    },
+    {
+      "id": 13030962981,
+      "name": "Nowy Nikiszowiec",
+      "type": "bus",
+      "lat": 50.2476078,
+      "lon": 19.0745294
+    },
+    {
+      "id": 11809126442,
+      "name": "Obroki Droga do MPGK [nż]",
+      "type": "bus",
+      "lat": 50.2677288,
+      "lon": 18.9613216
+    },
+    {
+      "id": 11809126443,
+      "name": "Obroki Droga do MPGK [nż]",
+      "type": "bus",
+      "lat": 50.2676657,
+      "lon": 18.9610666
+    },
+    {
+      "id": 10235672292,
+      "name": "Obroki Dulęby",
+      "type": "bus",
+      "lat": 50.2671649,
+      "lon": 18.9677497
+    },
+    {
+      "id": 10235672293,
+      "name": "Obroki Dulęby",
+      "type": "bus",
+      "lat": 50.2670638,
+      "lon": 18.9676208
+    },
+    {
+      "id": 10992500787,
+      "name": "Obroki Elkop",
+      "type": "bus",
+      "lat": 50.2670751,
+      "lon": 18.9552783
+    },
+    {
+      "id": 11773869185,
+      "name": "Obroki Elkop",
+      "type": "bus",
+      "lat": 50.2672257,
+      "lon": 18.9554767
+    },
+    {
+      "id": 10992338285,
+      "name": "Obroki Hale Targowe",
+      "type": "bus",
+      "lat": 50.2682142,
+      "lon": 18.9595497
+    },
+    {
+      "id": 10992338286,
+      "name": "Obroki Hale Targowe",
+      "type": "bus",
+      "lat": 50.2681105,
+      "lon": 18.9586099
+    },
+    {
+      "id": 11773935067,
+      "name": "Obroki MPGK",
+      "type": "bus",
+      "lat": 50.2660666,
+      "lon": 18.9605927
+    },
+    {
+      "id": 11809126440,
+      "name": "Obroki MPGK",
+      "type": "bus",
+      "lat": 50.2651996,
+      "lon": 18.9610708
+    },
+    {
+      "id": 12064611582,
+      "name": "Ochojec Jaworowa",
+      "type": "bus",
+      "lat": 50.2111723,
+      "lon": 18.9920197
+    },
+    {
+      "id": 12064611583,
+      "name": "Ochojec Jaworowa",
+      "type": "bus",
+      "lat": 50.2111888,
+      "lon": 18.9914052
+    },
+    {
+      "id": 2134893941,
+      "name": "Ochojec Lechicka",
+      "type": "bus",
+      "lat": 50.2186633,
+      "lon": 18.9838901
+    },
+    {
+      "id": 13186786743,
+      "name": "Ochojec Lechicka",
+      "type": "bus",
+      "lat": 50.2187931,
+      "lon": 18.9835379
+    },
+    {
+      "id": 12064611572,
+      "name": "Ochojec Poprzeczna",
+      "type": "bus",
+      "lat": 50.2102904,
+      "lon": 18.9874178
+    },
+    {
+      "id": 12064611573,
+      "name": "Ochojec Poprzeczna",
+      "type": "bus",
+      "lat": 50.2101974,
+      "lon": 18.9866305
+    },
+    {
+      "id": 2142401428,
+      "name": "Ochojec Sadowa",
+      "type": "bus",
+      "lat": 50.2158722,
+      "lon": 18.9901028
+    },
+    {
+      "id": 2142401434,
+      "name": "Ochojec Sadowa",
+      "type": "bus",
+      "lat": 50.2161388,
+      "lon": 18.9898069
+    },
+    {
+      "id": 12064594559,
+      "name": "Ochojec Spółdzielczości",
+      "type": "bus",
+      "lat": 50.2089432,
+      "lon": 18.9893702
+    },
+    {
+      "id": 12064594560,
+      "name": "Ochojec Spółdzielczości",
+      "type": "bus",
+      "lat": 50.2099047,
+      "lon": 18.9896009
+    },
+    {
+      "id": 2142323571,
+      "name": "Ochojec Szpital",
+      "type": "bus",
+      "lat": 50.2119415,
+      "lon": 18.9993825
+    },
+    {
+      "id": 2130382241,
+      "name": "Ochojec Wapienna",
+      "type": "bus",
+      "lat": 50.2210284,
+      "lon": 18.989796
+    },
+    {
+      "id": 2130382244,
+      "name": "Ochojec Wapienna",
+      "type": "bus",
+      "lat": 50.2215577,
+      "lon": 18.9891871
+    },
+    {
+      "id": 12593777818,
+      "name": "Ochojec Ziołowa",
+      "type": "bus",
+      "lat": 50.2122192,
+      "lon": 18.9866318
+    },
+    {
+      "id": 12593777821,
+      "name": "Ochojec Ziołowa",
+      "type": "bus",
+      "lat": 50.2132121,
+      "lon": 18.9885734
+    },
+    {
+      "id": 12593777822,
+      "name": "Ochojec Ziołowa",
+      "type": "bus",
+      "lat": 50.2128683,
+      "lon": 18.989131
+    },
+    {
+      "id": 12466562260,
+      "name": "Os. Paderewskiego Kościół",
+      "type": "bus",
+      "lat": 50.2535739,
+      "lon": 19.0346417
+    },
+    {
+      "id": 2282772382,
+      "name": "Osiedle Kukuczki DL Center Point",
+      "type": "bus",
+      "lat": 50.2666341,
+      "lon": 19.0466639
+    },
+    {
+      "id": 9687535572,
+      "name": "Osiedle Kukuczki DL Center Point",
+      "type": "bus",
+      "lat": 50.2666561,
+      "lon": 19.0465856
+    },
+    {
+      "id": 3162988285,
+      "name": "Osiedle Kukuczki Lubuska",
+      "type": "bus",
+      "lat": 50.2683206,
+      "lon": 19.0509294
+    },
+    {
+      "id": 320558174,
+      "name": "Osiedle Kukuczki Podhalańska",
+      "type": "bus",
+      "lat": 50.2718764,
+      "lon": 19.0489339
+    },
+    {
+      "id": 2135965718,
+      "name": "Osiedle Kukuczki Podhalańska",
+      "type": "bus",
+      "lat": 50.2705667,
+      "lon": 19.0496019
+    },
+    {
+      "id": 2282775727,
+      "name": "Osiedle Kukuczki Sandomierska",
+      "type": "bus",
+      "lat": 50.2695593,
+      "lon": 19.0435964
+    },
+    {
+      "id": 12593777831,
+      "name": "Osiedle Odrodzenia Bażantów",
+      "type": "bus",
+      "lat": 50.2014141,
+      "lon": 18.9894796
+    },
+    {
+      "id": 12593777829,
+      "name": "Osiedle Odrodzenia Kościół",
+      "type": "bus",
+      "lat": 50.203094,
+      "lon": 18.9840821
+    },
+    {
+      "id": 12593777830,
+      "name": "Osiedle Odrodzenia Kościół",
+      "type": "bus",
+      "lat": 50.2033979,
+      "lon": 18.9829218
+    },
+    {
+      "id": 12593777834,
+      "name": "Osiedle Odrodzenia Radockiego",
+      "type": "bus",
+      "lat": 50.2058953,
+      "lon": 18.9895898
+    },
+    {
+      "id": 12593777835,
+      "name": "Osiedle Odrodzenia Radockiego",
+      "type": "bus",
+      "lat": 50.2060512,
+      "lon": 18.9897374
+    },
+    {
+      "id": 12593777827,
+      "name": "Osiedle Odrodzenia Szewska",
+      "type": "bus",
+      "lat": 50.2069906,
+      "lon": 18.983819
+    },
+    {
+      "id": 12593777828,
+      "name": "Osiedle Odrodzenia Szewska",
+      "type": "bus",
+      "lat": 50.2073706,
+      "lon": 18.9840872
+    },
+    {
+      "id": 12593777832,
+      "name": "Osiedle Odrodzenia Łętowskiego",
+      "type": "bus",
+      "lat": 50.203103,
+      "lon": 18.9914023
+    },
+    {
+      "id": 12593777833,
+      "name": "Osiedle Odrodzenia Łętowskiego",
+      "type": "bus",
+      "lat": 50.2032337,
+      "lon": 18.9915456
+    },
+    {
+      "id": 12466499073,
+      "name": "Osiedle Paderewskiego Biblioteka Śląska",
+      "type": "bus",
+      "lat": 50.2508135,
+      "lon": 19.033352
+    },
+    {
+      "id": 12466499074,
+      "name": "Osiedle Paderewskiego Biblioteka Śląska",
+      "type": "bus",
+      "lat": 50.2512301,
+      "lon": 19.0320337
+    },
+    {
+      "id": 2137970538,
+      "name": "Osiedle Paderewskiego Graniczna",
+      "type": "bus",
+      "lat": 50.2473328,
+      "lon": 19.0364082
+    },
+    {
+      "id": 2137970541,
+      "name": "Osiedle Paderewskiego Graniczna",
+      "type": "bus",
+      "lat": 50.2484494,
+      "lon": 19.0341142
+    },
+    {
+      "id": 12223082918,
+      "name": "Osiedle Paderewskiego Krasińskiego",
+      "type": "bus",
+      "lat": 50.2549365,
+      "lon": 19.0389624
+    },
+    {
+      "id": 3939036178,
+      "name": "Osiedle Paderewskiego Pomnik",
+      "type": "bus",
+      "lat": 50.2452668,
+      "lon": 19.0404194
+    },
+    {
+      "id": 3939036392,
+      "name": "Osiedle Paderewskiego Pomnik",
+      "type": "bus",
+      "lat": 50.2459944,
+      "lon": 19.039121
+    },
+    {
+      "id": 12223082923,
+      "name": "Osiedle Paderewskiego Sikorskiego",
+      "type": "bus",
+      "lat": 50.25267,
+      "lon": 19.0387978
+    },
+    {
+      "id": 12305061037,
+      "name": "Osiedle Paderewskiego Trzy Stawy",
+      "type": "bus",
+      "lat": 50.2434259,
+      "lon": 19.0362008
+    },
+    {
+      "id": 12305061038,
+      "name": "Osiedle Paderewskiego Trzy Stawy",
+      "type": "bus",
+      "lat": 50.2418543,
+      "lon": 19.0350571
+    },
+    {
+      "id": 12992077581,
+      "name": "Osiedle Tysiąclecia Chrobrego",
+      "type": "bus",
+      "lat": 50.2787878,
+      "lon": 18.9712002
+    },
+    {
+      "id": 9812424967,
+      "name": "Osiedle Tysiąclecia Mieszka I",
+      "type": "bus",
+      "lat": 50.2741422,
+      "lon": 18.974517
+    },
+    {
+      "id": 9812424968,
+      "name": "Osiedle Tysiąclecia Mieszka I",
+      "type": "bus",
+      "lat": 50.2743389,
+      "lon": 18.9744944
+    },
+    {
+      "id": 10709835863,
+      "name": "Osiedle Tysiąclecia Oczyszczalnia",
+      "type": "bus",
+      "lat": 50.2803066,
+      "lon": 18.9666678
+    },
+    {
+      "id": 12992077582,
+      "name": "Osiedle Tysiąclecia Ośrodek Rehabilitacji",
+      "type": "bus",
+      "lat": 50.2838841,
+      "lon": 18.9713591
+    },
+    {
+      "id": 12992077583,
+      "name": "Osiedle Tysiąclecia Pawilon",
+      "type": "bus",
+      "lat": 50.2797737,
+      "lon": 18.9728851
+    },
+    {
+      "id": 10969763777,
+      "name": "Osiedle Tysiąclecia Piastów",
+      "type": "bus",
+      "lat": 50.273566,
+      "lon": 18.981056
+    },
+    {
+      "id": 12992077580,
+      "name": "Osiedle Tysiąclecia Piastów",
+      "type": "bus",
+      "lat": 50.2727792,
+      "lon": 18.9824831
+    },
+    {
+      "id": 12992077579,
+      "name": "Osiedle Tysiąclecia Piastów Przedszkole",
+      "type": "bus",
+      "lat": 50.2726153,
+      "lon": 18.9862974
+    },
+    {
+      "id": 10709835868,
+      "name": "Osiedle Tysiąclecia Pętla",
+      "type": "bus",
+      "lat": 50.2826449,
+      "lon": 18.963758
+    },
+    {
+      "id": 10709835869,
+      "name": "Osiedle Tysiąclecia Pętla",
+      "type": "bus",
+      "lat": 50.2825476,
+      "lon": 18.9642097
+    },
+    {
+      "id": 11773841908,
+      "name": "Osiedle Tysiąclecia Pętla",
+      "type": "bus",
+      "lat": 50.2835475,
+      "lon": 18.9640864
+    },
+    {
+      "id": 11001780461,
+      "name": "Osiedle Tysiąclecia Ułańska",
+      "type": "bus",
+      "lat": 50.2855013,
+      "lon": 18.9669385
+    },
+    {
+      "id": 10709835817,
+      "name": "Osiedle Tysiąclecia ZOO",
+      "type": "bus",
+      "lat": 50.2760107,
+      "lon": 18.9824351
+    },
+    {
+      "id": 12992077578,
+      "name": "Osiedle Tysiąclecia ZOO",
+      "type": "bus",
+      "lat": 50.2763944,
+      "lon": 18.9836473
+    },
+    {
+      "id": 9812424975,
+      "name": "Osiedle Tysiąclecia Zawiszy Czarnego",
+      "type": "bus",
+      "lat": 50.2768298,
+      "lon": 18.9763153
+    },
+    {
+      "id": 9812424978,
+      "name": "Osiedle Tysiąclecia Zawiszy Czarnego",
+      "type": "bus",
+      "lat": 50.2766238,
+      "lon": 18.9750629
+    },
+    {
+      "id": 9932710172,
+      "name": "Osiedle Witosa Centrum",
+      "type": "bus",
+      "lat": 50.2614648,
+      "lon": 18.9703588
+    },
+    {
+      "id": 9932710173,
+      "name": "Osiedle Witosa Centrum",
+      "type": "bus",
+      "lat": 50.2606759,
+      "lon": 18.9702368
+    },
+    {
+      "id": 9932710167,
+      "name": "Osiedle Witosa Dom Kultury",
+      "type": "bus",
+      "lat": 50.2603208,
+      "lon": 18.9657616
+    },
+    {
+      "id": 12959343097,
+      "name": "Osiedle Witosa Dom Kultury",
+      "type": "bus",
+      "lat": 50.2601401,
+      "lon": 18.9659567
+    },
+    {
+      "id": 10785240311,
+      "name": "Osiedle Witosa Droga Kochłowicka",
+      "type": "bus",
+      "lat": 50.2559937,
+      "lon": 18.9704842
+    },
+    {
+      "id": 10785240314,
+      "name": "Osiedle Witosa Droga Kochłowicka",
+      "type": "bus",
+      "lat": 50.256548,
+      "lon": 18.9717504
+    },
+    {
+      "id": 10785240316,
+      "name": "Osiedle Witosa Droga Kochłowicka",
+      "type": "bus",
+      "lat": 50.2566209,
+      "lon": 18.9721544
+    },
+    {
+      "id": 9938748380,
+      "name": "Osiedle Witosa Kossutha NFZ",
+      "type": "bus",
+      "lat": 50.2646604,
+      "lon": 18.9765902
+    },
+    {
+      "id": 13432963880,
+      "name": "Osiedle Witosa Kossutha NFZ",
+      "type": "bus",
+      "lat": 50.2652118,
+      "lon": 18.9773957
+    },
+    {
+      "id": 10243354677,
+      "name": "Osiedle Witosa Plac Świętego Herberta",
+      "type": "bus",
+      "lat": 50.2596961,
+      "lon": 18.9695542
+    },
+    {
+      "id": 10780670210,
+      "name": "Osiedle Witosa Rataja",
+      "type": "bus",
+      "lat": 50.2611661,
+      "lon": 18.9764289
+    },
+    {
+      "id": 10780670224,
+      "name": "Osiedle Witosa Rataja",
+      "type": "bus",
+      "lat": 50.2607155,
+      "lon": 18.9772313
+    },
+    {
+      "id": 9944581518,
+      "name": "Osiedle Witosa Sławka",
+      "type": "bus",
+      "lat": 50.2660705,
+      "lon": 18.9732394
+    },
+    {
+      "id": 9944581520,
+      "name": "Osiedle Witosa Sławka",
+      "type": "bus",
+      "lat": 50.2659959,
+      "lon": 18.9735005
+    },
+    {
+      "id": 13204740874,
+      "name": "Panewniki Bazylika",
+      "type": "bus",
+      "lat": 50.2258393,
+      "lon": 18.963074
+    },
+    {
+      "id": 2137145058,
+      "name": "Panewniki Bałtycka",
+      "type": "bus",
+      "lat": 50.2278222,
+      "lon": 18.9283145
+    },
+    {
+      "id": 13167327084,
+      "name": "Panewniki Bałtycka",
+      "type": "bus",
+      "lat": 50.2280253,
+      "lon": 18.928862
+    },
+    {
+      "id": 2137145064,
+      "name": "Panewniki Bema",
+      "type": "bus",
+      "lat": 50.2295216,
+      "lon": 18.9370156
+    },
+    {
+      "id": 13167373404,
+      "name": "Panewniki Bema",
+      "type": "bus",
+      "lat": 50.2296259,
+      "lon": 18.9367621
+    },
+    {
+      "id": 13167373408,
+      "name": "Panewniki Krucza [nż]",
+      "type": "bus",
+      "lat": 50.2310866,
+      "lon": 18.9524121
+    },
+    {
+      "id": 13167327073,
+      "name": "Panewniki Owsiana",
+      "type": "bus",
+      "lat": 50.2220101,
+      "lon": 18.9257015
+    },
+    {
+      "id": 13167327074,
+      "name": "Panewniki Owsiana",
+      "type": "bus",
+      "lat": 50.2221174,
+      "lon": 18.9255541
+    },
+    {
+      "id": 2137145054,
+      "name": "Panewniki Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2276432,
+      "lon": 18.9235629
+    },
+    {
+      "id": 13167327077,
+      "name": "Panewniki Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2271794,
+      "lon": 18.9235588
+    },
+    {
+      "id": 2137145060,
+      "name": "Panewniki Stare",
+      "type": "bus",
+      "lat": 50.2282326,
+      "lon": 18.9197332
+    },
+    {
+      "id": 2137145061,
+      "name": "Panewniki Stare",
+      "type": "bus",
+      "lat": 50.2282975,
+      "lon": 18.9188164
+    },
+    {
+      "id": 13167327082,
+      "name": "Panewniki Stare Cmentarz [nż]",
+      "type": "bus",
+      "lat": 50.2289974,
+      "lon": 18.9167929
+    },
+    {
+      "id": 13167327083,
+      "name": "Panewniki Stare Cmentarz [nż]",
+      "type": "bus",
+      "lat": 50.228867,
+      "lon": 18.9166196
+    },
+    {
+      "id": 2137145069,
+      "name": "Panewniki Szkoła",
+      "type": "bus",
+      "lat": 50.2305241,
+      "lon": 18.9500324
+    },
+    {
+      "id": 13167373407,
+      "name": "Panewniki Szkoła",
+      "type": "bus",
+      "lat": 50.2304291,
+      "lon": 18.949117
+    },
+    {
+      "id": 13167373405,
+      "name": "Panewniki Wietnamska [nż]",
+      "type": "bus",
+      "lat": 50.2296705,
+      "lon": 18.9433687
+    },
+    {
+      "id": 13167373406,
+      "name": "Panewniki Wietnamska [nż]",
+      "type": "bus",
+      "lat": 50.2298111,
+      "lon": 18.9442949
+    },
+    {
+      "id": 2137145063,
+      "name": "Panewniki Wymysłów",
+      "type": "bus",
+      "lat": 50.2287313,
+      "lon": 18.9326658
+    },
+    {
+      "id": 13167327088,
+      "name": "Panewniki Wymysłów",
+      "type": "bus",
+      "lat": 50.2289036,
+      "lon": 18.9327164
+    },
+    {
+      "id": 12593751350,
+      "name": "Park Zadole",
+      "type": "bus",
+      "lat": 50.218437,
+      "lon": 18.9687581
+    },
+    {
+      "id": 12593751351,
+      "name": "Park Zadole",
+      "type": "bus",
+      "lat": 50.2181093,
+      "lon": 18.9689506
+    },
+    {
+      "id": 12992077576,
+      "name": "Park Śląski Ogród Zoologiczny",
+      "type": "bus",
+      "lat": 50.2763278,
+      "lon": 18.9854163
+    },
+    {
+      "id": 12992077577,
+      "name": "Park Śląski Ogród Zoologiczny",
+      "type": "bus",
+      "lat": 50.2770213,
+      "lon": 18.983589
+    },
+    {
+      "id": 12663539741,
+      "name": "Piotrowice Barcelońska",
+      "type": "bus",
+      "lat": 50.2065521,
+      "lon": 18.9638279
+    },
+    {
+      "id": 12663539742,
+      "name": "Piotrowice Barcelońska",
+      "type": "bus",
+      "lat": 50.2066351,
+      "lon": 18.9649911
+    },
+    {
+      "id": 11547976957,
+      "name": "Piotrowice Bukszpanowa Kościół",
+      "type": "bus",
+      "lat": 50.1956266,
+      "lon": 18.9696153
+    },
+    {
+      "id": 11547976958,
+      "name": "Piotrowice Bukszpanowa Kościół",
+      "type": "bus",
+      "lat": 50.1955811,
+      "lon": 18.969749
+    },
+    {
+      "id": 12677304682,
+      "name": "Piotrowice Cmentarz",
+      "type": "bus",
+      "lat": 50.2013246,
+      "lon": 18.9763103
+    },
+    {
+      "id": 12677304683,
+      "name": "Piotrowice Cmentarz",
+      "type": "bus",
+      "lat": 50.2006997,
+      "lon": 18.976227
+    },
+    {
+      "id": 12677304680,
+      "name": "Piotrowice Działowa",
+      "type": "bus",
+      "lat": 50.2012374,
+      "lon": 18.9717152
+    },
+    {
+      "id": 12677304681,
+      "name": "Piotrowice Działowa",
+      "type": "bus",
+      "lat": 50.2008766,
+      "lon": 18.971565
+    },
+    {
+      "id": 12593751394,
+      "name": "Piotrowice Fabryka Maszyn",
+      "type": "bus",
+      "lat": 50.2129016,
+      "lon": 18.9732276
+    },
+    {
+      "id": 12593751395,
+      "name": "Piotrowice Fabryka Maszyn",
+      "type": "bus",
+      "lat": 50.21283,
+      "lon": 18.9729476
+    },
+    {
+      "id": 12593751400,
+      "name": "Piotrowice Fabryka Maszyn",
+      "type": "bus",
+      "lat": 50.2126769,
+      "lon": 18.9744938
+    },
+    {
+      "id": 12593777801,
+      "name": "Piotrowice Fabryka Maszyn",
+      "type": "bus",
+      "lat": 50.2121569,
+      "lon": 18.9744726
+    },
+    {
+      "id": 12593777804,
+      "name": "Piotrowice Fabryka Maszyn",
+      "type": "bus",
+      "lat": 50.2112874,
+      "lon": 18.9737663
+    },
+    {
+      "id": 11547976955,
+      "name": "Piotrowice Miłe Zacisze",
+      "type": "bus",
+      "lat": 50.1981438,
+      "lon": 18.9659484
+    },
+    {
+      "id": 11547976956,
+      "name": "Piotrowice Miłe Zacisze",
+      "type": "bus",
+      "lat": 50.1982292,
+      "lon": 18.9658702
+    },
+    {
+      "id": 12593777807,
+      "name": "Piotrowice Osiedle",
+      "type": "bus",
+      "lat": 50.2105266,
+      "lon": 18.9825211
+    },
+    {
+      "id": 12593777808,
+      "name": "Piotrowice Osiedle",
+      "type": "bus",
+      "lat": 50.2102796,
+      "lon": 18.9825606
+    },
+    {
+      "id": 10102186903,
+      "name": "Piotrowice Osiedle Żurawia",
+      "type": "bus",
+      "lat": 50.2082307,
+      "lon": 18.9665547
+    },
+    {
+      "id": 12593751391,
+      "name": "Piotrowice PKP",
+      "type": "bus",
+      "lat": 50.2158486,
+      "lon": 18.9715895
+    },
+    {
+      "id": 12593751392,
+      "name": "Piotrowice PKP",
+      "type": "bus",
+      "lat": 50.2157696,
+      "lon": 18.9719274
+    },
+    {
+      "id": 12663539739,
+      "name": "Piotrowice Pętla",
+      "type": "bus",
+      "lat": 50.2008266,
+      "lon": 18.9633571
+    },
+    {
+      "id": 26314869,
+      "name": "Piotrowice Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2092421,
+      "lon": 18.9742146
+    },
+    {
+      "id": 1584594122,
+      "name": "Piotrowice Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2085064,
+      "lon": 18.9754397
+    },
+    {
+      "id": 2112513634,
+      "name": "Piotrowice Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2073812,
+      "lon": 18.9742187
+    },
+    {
+      "id": 2112513638,
+      "name": "Piotrowice Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2084134,
+      "lon": 18.9734935
+    },
+    {
+      "id": 12677304621,
+      "name": "Piotrowice Szkoła",
+      "type": "bus",
+      "lat": 50.2089889,
+      "lon": 18.9646412
+    },
+    {
+      "id": 12677304622,
+      "name": "Piotrowice Szkoła",
+      "type": "bus",
+      "lat": 50.2092162,
+      "lon": 18.9644422
+    },
+    {
+      "id": 12593777813,
+      "name": "Piotrowice Tyska",
+      "type": "bus",
+      "lat": 50.2111292,
+      "lon": 18.984883
+    },
+    {
+      "id": 12677304678,
+      "name": "Piotrowice Wojska Polskiego",
+      "type": "bus",
+      "lat": 50.2049954,
+      "lon": 18.9716436
+    },
+    {
+      "id": 12677304679,
+      "name": "Piotrowice Wojska Polskiego",
+      "type": "bus",
+      "lat": 50.2050822,
+      "lon": 18.9715128
+    },
+    {
+      "id": 11739100055,
+      "name": "Podlesie Cmentarz",
+      "type": "bus",
+      "lat": 50.1845884,
+      "lon": 18.9690447
+    },
+    {
+      "id": 11739100056,
+      "name": "Podlesie Cmentarz",
+      "type": "bus",
+      "lat": 50.1846935,
+      "lon": 18.9682863
+    },
+    {
+      "id": 13773196116,
+      "name": "Podlesie Hortensji",
+      "type": "bus",
+      "lat": 50.1807742,
+      "lon": 18.9611513
+    },
+    {
+      "id": 13773196117,
+      "name": "Podlesie Hortensji",
+      "type": "bus",
+      "lat": 50.180832,
+      "lon": 18.9612998
+    },
+    {
+      "id": 10649049140,
+      "name": "Podlesie Kaczeńców",
+      "type": "bus",
+      "lat": 50.1907497,
+      "lon": 18.9656878
+    },
+    {
+      "id": 10649049141,
+      "name": "Podlesie Kaczeńców",
+      "type": "bus",
+      "lat": 50.1908125,
+      "lon": 18.9656002
+    },
+    {
+      "id": 11739100032,
+      "name": "Podlesie Karasiowa",
+      "type": "bus",
+      "lat": 50.1754499,
+      "lon": 18.9515865
+    },
+    {
+      "id": 11739100033,
+      "name": "Podlesie Karasiowa",
+      "type": "bus",
+      "lat": 50.1753924,
+      "lon": 18.9519723
+    },
+    {
+      "id": 11739100051,
+      "name": "Podlesie Kościół",
+      "type": "bus",
+      "lat": 50.1779638,
+      "lon": 18.9691411
+    },
+    {
+      "id": 11739100052,
+      "name": "Podlesie Kościół",
+      "type": "bus",
+      "lat": 50.1778817,
+      "lon": 18.9690571
+    },
+    {
+      "id": 11739100059,
+      "name": "Podlesie Kwiatów Polskich",
+      "type": "bus",
+      "lat": 50.1861106,
+      "lon": 18.9724968
+    },
+    {
+      "id": 11739100060,
+      "name": "Podlesie Kwiatów Polskich",
+      "type": "bus",
+      "lat": 50.1861828,
+      "lon": 18.9739245
+    },
+    {
+      "id": 6368009237,
+      "name": "Podlesie Mleczna [nż]",
+      "type": "bus",
+      "lat": 50.1708808,
+      "lon": 18.9723922
+    },
+    {
+      "id": 9436457919,
+      "name": "Podlesie Mleczna [nż]",
+      "type": "bus",
+      "lat": 50.1708196,
+      "lon": 18.9723196
+    },
+    {
+      "id": 9436447214,
+      "name": "Podlesie Niezapominajek [nż]",
+      "type": "bus",
+      "lat": 50.1735594,
+      "lon": 18.9713189
+    },
+    {
+      "id": 9436447215,
+      "name": "Podlesie Niezapominajek [nż]",
+      "type": "bus",
+      "lat": 50.1735774,
+      "lon": 18.9711788
+    },
+    {
+      "id": 6368009231,
+      "name": "Podlesie Oczyszczalnia",
+      "type": "bus",
+      "lat": 50.1676425,
+      "lon": 18.9766002
+    },
+    {
+      "id": 10649049148,
+      "name": "Podlesie PKP",
+      "type": "bus",
+      "lat": 50.1839002,
+      "lon": 18.9597119
+    },
+    {
+      "id": 10649049149,
+      "name": "Podlesie PKP",
+      "type": "bus",
+      "lat": 50.1837136,
+      "lon": 18.9598365
+    },
+    {
+      "id": 11739100043,
+      "name": "Podlesie Piwonii",
+      "type": "bus",
+      "lat": 50.1763998,
+      "lon": 18.9578331
+    },
+    {
+      "id": 11739100044,
+      "name": "Podlesie Piwonii",
+      "type": "bus",
+      "lat": 50.1763124,
+      "lon": 18.9579042
+    },
+    {
+      "id": 10649049136,
+      "name": "Podlesie Poczta",
+      "type": "bus",
+      "lat": 50.1760016,
+      "lon": 18.9701159
+    },
+    {
+      "id": 10649049137,
+      "name": "Podlesie Poczta",
+      "type": "bus",
+      "lat": 50.1762506,
+      "lon": 18.9698052
+    },
+    {
+      "id": 11739100047,
+      "name": "Podlesie Pomorskiego",
+      "type": "bus",
+      "lat": 50.1765514,
+      "lon": 18.9619819
+    },
+    {
+      "id": 11739100048,
+      "name": "Podlesie Pomorskiego",
+      "type": "bus",
+      "lat": 50.1766505,
+      "lon": 18.9636899
+    },
+    {
+      "id": 12147627984,
+      "name": "Podlesie Saska",
+      "type": "bus",
+      "lat": 50.1760359,
+      "lon": 18.9749339
+    },
+    {
+      "id": 11547976963,
+      "name": "Podlesie Strzelnica",
+      "type": "bus",
+      "lat": 50.1829,
+      "lon": 18.9781357
+    },
+    {
+      "id": 11547976964,
+      "name": "Podlesie Strzelnica",
+      "type": "bus",
+      "lat": 50.1828913,
+      "lon": 18.9784309
+    },
+    {
+      "id": 10649049143,
+      "name": "Podlesie Tarninowa [nż]",
+      "type": "bus",
+      "lat": 50.1885715,
+      "lon": 18.9614186
+    },
+    {
+      "id": 10649049144,
+      "name": "Podlesie Tarninowa [nż]",
+      "type": "bus",
+      "lat": 50.1885322,
+      "lon": 18.9615506
+    },
+    {
+      "id": 10649049138,
+      "name": "Podlesie Uniczowska",
+      "type": "bus",
+      "lat": 50.177452,
+      "lon": 18.9665125
+    },
+    {
+      "id": 10649049139,
+      "name": "Podlesie Uniczowska",
+      "type": "bus",
+      "lat": 50.177241,
+      "lon": 18.9666823
+    },
+    {
+      "id": 9864060732,
+      "name": "Stara Ligota Filarowa",
+      "type": "bus",
+      "lat": 50.2316325,
+      "lon": 18.978654
+    },
+    {
+      "id": 9864060733,
+      "name": "Stara Ligota Filarowa",
+      "type": "bus",
+      "lat": 50.2316995,
+      "lon": 18.9788432
+    },
+    {
+      "id": 9980716526,
+      "name": "Stara Ligota Rolna",
+      "type": "bus",
+      "lat": 50.231544,
+      "lon": 18.9827671
+    },
+    {
+      "id": 9980716580,
+      "name": "Stara Ligota Rolna",
+      "type": "bus",
+      "lat": 50.231404,
+      "lon": 18.9834295
+    },
+    {
+      "id": 2144356453,
+      "name": "Stara Ligota Stroma",
+      "type": "bus",
+      "lat": 50.2399985,
+      "lon": 18.9807584
+    },
+    {
+      "id": 13143399541,
+      "name": "Stara Ligota Stroma",
+      "type": "bus",
+      "lat": 50.2406727,
+      "lon": 18.9808819
+    },
+    {
+      "id": 13143399516,
+      "name": "Stara Ligota Wiadukt [nż]",
+      "type": "bus",
+      "lat": 50.2385729,
+      "lon": 18.9865152
+    },
+    {
+      "id": 13143399518,
+      "name": "Stara Ligota Wiadukt [nż]",
+      "type": "bus",
+      "lat": 50.2381256,
+      "lon": 18.9860129
+    },
+    {
+      "id": 2138790360,
+      "name": "Stara Ligota Załęska",
+      "type": "bus",
+      "lat": 50.2346802,
+      "lon": 18.977329
+    },
+    {
+      "id": 10789813642,
+      "name": "Stara Ligota Załęska",
+      "type": "bus",
+      "lat": 50.2345546,
+      "lon": 18.9775668
+    },
+    {
+      "id": 14027067906,
+      "name": "Szopienice Bednorza",
+      "type": "bus",
+      "lat": 50.2639881,
+      "lon": 19.0873089
+    },
+    {
+      "id": 14027067909,
+      "name": "Szopienice Bednorza",
+      "type": "bus",
+      "lat": 50.2637916,
+      "lon": 19.0875924
+    },
+    {
+      "id": 14010898963,
+      "name": "Szopienice Chemiczna",
+      "type": "bus",
+      "lat": 50.259387,
+      "lon": 19.1118507
+    },
+    {
+      "id": 14010898964,
+      "name": "Szopienice Chemiczna",
+      "type": "bus",
+      "lat": 50.2597326,
+      "lon": 19.111415
+    },
+    {
+      "id": 2216373260,
+      "name": "Szopienice Dwór",
+      "type": "bus",
+      "lat": 50.2618577,
+      "lon": 19.1019857
+    },
+    {
+      "id": 14027067895,
+      "name": "Szopienice Dwór",
+      "type": "bus",
+      "lat": 50.2619843,
+      "lon": 19.1016431
+    },
+    {
+      "id": 14019824055,
+      "name": "Szopienice Hala Sportowa",
+      "type": "bus",
+      "lat": 50.260038,
+      "lon": 19.0904875
+    },
+    {
+      "id": 14027067738,
+      "name": "Szopienice Hala Sportowa",
+      "type": "bus",
+      "lat": 50.2600849,
+      "lon": 19.0909316
+    },
+    {
+      "id": 14027067885,
+      "name": "Szopienice Kocura nż",
+      "type": "bus",
+      "lat": 50.266228,
+      "lon": 19.0887157
+    },
+    {
+      "id": 14027067887,
+      "name": "Szopienice Kocura nż",
+      "type": "bus",
+      "lat": 50.2661162,
+      "lon": 19.088444
+    },
+    {
+      "id": 12400589345,
+      "name": "Szopienice Kościół",
+      "type": "bus",
+      "lat": 50.2622522,
+      "lon": 19.095116
+    },
+    {
+      "id": 12400589346,
+      "name": "Szopienice Kościół",
+      "type": "bus",
+      "lat": 50.2621065,
+      "lon": 19.0948203
+    },
+    {
+      "id": 14027067901,
+      "name": "Szopienice Kościół",
+      "type": "bus",
+      "lat": 50.2628101,
+      "lon": 19.0939544
+    },
+    {
+      "id": 14027067904,
+      "name": "Szopienice Kościół",
+      "type": "bus",
+      "lat": 50.2629156,
+      "lon": 19.0940678
+    },
+    {
+      "id": 14027067768,
+      "name": "Szopienice Muzeum Walcownia",
+      "type": "bus",
+      "lat": 50.2635654,
+      "lon": 19.0775999
+    },
+    {
+      "id": 14027067770,
+      "name": "Szopienice Muzeum Walcownia",
+      "type": "bus",
+      "lat": 50.2636611,
+      "lon": 19.0776172
+    },
+    {
+      "id": 13118313353,
+      "name": "Szopienice Osiedlowa",
+      "type": "bus",
+      "lat": 50.2646634,
+      "lon": 19.104317
+    },
+    {
+      "id": 14027067893,
+      "name": "Szopienice Osiedlowa",
+      "type": "bus",
+      "lat": 50.2647083,
+      "lon": 19.1037455
+    },
+    {
+      "id": 12053624903,
+      "name": "Szopienice PKP",
+      "type": "bus",
+      "lat": 50.2580672,
+      "lon": 19.0940913
+    },
+    {
+      "id": 12053624904,
+      "name": "Szopienice PKP",
+      "type": "bus",
+      "lat": 50.2578618,
+      "lon": 19.0938384
+    },
+    {
+      "id": 14010898968,
+      "name": "Szopienice Pętla",
+      "type": "bus",
+      "lat": 50.2606117,
+      "lon": 19.1096768
+    },
+    {
+      "id": 14010898970,
+      "name": "Szopienice Pętla",
+      "type": "bus",
+      "lat": 50.2605851,
+      "lon": 19.1094988
+    },
+    {
+      "id": 2186695684,
+      "name": "Szopienice Roździeńska nż",
+      "type": "bus",
+      "lat": 50.2624614,
+      "lon": 19.071937
+    },
+    {
+      "id": 14027067799,
+      "name": "Szopienice Roździeńska nż",
+      "type": "bus",
+      "lat": 50.262307,
+      "lon": 19.0717021
+    },
+    {
+      "id": 14027067889,
+      "name": "Szopienice Szpital Geriatryczny",
+      "type": "bus",
+      "lat": 50.2656774,
+      "lon": 19.0924231
+    },
+    {
+      "id": 14027067890,
+      "name": "Szopienice Szpital Geriatryczny",
+      "type": "bus",
+      "lat": 50.2655548,
+      "lon": 19.0946278
+    },
+    {
+      "id": 14010898965,
+      "name": "Szopienice Wiadukt",
+      "type": "bus",
+      "lat": 50.2613766,
+      "lon": 19.1054168
+    },
+    {
+      "id": 14010898966,
+      "name": "Szopienice Wiadukt",
+      "type": "bus",
+      "lat": 50.261443,
+      "lon": 19.105508
+    },
+    {
+      "id": 14027067819,
+      "name": "Szopienice Wodociągi",
+      "type": "bus",
+      "lat": 50.2644798,
+      "lon": 19.0722408
+    },
+    {
+      "id": 14027067820,
+      "name": "Szopienice Wodociągi",
+      "type": "bus",
+      "lat": 50.264907,
+      "lon": 19.0726606
+    },
+    {
+      "id": 10044137479,
+      "name": "Telewizja Katowice",
+      "type": "bus",
+      "lat": 50.2951688,
+      "lon": 19.0053497
+    },
+    {
+      "id": 10132082552,
+      "name": "Wesoła Kopalnia",
+      "type": "bus",
+      "lat": 50.18168,
+      "lon": 19.0954349
+    },
+    {
+      "id": 10132082553,
+      "name": "Wesoła Kopalnia",
+      "type": "bus",
+      "lat": 50.1816797,
+      "lon": 19.0956329
+    },
+    {
+      "id": 12387030731,
+      "name": "Wełnowiec Bytkowska Hotel",
+      "type": "bus",
+      "lat": 50.2916994,
+      "lon": 19.0055658
+    },
+    {
+      "id": 12387243345,
+      "name": "Wełnowiec GPP BUSINESS PARK",
+      "type": "bus",
+      "lat": 50.2829462,
+      "lon": 19.0279495
+    },
+    {
+      "id": 12387243346,
+      "name": "Wełnowiec GPP BUSINESS PARK",
+      "type": "bus",
+      "lat": 50.2830317,
+      "lon": 19.0276256
+    },
+    {
+      "id": 1594624530,
+      "name": "Wełnowiec Gnieźnieńska",
+      "type": "bus",
+      "lat": 50.282667,
+      "lon": 19.0195815
+    },
+    {
+      "id": 1594624532,
+      "name": "Wełnowiec Gnieźnieńska",
+      "type": "bus",
+      "lat": 50.2834376,
+      "lon": 19.0191646
+    },
+    {
+      "id": 3309508789,
+      "name": "Wełnowiec Gnieźnieńska",
+      "type": "bus",
+      "lat": 50.2830069,
+      "lon": 19.0187435
+    },
+    {
+      "id": 2202845117,
+      "name": "Wełnowiec Plac Alfreda",
+      "type": "bus",
+      "lat": 50.2925531,
+      "lon": 19.0139493
+    },
+    {
+      "id": 6583377385,
+      "name": "Wełnowiec Plac Alfreda",
+      "type": "bus",
+      "lat": 50.2927851,
+      "lon": 19.0155502
+    },
+    {
+      "id": 10044137477,
+      "name": "Wełnowiec Plac Alfreda",
+      "type": "bus",
+      "lat": 50.293377,
+      "lon": 19.0129063
+    },
+    {
+      "id": 2034994122,
+      "name": "Wełnowiec Poczta",
+      "type": "bus",
+      "lat": 50.2775843,
+      "lon": 19.0221829
+    },
+    {
+      "id": 14027067638,
+      "name": "Wilhelmina Krakowska nż",
+      "type": "bus",
+      "lat": 50.2566288,
+      "lon": 19.0806361
+    },
+    {
+      "id": 14027067691,
+      "name": "Wilhelmina Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2530627,
+      "lon": 19.0908943
+    },
+    {
+      "id": 14027067692,
+      "name": "Wilhelmina Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2539575,
+      "lon": 19.0913066
+    },
+    {
+      "id": 14027067732,
+      "name": "Wilhelmina Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2543551,
+      "lon": 19.0925105
+    },
+    {
+      "id": 14027067735,
+      "name": "Wilhelmina Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2542538,
+      "lon": 19.0930771
+    },
+    {
+      "id": 14027067736,
+      "name": "Wilhelmina Skrzyżowanie",
+      "type": "bus",
+      "lat": 50.2546584,
+      "lon": 19.0941272
+    },
+    {
+      "id": 14027067652,
+      "name": "Wilhelmina Zespół Szkół",
+      "type": "bus",
+      "lat": 50.2549177,
+      "lon": 19.0856686
+    },
+    {
+      "id": 14027067655,
+      "name": "Wilhelmina Zespół Szkół",
+      "type": "bus",
+      "lat": 50.2552368,
+      "lon": 19.0857722
+    },
+    {
+      "id": 2142651610,
+      "name": "Zarzecze Azalii",
+      "type": "bus",
+      "lat": 50.1862062,
+      "lon": 18.9585939
+    },
+    {
+      "id": 10649049151,
+      "name": "Zarzecze Azalii",
+      "type": "bus",
+      "lat": 50.1861018,
+      "lon": 18.9584001
+    },
+    {
+      "id": 12677240110,
+      "name": "Zarzecze Jesiotra",
+      "type": "bus",
+      "lat": 50.1917743,
+      "lon": 18.9467995
+    },
+    {
+      "id": 12677304618,
+      "name": "Zarzecze Jesiotra",
+      "type": "bus",
+      "lat": 50.1922074,
+      "lon": 18.9463994
+    },
+    {
+      "id": 11548039802,
+      "name": "Zarzecze Kościół",
+      "type": "bus",
+      "lat": 50.1842809,
+      "lon": 18.9522116
+    },
+    {
+      "id": 11548039803,
+      "name": "Zarzecze Kościół",
+      "type": "bus",
+      "lat": 50.1843481,
+      "lon": 18.9519209
+    },
+    {
+      "id": 11548039806,
+      "name": "Zarzecze Osiedle Grota [nż]",
+      "type": "bus",
+      "lat": 50.1816558,
+      "lon": 18.9359341
+    },
+    {
+      "id": 11548039807,
+      "name": "Zarzecze Osiedle Grota [nż]",
+      "type": "bus",
+      "lat": 50.1817434,
+      "lon": 18.9358127
+    },
+    {
+      "id": 11126106622,
+      "name": "Zarzecze Owsiana",
+      "type": "bus",
+      "lat": 50.1964627,
+      "lon": 18.9326011
+    },
+    {
+      "id": 11548039799,
+      "name": "Zarzecze Owsiana",
+      "type": "bus",
+      "lat": 50.1954508,
+      "lon": 18.9309945
+    },
+    {
+      "id": 11548039800,
+      "name": "Zarzecze Owsiana",
+      "type": "bus",
+      "lat": 50.196637,
+      "lon": 18.9322894
+    },
+    {
+      "id": 11548039797,
+      "name": "Zarzecze Owsiana Pętla",
+      "type": "bus",
+      "lat": 50.195823,
+      "lon": 18.9318829
+    },
+    {
+      "id": 11548039795,
+      "name": "Zarzecze Pstrągowa",
+      "type": "bus",
+      "lat": 50.1954394,
+      "lon": 18.9357436
+    },
+    {
+      "id": 11548039796,
+      "name": "Zarzecze Pstrągowa",
+      "type": "bus",
+      "lat": 50.1949854,
+      "lon": 18.9358175
+    },
+    {
+      "id": 12677304619,
+      "name": "Zarzecze Szarotek",
+      "type": "bus",
+      "lat": 50.188785,
+      "lon": 18.9516576
+    },
+    {
+      "id": 12677304620,
+      "name": "Zarzecze Szarotek",
+      "type": "bus",
+      "lat": 50.1888557,
+      "lon": 18.9513599
+    },
+    {
+      "id": 11548039773,
+      "name": "Zarzecze Szarotek Boisko",
+      "type": "bus",
+      "lat": 50.1853094,
+      "lon": 18.9527503
+    },
+    {
+      "id": 11548039774,
+      "name": "Zarzecze Szarotek Boisko",
+      "type": "bus",
+      "lat": 50.1853517,
+      "lon": 18.9526324
+    },
+    {
+      "id": 12677304614,
+      "name": "Zarzecze Wędkarska",
+      "type": "bus",
+      "lat": 50.1937571,
+      "lon": 18.9387431
+    },
+    {
+      "id": 12677304615,
+      "name": "Zarzecze Wędkarska",
+      "type": "bus",
+      "lat": 50.1935279,
+      "lon": 18.9406801
+    },
+    {
+      "id": 11548039804,
+      "name": "Zarzecze Węgorzy",
+      "type": "bus",
+      "lat": 50.1824768,
+      "lon": 18.9445534
+    },
+    {
+      "id": 11548039805,
+      "name": "Zarzecze Węgorzy",
+      "type": "bus",
+      "lat": 50.1826055,
+      "lon": 18.9450571
+    },
+    {
+      "id": 2146831057,
+      "name": "Zawodzie Bohaterów Monte Cassino",
+      "type": "bus",
+      "lat": 50.2599696,
+      "lon": 19.0535129
+    },
+    {
+      "id": 2146831061,
+      "name": "Zawodzie Bohaterów Monte Cassino",
+      "type": "bus",
+      "lat": 50.2598927,
+      "lon": 19.0531315
+    },
+    {
+      "id": 14027067913,
+      "name": "Zawodzie Centrum Przesiadkowe",
+      "type": "bus",
+      "lat": 50.2597345,
+      "lon": 19.0642511
+    },
+    {
+      "id": 14027067914,
+      "name": "Zawodzie Centrum Przesiadkowe",
+      "type": "bus",
+      "lat": 50.2603432,
+      "lon": 19.0632705
+    },
+    {
+      "id": 14027067630,
+      "name": "Zawodzie Centrum Przesiadkowe Parking",
+      "type": "bus",
+      "lat": 50.2588469,
+      "lon": 19.0662162
+    },
+    {
+      "id": 2146838856,
+      "name": "Zawodzie Ośrodek Sportowy",
+      "type": "bus",
+      "lat": 50.2592238,
+      "lon": 19.0559997
+    },
+    {
+      "id": 2146838863,
+      "name": "Zawodzie Ośrodek Sportowy",
+      "type": "bus",
+      "lat": 50.2595077,
+      "lon": 19.0559094
+    },
+    {
+      "id": 2137898233,
+      "name": "Zawodzie Waleriana",
+      "type": "bus",
+      "lat": 50.2595679,
+      "lon": 19.0471625
+    },
+    {
+      "id": 14193437492,
+      "name": "Zawodzie Waleriana",
+      "type": "bus",
+      "lat": 50.259825,
+      "lon": 19.0476289
+    },
+    {
+      "id": 14027067632,
+      "name": "Zawodzie Zajezdnia",
+      "type": "bus",
+      "lat": 50.2598988,
+      "lon": 19.0683393
+    },
+    {
+      "id": 2283063467,
+      "name": "Zawodzie Łączna",
+      "type": "bus",
+      "lat": 50.2597121,
+      "lon": 19.0609059
+    },
+    {
+      "id": 14193437505,
+      "name": "Zawodzie Łączna",
+      "type": "bus",
+      "lat": 50.2594348,
+      "lon": 19.0618612
+    },
+    {
+      "id": 13026965584,
+      "name": "Załęska Hałda Bocheńskiego Autostrada",
+      "type": "bus",
+      "lat": 50.2556017,
+      "lon": 18.9839609
+    },
+    {
+      "id": 13026965588,
+      "name": "Załęska Hałda Bocheńskiego Autostrada",
+      "type": "bus",
+      "lat": 50.2554487,
+      "lon": 18.9842836
+    },
+    {
+      "id": 13649361846,
+      "name": "Załęska Hałda Kolońska [nż]",
+      "type": "bus",
+      "lat": 50.2552797,
+      "lon": 18.9777948
+    },
+    {
+      "id": 13649383583,
+      "name": "Załęże Bocheńskiego",
+      "type": "bus",
+      "lat": 50.261866,
+      "lon": 18.9867961
+    },
+    {
+      "id": 13649383584,
+      "name": "Załęże Bocheńskiego",
+      "type": "bus",
+      "lat": 50.2627667,
+      "lon": 18.9868127
+    },
+    {
+      "id": 10570123410,
+      "name": "Załęże Dwór",
+      "type": "bus",
+      "lat": 50.2668078,
+      "lon": 18.9917181
+    },
+    {
+      "id": 10570123411,
+      "name": "Załęże Dwór",
+      "type": "bus",
+      "lat": 50.2671016,
+      "lon": 18.9912499
+    },
+    {
+      "id": 2467110011,
+      "name": "Załęże Janasa",
+      "type": "bus",
+      "lat": 50.265229,
+      "lon": 18.9974862
+    },
+    {
+      "id": 2467110012,
+      "name": "Załęże Janasa",
+      "type": "bus",
+      "lat": 50.2655103,
+      "lon": 18.9970851
+    },
+    {
+      "id": 9022042169,
+      "name": "Załęże Kościół",
+      "type": "bus",
+      "lat": 50.2642503,
+      "lon": 19.0003615
+    },
+    {
+      "id": 9022042170,
+      "name": "Załęże Kościół",
+      "type": "bus",
+      "lat": 50.264304,
+      "lon": 19.0006649
+    },
+    {
+      "id": 6372532711,
+      "name": "Załęże Kąpielisko Bugla",
+      "type": "bus",
+      "lat": 50.2542264,
+      "lon": 18.9921035
+    },
+    {
+      "id": 12959343098,
+      "name": "Załęże Kąpielisko Bugla",
+      "type": "bus",
+      "lat": 50.2517463,
+      "lon": 18.9896151
+    },
+    {
+      "id": 12959343099,
+      "name": "Załęże Kąpielisko Bugla",
+      "type": "bus",
+      "lat": 50.2523477,
+      "lon": 18.9896532
+    },
+    {
+      "id": 13569594897,
+      "name": "Załęże Kąpielisko Bugla",
+      "type": "bus",
+      "lat": 50.2541701,
+      "lon": 18.9936483
+    },
+    {
+      "id": 9810083434,
+      "name": "Załęże Ośrodek Sportowy",
+      "type": "bus",
+      "lat": 50.2705674,
+      "lon": 18.9748083
+    },
+    {
+      "id": 9810083435,
+      "name": "Załęże Ośrodek Sportowy",
+      "type": "bus",
+      "lat": 50.2704637,
+      "lon": 18.9744788
+    },
+    {
+      "id": 6372532691,
+      "name": "Załęże PKP",
+      "type": "bus",
+      "lat": 50.2637333,
+      "lon": 18.9896272
+    },
+    {
+      "id": 7960931903,
+      "name": "Załęże PKP",
+      "type": "bus",
+      "lat": 50.2651582,
+      "lon": 18.9840846
+    },
+    {
+      "id": 13667801959,
+      "name": "Załęże PKP",
+      "type": "bus",
+      "lat": 50.2636317,
+      "lon": 18.9896307
+    },
+    {
+      "id": 839182161,
+      "name": "Załęże Pośpiecha",
+      "type": "bus",
+      "lat": 50.2637514,
+      "lon": 19.0036039
+    },
+    {
+      "id": 1887646297,
+      "name": "Załęże Pośpiecha",
+      "type": "bus",
+      "lat": 50.2631571,
+      "lon": 19.0048911
+    },
+    {
+      "id": 9922747126,
+      "name": "Załęże Wiśniowa",
+      "type": "bus",
+      "lat": 50.2682613,
+      "lon": 18.9790238
+    },
+    {
+      "id": 9922747128,
+      "name": "Załęże Wiśniowa",
+      "type": "bus",
+      "lat": 50.2682263,
+      "lon": 18.9792662
+    },
+    {
+      "id": 6372532710,
+      "name": "Załęże Żeliwna Park Technologiczny",
+      "type": "bus",
+      "lat": 50.2596921,
+      "lon": 18.9958754
+    },
+    {
+      "id": 3246621282,
+      "name": "Katowice",
+      "type": "train",
+      "lat": 50.2576071,
+      "lon": 19.0171456
+    },
+    {
+      "id": 2181332758,
+      "name": "Katowice Ligota",
+      "type": "train",
+      "lat": 50.2259534,
+      "lon": 18.9785184
+    },
+    {
+      "id": 2183319562,
+      "name": "Katowice Piotrowice",
+      "type": "train",
+      "lat": 50.2134532,
+      "lon": 18.9703936
+    },
+    {
+      "id": 2183370683,
+      "name": "Katowice Podlesie",
+      "type": "train",
+      "lat": 50.1829287,
+      "lon": 18.960329
+    },
+    {
+      "id": 3343374528,
+      "name": "Katowice Szopienice Południowe",
+      "type": "train",
+      "lat": 50.2589152,
+      "lon": 19.092466
+    },
+    {
+      "id": 2217985789,
+      "name": "Katowice Zawodzie",
+      "type": "train",
+      "lat": 50.2572998,
+      "lon": 19.0574498
+    },
+    {
+      "id": 3315064602,
+      "name": "Katowice Załęże",
+      "type": "train",
+      "lat": 50.2638657,
+      "lon": 18.9895811
+    },
+    {
+      "id": 8209155103,
+      "name": "Brynów Centrum Przesiadkowe",
+      "type": "tram",
+      "lat": 50.2270831,
+      "lon": 18.9953242
+    },
+    {
+      "id": 8209155104,
+      "name": "Brynów Centrum Przesiadkowe",
+      "type": "tram",
+      "lat": 50.2268671,
+      "lon": 18.9945685
+    },
+    {
+      "id": 448939905,
+      "name": "Brynów Drozdów",
+      "type": "tram",
+      "lat": 50.2348078,
+      "lon": 19.0001199
+    },
+    {
+      "id": 1888848736,
+      "name": "Brynów Drozdów",
+      "type": "tram",
+      "lat": 50.2347972,
+      "lon": 19.0001551
+    },
+    {
+      "id": 1888848738,
+      "name": "Brynów Gawronów",
+      "type": "tram",
+      "lat": 50.2375303,
+      "lon": 19.0025085
+    },
+    {
+      "id": 1888848739,
+      "name": "Brynów Gawronów",
+      "type": "tram",
+      "lat": 50.2382389,
+      "lon": 19.0030692
+    },
+    {
+      "id": 448939906,
+      "name": "Brynów Słowików",
+      "type": "tram",
+      "lat": 50.2314666,
+      "lon": 18.9973252
+    },
+    {
+      "id": 1888848740,
+      "name": "Brynów Słowików",
+      "type": "tram",
+      "lat": 50.2314532,
+      "lon": 18.9973729
+    },
+    {
+      "id": 516431044,
+      "name": "Brynów Zgrzebnioka",
+      "type": "tram",
+      "lat": 50.2404128,
+      "lon": 19.0050188
+    },
+    {
+      "id": 1888848741,
+      "name": "Brynów Zgrzebnioka",
+      "type": "tram",
+      "lat": 50.240398,
+      "lon": 19.0050611
+    },
+    {
+      "id": 496053987,
+      "name": "Burowiec",
+      "type": "tram",
+      "lat": 50.2682877,
+      "lon": 19.0792382
+    },
+    {
+      "id": 2130995662,
+      "name": "Burowiec",
+      "type": "tram",
+      "lat": 50.2683814,
+      "lon": 19.079885
+    },
+    {
+      "id": 496861274,
+      "name": "Chorzów Stadion Śląski Pętla Zach.",
+      "type": "tram",
+      "lat": 50.2870858,
+      "lon": 18.9694808
+    },
+    {
+      "id": 443696232,
+      "name": "Dąb Huta Baildon",
+      "type": "tram",
+      "lat": 50.267964,
+      "lon": 19.0096965
+    },
+    {
+      "id": 1954992082,
+      "name": "Dąb Huta Baildon",
+      "type": "tram",
+      "lat": 50.267993,
+      "lon": 19.0097235
+    },
+    {
+      "id": 443696225,
+      "name": "Dąb Kościół",
+      "type": "tram",
+      "lat": 50.2708944,
+      "lon": 18.9972183
+    },
+    {
+      "id": 1954992088,
+      "name": "Dąb Kościół",
+      "type": "tram",
+      "lat": 50.2709217,
+      "lon": 18.9972349
+    },
+    {
+      "id": 443696228,
+      "name": "Dąb Silesia City Center",
+      "type": "tram",
+      "lat": 50.2695073,
+      "lon": 19.0029349
+    },
+    {
+      "id": 1954992093,
+      "name": "Dąb Silesia City Center",
+      "type": "tram",
+      "lat": 50.2695391,
+      "lon": 19.0029624
+    },
+    {
+      "id": 2135928430,
+      "name": "Katowice Dworzec PKP",
+      "type": "tram",
+      "lat": 50.2596072,
+      "lon": 19.0175322
+    },
+    {
+      "id": 2794600934,
+      "name": "Katowice Dworzec PKP",
+      "type": "tram",
+      "lat": 50.2595831,
+      "lon": 19.0187737
+    },
+    {
+      "id": 600086734,
+      "name": "Katowice Dąbrówki",
+      "type": "tram",
+      "lat": 50.2618811,
+      "lon": 19.0088048
+    },
+    {
+      "id": 13298432571,
+      "name": "Katowice Dąbrówki",
+      "type": "tram",
+      "lat": 50.2618791,
+      "lon": 19.0087639
+    },
+    {
+      "id": 659881379,
+      "name": "Katowice Graniczna",
+      "type": "tram",
+      "lat": 50.2576023,
+      "lon": 19.0367938
+    },
+    {
+      "id": 1986832050,
+      "name": "Katowice Graniczna",
+      "type": "tram",
+      "lat": 50.2575914,
+      "lon": 19.0363717
+    },
+    {
+      "id": 11438677338,
+      "name": "Katowice Grundmanna",
+      "type": "tram",
+      "lat": 50.2628816,
+      "lon": 19.0077643
+    },
+    {
+      "id": 11438677339,
+      "name": "Katowice Grundmanna",
+      "type": "tram",
+      "lat": 50.2628793,
+      "lon": 19.007819
+    },
+    {
+      "id": 11438677331,
+      "name": "Katowice Grundmanna Office Park",
+      "type": "tram",
+      "lat": 50.2667048,
+      "lon": 19.0108785
+    },
+    {
+      "id": 11438677332,
+      "name": "Katowice Grundmanna Office Park",
+      "type": "tram",
+      "lat": 50.2667863,
+      "lon": 19.0109801
+    },
+    {
+      "id": 445344841,
+      "name": "Katowice Jordana",
+      "type": "tram",
+      "lat": 50.2517621,
+      "lon": 19.015102
+    },
+    {
+      "id": 3680342005,
+      "name": "Katowice Jordana",
+      "type": "tram",
+      "lat": 50.2517494,
+      "lon": 19.015136
+    },
+    {
+      "id": 7795027116,
+      "name": "Katowice Kościuszki Basen",
+      "type": "tram",
+      "lat": 50.2427082,
+      "lon": 19.0071587
+    },
+    {
+      "id": 7795027117,
+      "name": "Katowice Kościuszki Basen",
+      "type": "tram",
+      "lat": 50.2431027,
+      "lon": 19.0074442
+    },
+    {
+      "id": 516431041,
+      "name": "Katowice Kościuszki Szpital",
+      "type": "tram",
+      "lat": 50.2462197,
+      "lon": 19.0102182
+    },
+    {
+      "id": 1888848742,
+      "name": "Katowice Kościuszki Szpital",
+      "type": "tram",
+      "lat": 50.2462144,
+      "lon": 19.0102562
+    },
+    {
+      "id": 445344817,
+      "name": "Katowice Plac Miarki",
+      "type": "tram",
+      "lat": 50.2544077,
+      "lon": 19.0177279
+    },
+    {
+      "id": 978056388,
+      "name": "Katowice Plac Miarki",
+      "type": "tram",
+      "lat": 50.2548444,
+      "lon": 19.0178461
+    },
+    {
+      "id": 2092481396,
+      "name": "Katowice Plac Miarki",
+      "type": "tram",
+      "lat": 50.2538845,
+      "lon": 19.0169832
+    },
+    {
+      "id": 659936411,
+      "name": "Katowice Plac Wolności",
+      "type": "tram",
+      "lat": 50.2597661,
+      "lon": 19.0147585
+    },
+    {
+      "id": 359974105,
+      "name": "Katowice Rondo",
+      "type": "tram",
+      "lat": 50.2643607,
+      "lon": 19.023589
+    },
+    {
+      "id": 1952681150,
+      "name": "Katowice Rondo",
+      "type": "tram",
+      "lat": 50.2643478,
+      "lon": 19.0235337
+    },
+    {
+      "id": 2092457941,
+      "name": "Katowice Rynek",
+      "type": "tram",
+      "lat": 50.2601743,
+      "lon": 19.0223304
+    },
+    {
+      "id": 2092457942,
+      "name": "Katowice Rynek",
+      "type": "tram",
+      "lat": 50.2601692,
+      "lon": 19.0223734
+    },
+    {
+      "id": 359970576,
+      "name": "Katowice Rynek Teatr Śląski",
+      "type": "tram",
+      "lat": 50.2592767,
+      "lon": 19.0231668
+    },
+    {
+      "id": 3811314796,
+      "name": "Katowice Rynek Teatr Śląski",
+      "type": "tram",
+      "lat": 50.2593619,
+      "lon": 19.0228383
+    },
+    {
+      "id": 1887368711,
+      "name": "Katowice Sobieskiego",
+      "type": "tram",
+      "lat": 50.260337,
+      "lon": 19.0118708
+    },
+    {
+      "id": 2467109971,
+      "name": "Katowice Sobieskiego",
+      "type": "tram",
+      "lat": 50.2603132,
+      "lon": 19.0118515
+    },
+    {
+      "id": 443696237,
+      "name": "Katowice Sokolska",
+      "type": "tram",
+      "lat": 50.265859,
+      "lon": 19.0185049
+    },
+    {
+      "id": 1954992119,
+      "name": "Katowice Sokolska",
+      "type": "tram",
+      "lat": 50.2656169,
+      "lon": 19.0196684
+    },
+    {
+      "id": 516431037,
+      "name": "Katowice Stadion AWF",
+      "type": "tram",
+      "lat": 50.2484883,
+      "lon": 19.0122789
+    },
+    {
+      "id": 2092481397,
+      "name": "Katowice Stadion AWF",
+      "type": "tram",
+      "lat": 50.2483503,
+      "lon": 19.0121069
+    },
+    {
+      "id": 443696235,
+      "name": "Katowice Stęślickiego",
+      "type": "tram",
+      "lat": 50.2669106,
+      "lon": 19.014192
+    },
+    {
+      "id": 1954992127,
+      "name": "Katowice Stęślickiego",
+      "type": "tram",
+      "lat": 50.2669445,
+      "lon": 19.0142125
+    },
+    {
+      "id": 359970574,
+      "name": "Katowice Szkoła Filmowa UŚ",
+      "type": "tram",
+      "lat": 50.2578587,
+      "lon": 19.0310283
+    },
+    {
+      "id": 3816912320,
+      "name": "Katowice Szkoła Filmowa UŚ",
+      "type": "tram",
+      "lat": 50.2579731,
+      "lon": 19.0305993
+    },
+    {
+      "id": 2012338002,
+      "name": "Katowice Św. Jana",
+      "type": "tram",
+      "lat": 50.2578941,
+      "lon": 19.0214923
+    },
+    {
+      "id": 2012338003,
+      "name": "Katowice Św. Jana",
+      "type": "tram",
+      "lat": 50.2579887,
+      "lon": 19.0215782
+    },
+    {
+      "id": 659881410,
+      "name": "Koszutka Jesionowa",
+      "type": "tram",
+      "lat": 50.2740026,
+      "lon": 19.024204
+    },
+    {
+      "id": 2407094795,
+      "name": "Koszutka Jesionowa",
+      "type": "tram",
+      "lat": 50.2746947,
+      "lon": 19.0237501
+    },
+    {
+      "id": 516535217,
+      "name": "Koszutka Misjonarzy Oblatów",
+      "type": "tram",
+      "lat": 50.2699072,
+      "lon": 19.0244451
+    },
+    {
+      "id": 1952717052,
+      "name": "Koszutka Misjonarzy Oblatów",
+      "type": "tram",
+      "lat": 50.270741,
+      "lon": 19.02459
+    },
+    {
+      "id": 659881370,
+      "name": "Koszutka Słoneczna",
+      "type": "tram",
+      "lat": 50.2729448,
+      "lon": 19.024706
+    },
+    {
+      "id": 3745323084,
+      "name": "Koszutka Słoneczna",
+      "type": "tram",
+      "lat": 50.2730411,
+      "lon": 19.0249089
+    },
+    {
+      "id": 385129166,
+      "name": "Koszutka Słoneczna Pętla",
+      "type": "tram",
+      "lat": 50.2738148,
+      "lon": 19.0244164
+    },
+    {
+      "id": 496861207,
+      "name": "Park Śląski Wejście Główne",
+      "type": "tram",
+      "lat": 50.280826,
+      "lon": 18.9783961
+    },
+    {
+      "id": 1954992132,
+      "name": "Park Śląski Wejście Główne",
+      "type": "tram",
+      "lat": 50.2818835,
+      "lon": 18.9767328
+    },
+    {
+      "id": 496861446,
+      "name": "Park Śląski Wesołe Miasteczko",
+      "type": "tram",
+      "lat": 50.2724749,
+      "lon": 18.9914964
+    },
+    {
+      "id": 2865995750,
+      "name": "Szopienice Dolina 5 Stawów",
+      "type": "tram",
+      "lat": 50.2692351,
+      "lon": 19.1110625
+    },
+    {
+      "id": 2865995751,
+      "name": "Szopienice Dolina 5 Stawów",
+      "type": "tram",
+      "lat": 50.2695859,
+      "lon": 19.1112484
+    },
+    {
+      "id": 659891119,
+      "name": "Szopienice Dwór",
+      "type": "tram",
+      "lat": 50.2620142,
+      "lon": 19.1016578
+    },
+    {
+      "id": 2216373177,
+      "name": "Szopienice Dwór",
+      "type": "tram",
+      "lat": 50.2620413,
+      "lon": 19.10167
+    },
+    {
+      "id": 2882352179,
+      "name": "Szopienice Kościół",
+      "type": "tram",
+      "lat": 50.2634963,
+      "lon": 19.0946624
+    },
+    {
+      "id": 3135177034,
+      "name": "Szopienice Kościół",
+      "type": "tram",
+      "lat": 50.2627805,
+      "lon": 19.0951911
+    },
+    {
+      "id": 1564042641,
+      "name": "Szopienice Morawa",
+      "type": "tram",
+      "lat": 50.2633006,
+      "lon": 19.1068526
+    },
+    {
+      "id": 2282788847,
+      "name": "Szopienice Morawa",
+      "type": "tram",
+      "lat": 50.2632779,
+      "lon": 19.1067483
+    },
+    {
+      "id": 659884484,
+      "name": "Szopienice Poczta",
+      "type": "tram",
+      "lat": 50.2645623,
+      "lon": 19.0907985
+    },
+    {
+      "id": 1985901347,
+      "name": "Szopienice Poczta",
+      "type": "tram",
+      "lat": 50.2647337,
+      "lon": 19.0898597
+    },
+    {
+      "id": 659881395,
+      "name": "Szopienice Roździeńska",
+      "type": "tram",
+      "lat": 50.2621913,
+      "lon": 19.0716046
+    },
+    {
+      "id": 1985901226,
+      "name": "Szopienice Roździeńska",
+      "type": "tram",
+      "lat": 50.2622652,
+      "lon": 19.0716645
+    },
+    {
+      "id": 659881400,
+      "name": "Szopienice Wodociągi",
+      "type": "tram",
+      "lat": 50.2645664,
+      "lon": 19.072258
+    },
+    {
+      "id": 1985901345,
+      "name": "Szopienice Wodociągi",
+      "type": "tram",
+      "lat": 50.2649849,
+      "lon": 19.0724918
+    },
+    {
+      "id": 9689535872,
+      "name": "Wełnowiec DL Tower",
+      "type": "tram",
+      "lat": 50.2802007,
+      "lon": 19.0208243
+    },
+    {
+      "id": 659881413,
+      "name": "Wełnowiec Gnieźnieńska",
+      "type": "tram",
+      "lat": 50.2833426,
+      "lon": 19.0190657
+    },
+    {
+      "id": 2202844976,
+      "name": "Wełnowiec Gnieźnieńska",
+      "type": "tram",
+      "lat": 50.2834555,
+      "lon": 19.0190457
+    },
+    {
+      "id": 385129191,
+      "name": "Wełnowiec Kościół",
+      "type": "tram",
+      "lat": 50.2783224,
+      "lon": 19.0208553
+    },
+    {
+      "id": 385129193,
+      "name": "Wełnowiec Kościół",
+      "type": "tram",
+      "lat": 50.278565,
+      "lon": 19.0208158
+    },
+    {
+      "id": 430101752,
+      "name": "Wełnowiec Plac Alfreda",
+      "type": "tram",
+      "lat": 50.2928788,
+      "lon": 19.0144341
+    },
+    {
+      "id": 430101756,
+      "name": "Wełnowiec Plac Alfreda",
+      "type": "tram",
+      "lat": 50.2926027,
+      "lon": 19.014421
+    },
+    {
+      "id": 2202844981,
+      "name": "Wełnowiec Plac Alfreda",
+      "type": "tram",
+      "lat": 50.2927412,
+      "lon": 19.0143848
+    },
+    {
+      "id": 2283067782,
+      "name": "Zawodzie Centrum Przesiadkowe",
+      "type": "tram",
+      "lat": 50.2598063,
+      "lon": 19.0644422
+    },
+    {
+      "id": 8202432270,
+      "name": "Zawodzie Centrum Przesiadkowe",
+      "type": "tram",
+      "lat": 50.260277,
+      "lon": 19.0633666
+    },
+    {
+      "id": 364399678,
+      "name": "Zawodzie Ośrodek Sportowy",
+      "type": "tram",
+      "lat": 50.2593273,
+      "lon": 19.0553941
+    },
+    {
+      "id": 2146838855,
+      "name": "Zawodzie Ośrodek Sportowy",
+      "type": "tram",
+      "lat": 50.2593371,
+      "lon": 19.0549439
+    },
+    {
+      "id": 359971157,
+      "name": "Zawodzie Paderewskiego",
+      "type": "tram",
+      "lat": 50.2580392,
+      "lon": 19.0402765
+    },
+    {
+      "id": 2146825679,
+      "name": "Zawodzie Paderewskiego",
+      "type": "tram",
+      "lat": 50.258014,
+      "lon": 19.0398428
+    },
+    {
+      "id": 359970565,
+      "name": "Zawodzie Uniwersytet Ekonomiczny",
+      "type": "tram",
+      "lat": 50.2583845,
+      "lon": 19.0465483
+    },
+    {
+      "id": 2146826472,
+      "name": "Zawodzie Uniwersytet Ekonomiczny",
+      "type": "tram",
+      "lat": 50.2584843,
+      "lon": 19.0463161
+    },
+    {
+      "id": 1474909020,
+      "name": "Zawodzie Zajezdnia",
+      "type": "tram",
+      "lat": 50.2600472,
+      "lon": 19.0670409
+    },
+    {
+      "id": 2283073259,
+      "name": "Zawodzie Zajezdnia",
+      "type": "tram",
+      "lat": 50.2599175,
+      "lon": 19.0675733
+    },
+    {
+      "id": 2283073263,
+      "name": "Zawodzie Zajezdnia",
+      "type": "tram",
+      "lat": 50.2599531,
+      "lon": 19.0675723
+    },
+    {
+      "id": 3424018270,
+      "name": "Zawodzie Zajezdnia",
+      "type": "tram",
+      "lat": 50.2599882,
+      "lon": 19.0685237
+    },
+    {
+      "id": 364399680,
+      "name": "Zawodzie Łączna",
+      "type": "tram",
+      "lat": 50.2595443,
+      "lon": 19.0611439
+    },
+    {
+      "id": 1985901065,
+      "name": "Zawodzie Łączna",
+      "type": "tram",
+      "lat": 50.2595588,
+      "lon": 19.0607415
+    },
+    {
+      "id": 446092613,
+      "name": "Załęże Dwór",
+      "type": "tram",
+      "lat": 50.2675889,
+      "lon": 18.990355
+    },
+    {
+      "id": 2218598342,
+      "name": "Załęże Dwór",
+      "type": "tram",
+      "lat": 50.2675362,
+      "lon": 18.9903026
+    },
+    {
+      "id": 839182169,
+      "name": "Załęże Janasa",
+      "type": "tram",
+      "lat": 50.2652363,
+      "lon": 18.9974998
+    },
+    {
+      "id": 2143123858,
+      "name": "Załęże Janasa",
+      "type": "tram",
+      "lat": 50.2655028,
+      "lon": 18.9970661
+    },
+    {
+      "id": 659936394,
+      "name": "Załęże Kolonia Mościckiego",
+      "type": "tram",
+      "lat": 50.2726568,
+      "lon": 18.9647599
+    },
+    {
+      "id": 2218842793,
+      "name": "Załęże Kolonia Mościckiego",
+      "type": "tram",
+      "lat": 50.2726193,
+      "lon": 18.9647592
+    },
+    {
+      "id": 2218559640,
+      "name": "Załęże Kościół",
+      "type": "tram",
+      "lat": 50.2642575,
+      "lon": 19.0003328
+    },
+    {
+      "id": 2283000583,
+      "name": "Załęże Kościół",
+      "type": "tram",
+      "lat": 50.2642963,
+      "lon": 19.0007049
+    },
+    {
+      "id": 496861393,
+      "name": "Załęże Ośrodek Sportowy",
+      "type": "tram",
+      "lat": 50.2701368,
+      "lon": 18.9750621
+    },
+    {
+      "id": 2218842711,
+      "name": "Załęże Ośrodek Sportowy",
+      "type": "tram",
+      "lat": 50.270075,
+      "lon": 18.9751704
+    },
+    {
+      "id": 2218559629,
+      "name": "Załęże Pośpiecha",
+      "type": "tram",
+      "lat": 50.2640164,
+      "lon": 19.0031943
+    },
+    {
+      "id": 2218598383,
+      "name": "Załęże Pośpiecha",
+      "type": "tram",
+      "lat": 50.2631445,
+      "lon": 19.0048875
+    },
+    {
+      "id": 496861346,
+      "name": "Załęże Wiśniowa",
+      "type": "tram",
+      "lat": 50.2693077,
+      "lon": 18.9801792
+    },
+    {
+      "id": 2218842609,
+      "name": "Załęże Wiśniowa",
+      "type": "tram",
+      "lat": 50.2692715,
+      "lon": 18.9801897
+    }
+  ]
+}

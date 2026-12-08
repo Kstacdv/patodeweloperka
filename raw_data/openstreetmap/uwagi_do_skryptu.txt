@@ -1,0 +1,6 @@
+Skrypt pobiera aktualne dane przystanków z listy miast znajdujących się w datasecie z Kaggle przez Overpass API, które przeszukuje na bazie wprowadzonych parametrów bazę OSM z OpenStreetMap.
+
+Jeśli podczas działania skryptu pojawiają się błędy:
+błąd (overpass-api.de: HTTP 502)
+
+To jest to całkowicie normalna sprawa bo zauważyłem że te konkretne API jest mocno obciążone (nr błędu 502 to błąd po stronie serwera mówiący że serwer już nie wyrabia), nie znalazłem jednak lepszej alternatywy i wykonuje ono koniec końców swoje zadanie.
