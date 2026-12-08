@@ -1,0 +1,13 @@
+# Środowisko wirtualne
+.venv/
+venv/
+
+# Wygenerowane przez pipeline
+data/lake/
+output/
+
+# Dane dostępowe
+.env
+
+# Cache narzędzi
+.ruff_cache/
