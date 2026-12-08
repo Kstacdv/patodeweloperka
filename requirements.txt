@@ -1,0 +1,15 @@
+# Python 3.11+
+
+# Bronze i Silver
+pandas==3.1.2
+deltalake==1.7.0
+pyarrow==26.0.1           # deltalake potrzebuje go do zapisu ramek pandas
+openpyxl==3.1.5           # odczyt plików XLSX z archiwum GIOŚ
+
+requests==2.34.2          # pobieranie danych
+
+# Gold: PostgreSQL + PostGIS
+sqlalchemy==2.1.10        # biblioteka w Pythonie do pracy z bazami danych SQL
+psycopg[binary]==3.3.10   # sterownik do PostgreSQL
+
+ruff==0.17.6              # lint i formatowanie
