@@ -1,20 +1,27 @@
 """Bronze: dane GIOŚ (XLSX) -> bronze/gios_stations, bronze/gios_stands, bronze/gios_measurements.
 
-Arkusz pomiarów ma układ szeroki: 6 wierszy nagłówka (Nr, Kod stacji, Wskaźnik, Czas uśredniania,
+Arkusz pomiarów ma układ szeroki: kilka wierszy nagłówka (Nr, Kod stacji, Wskaźnik, Czas uśredniania,
 Jednostka, Kod stanowiska), potem jeden wiersz na datę i jedna kolumna na stanowisko.
 Obracamy go do postaci długiej: jeden wiersz = jeden pomiar.
 """
 
+from datetime import datetime
 from pathlib import Path
 
 import pandas as pd
 
-from config import GIOS_DIR, GIOS_FILES, GIOS_HEADER_ROWS, GIOS_META, GIOS_YEARS
+from config import GIOS_DIR, GIOS_FILES, GIOS_META, GIOS_YEARS
 from src.common import get_logger, write_bronze
 
 log = get_logger(__name__)
 
-HEADER_FIELDS = ["nr", "station_code", "indicator", "averaging", "unit", "stand_code"]
+# Etykieta wiersza nagłówka (kolumna A arkusza) -> nazwa pola w Bronze
+HEADER_LABELS = {
+    "Kod stacji": "station_code",
+    "Wskaźnik": "indicator",
+    "Czas uśredniania": "averaging",
+    "Jednostka": "unit",
+}
 MEASUREMENT_COLUMNS = [
     "station_code",
     "stand_code",
@@ -38,9 +45,19 @@ def read_meta_sheet(sheet: str) -> pd.DataFrame:
 def read_measurements(path: Path) -> pd.DataFrame:
     """Zamienia arkusz pomiarów z układu szerokiego na długi i pomija puste komórki (brak pomiaru)."""
     raw = pd.read_excel(path, header=None, dtype=object)
-    header = raw.iloc[:GIOS_HEADER_ROWS, 1:].T
-    header.columns = HEADER_FIELDS
-    data = raw.iloc[GIOS_HEADER_ROWS:].rename(columns={0: "measured_at"})
+    # Nagłówek kończy się na pierwszym wierszu z datą w kolumnie A. Zwykle ma 6 wierszy,
+    # ale np. 2023_NO2_1g.xlsx ma 7: w wierszu „Kod stanowiska” jest rok, a kody
+    # stanowisk są w dodatkowym wierszu „Czas pomiaru”. Dlatego kod stanowiska bierzemy
+    # z ostatniego wiersza nagłówka, a pozostałe pola po etykietach.
+    is_date = raw[0].map(lambda v: isinstance(v, datetime))
+    if not is_date.any():
+        raise ValueError(f"{path.name}: nie znaleziono wierszy z datą pomiaru")
+    n_header = int(is_date.to_numpy().argmax())
+    labels = {str(v): i for i, v in enumerate(raw.iloc[:n_header, 0])}
+    header = pd.DataFrame(
+        {field: raw.iloc[labels[label], 1:] for label, field in HEADER_LABELS.items()}
+    ).assign(stand_code=raw.iloc[n_header - 1, 1:])
+    data = raw.iloc[n_header:].rename(columns={0: "measured_at"})
     long = data.melt(id_vars="measured_at", var_name="col", value_name="value").dropna(
         subset=["value"]
     )
