@@ -13,3 +13,5 @@ output/
 .ruff_cache/
 __pycache__/
 *.py[cod]
+
+/docs
