@@ -1,0 +1,1346 @@
+[
+ {
+  "Identyfikator stanowiska": 642,
+  "Identyfikator stacji": 114,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 645,
+  "Identyfikator stacji": 115,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 665,
+  "Identyfikator stacji": 117,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 669,
+  "Identyfikator stacji": 117,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 670,
+  "Identyfikator stacji": 117,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 14395,
+  "Identyfikator stacji": 117,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 701,
+  "Identyfikator stacji": 122,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 740,
+  "Identyfikator stacji": 129,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 744,
+  "Identyfikator stacji": 129,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 33220,
+  "Identyfikator stacji": 129,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 880,
+  "Identyfikator stacji": 150,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 959,
+  "Identyfikator stacji": 156,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 965,
+  "Identyfikator stacji": 156,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 966,
+  "Identyfikator stacji": 156,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 991,
+  "Identyfikator stacji": 158,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 995,
+  "Identyfikator stacji": 158,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 996,
+  "Identyfikator stacji": 158,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 17976,
+  "Identyfikator stacji": 158,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 1832,
+  "Identyfikator stacji": 258,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 1833,
+  "Identyfikator stacji": 258,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 1895,
+  "Identyfikator stacji": 266,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 1900,
+  "Identyfikator stacji": 266,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 16472,
+  "Identyfikator stacji": 266,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 2064,
+  "Identyfikator stacji": 295,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 2069,
+  "Identyfikator stacji": 295,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 2071,
+  "Identyfikator stacji": 295,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 2072,
+  "Identyfikator stacji": 295,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 2083,
+  "Identyfikator stacji": 296,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 2087,
+  "Identyfikator stacji": 296,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 2146,
+  "Identyfikator stacji": 302,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 2147,
+  "Identyfikator stacji": 302,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 2747,
+  "Identyfikator stacji": 400,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 2750,
+  "Identyfikator stacji": 400,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 2752,
+  "Identyfikator stacji": 400,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 2766,
+  "Identyfikator stacji": 401,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 2770,
+  "Identyfikator stacji": 401,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 2771,
+  "Identyfikator stacji": 401,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 2773,
+  "Identyfikator stacji": 401,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 2788,
+  "Identyfikator stacji": 402,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 2792,
+  "Identyfikator stacji": 402,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 2793,
+  "Identyfikator stacji": 402,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 2794,
+  "Identyfikator stacji": 402,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 3463,
+  "Identyfikator stacji": 510,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 3470,
+  "Identyfikator stacji": 512,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 3492,
+  "Identyfikator stacji": 515,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 3497,
+  "Identyfikator stacji": 515,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 14377,
+  "Identyfikator stacji": 515,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 3580,
+  "Identyfikator stacji": 530,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 3584,
+  "Identyfikator stacji": 530,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 3585,
+  "Identyfikator stacji": 530,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 3603,
+  "Identyfikator stacji": 532,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 3654,
+  "Identyfikator stacji": 538,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 18038,
+  "Identyfikator stacji": 538,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 3725,
+  "Identyfikator stacji": 550,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 3730,
+  "Identyfikator stacji": 550,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 3731,
+  "Identyfikator stacji": 550,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 3732,
+  "Identyfikator stacji": 550,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 3760,
+  "Identyfikator stacji": 552,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 3764,
+  "Identyfikator stacji": 552,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 3765,
+  "Identyfikator stacji": 552,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 14688,
+  "Identyfikator stacji": 552,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 4024,
+  "Identyfikator stacji": 609,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 4025,
+  "Identyfikator stacji": 609,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 32441,
+  "Identyfikator stacji": 609,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 4383,
+  "Identyfikator stacji": 671,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 4387,
+  "Identyfikator stacji": 671,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 4389,
+  "Identyfikator stacji": 671,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 14466,
+  "Identyfikator stacji": 671,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 4553,
+  "Identyfikator stacji": 706,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 4679,
+  "Identyfikator stacji": 729,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 4681,
+  "Identyfikator stacji": 729,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 28227,
+  "Identyfikator stacji": 729,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 4703,
+  "Identyfikator stacji": 731,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 4706,
+  "Identyfikator stacji": 731,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 27667,
+  "Identyfikator stacji": 731,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 4712,
+  "Identyfikator stacji": 732,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 4715,
+  "Identyfikator stacji": 732,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 27567,
+  "Identyfikator stacji": 732,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 4758,
+  "Identyfikator stacji": 736,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 4761,
+  "Identyfikator stacji": 736,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 4762,
+  "Identyfikator stacji": 736,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 28375,
+  "Identyfikator stacji": 736,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 5230,
+  "Identyfikator stacji": 798,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 5232,
+  "Identyfikator stacji": 798,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 33261,
+  "Identyfikator stacji": 798,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 5250,
+  "Identyfikator stacji": 800,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 5256,
+  "Identyfikator stacji": 800,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 5257,
+  "Identyfikator stacji": 800,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 5271,
+  "Identyfikator stacji": 804,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 5371,
+  "Identyfikator stacji": 814,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 5376,
+  "Identyfikator stacji": 814,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 5377,
+  "Identyfikator stacji": 814,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 5378,
+  "Identyfikator stacji": 814,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 5379,
+  "Identyfikator stacji": 814,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 6021,
+  "Identyfikator stacji": 931,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 6028,
+  "Identyfikator stacji": 932,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 6085,
+  "Identyfikator stacji": 944,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 20176,
+  "Identyfikator stacji": 944,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 6348,
+  "Identyfikator stacji": 986,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 6352,
+  "Identyfikator stacji": 986,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 6353,
+  "Identyfikator stacji": 986,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 6354,
+  "Identyfikator stacji": 986,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 6355,
+  "Identyfikator stacji": 986,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 6377,
+  "Identyfikator stacji": 987,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 6379,
+  "Identyfikator stacji": 987,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 6382,
+  "Identyfikator stacji": 987,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 6383,
+  "Identyfikator stacji": 987,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 16231,
+  "Identyfikator stacji": 10058,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 16370,
+  "Identyfikator stacji": 10123,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 16786,
+  "Identyfikator stacji": 10123,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 16319,
+  "Identyfikator stacji": 10125,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 16344,
+  "Identyfikator stacji": 10125,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 20277,
+  "Identyfikator stacji": 10125,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 16368,
+  "Identyfikator stacji": 10139,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 16784,
+  "Identyfikator stacji": 10139,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 16555,
+  "Identyfikator stacji": 10148,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 16556,
+  "Identyfikator stacji": 10148,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 32700,
+  "Identyfikator stacji": 10148,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 17309,
+  "Identyfikator stacji": 10447,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 17310,
+  "Identyfikator stacji": 10447,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 18200,
+  "Identyfikator stacji": 10955,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 18201,
+  "Identyfikator stacji": 10955,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 20386,
+  "Identyfikator stacji": 10955,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 20408,
+  "Identyfikator stacji": 10955,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 18198,
+  "Identyfikator stacji": 10956,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 18199,
+  "Identyfikator stacji": 10956,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 20388,
+  "Identyfikator stacji": 10956,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 19719,
+  "Identyfikator stacji": 11174,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 25908,
+  "Identyfikator stacji": 11174,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 25909,
+  "Identyfikator stacji": 11174,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 28439,
+  "Identyfikator stacji": 11174,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 20320,
+  "Identyfikator stacji": 11303,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 20321,
+  "Identyfikator stacji": 11303,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 20780,
+  "Identyfikator stacji": 11576,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 21243,
+  "Identyfikator stacji": 11814,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 21244,
+  "Identyfikator stacji": 11814,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 26323,
+  "Identyfikator stacji": 11814,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 21743,
+  "Identyfikator stacji": 12096,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 21747,
+  "Identyfikator stacji": 12096,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 21748,
+  "Identyfikator stacji": 12096,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 26171,
+  "Identyfikator stacji": 16180,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 26172,
+  "Identyfikator stacji": 16180,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 26174,
+  "Identyfikator stacji": 16180,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 31434,
+  "Identyfikator stacji": 16180,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 26990,
+  "Identyfikator stacji": 16493,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 26996,
+  "Identyfikator stacji": 16493,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 26997,
+  "Identyfikator stacji": 16493,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 27467,
+  "Identyfikator stacji": 16493,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 27841,
+  "Identyfikator stacji": 16896,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 27843,
+  "Identyfikator stacji": 16896,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 28488,
+  "Identyfikator stacji": 17179,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 28489,
+  "Identyfikator stacji": 17179,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 28753,
+  "Identyfikator stacji": 17318,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 28758,
+  "Identyfikator stacji": 17318,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 28759,
+  "Identyfikator stacji": 17318,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 29390,
+  "Identyfikator stacji": 17658,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 32438,
+  "Identyfikator stacji": 17658,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 31415,
+  "Identyfikator stacji": 20201,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 31416,
+  "Identyfikator stacji": 20201,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 31620,
+  "Identyfikator stacji": 20347,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 31623,
+  "Identyfikator stacji": 20347,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 31797,
+  "Identyfikator stacji": 20347,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 32377,
+  "Identyfikator stacji": 20487,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 32378,
+  "Identyfikator stacji": 20487,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 32381,
+  "Identyfikator stacji": 20487,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ },
+ {
+  "Identyfikator stanowiska": 32382,
+  "Identyfikator stacji": 20488,
+  "Wskaźnik": "pył zawieszony PM2.5",
+  "Wskaźnik - wzór": "PM2.5",
+  "Wskaźnik - kod": "PM2.5",
+  "Id wskaźnika": 69
+ },
+ {
+  "Identyfikator stanowiska": 32383,
+  "Identyfikator stacji": 20488,
+  "Wskaźnik": "pył zawieszony PM10",
+  "Wskaźnik - wzór": "PM10",
+  "Wskaźnik - kod": "PM10",
+  "Id wskaźnika": 3
+ },
+ {
+  "Identyfikator stanowiska": 32384,
+  "Identyfikator stacji": 20488,
+  "Wskaźnik": "dwutlenek azotu",
+  "Wskaźnik - wzór": "NO2",
+  "Wskaźnik - kod": "NO2",
+  "Id wskaźnika": 6
+ }
+]
