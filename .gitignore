@@ -9,5 +9,7 @@ output/
 # Dane dostępowe
 .env
 
-# Cache narzędzi
+# Cache narzędzi i Pythona
 .ruff_cache/
+__pycache__/
+*.py[cod]
